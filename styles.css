@@ -1,0 +1,74 @@
+:root {
+  --fondo: #f6f5f1;
+  --papel: #ffffff;
+  --tinta: #1d2430;
+  --suave: #5c6675;
+  --linea: #e2e0d8;
+  --acento: #0f4c81;
+  --acento-claro: #e6eef6;
+  --senado: #8a3b12;
+  --camara: #0f4c81;
+  --radio: 10px;
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--fondo); color: var(--tinta); line-height: 1.5; }
+.envoltura { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+
+.cabecera { background: var(--tinta); color: #fff; padding: 48px 0 40px; }
+.antetitulo { text-transform: uppercase; letter-spacing: .08em; font-size: .78rem; color: #aeb8c6; margin: 0 0 8px; }
+.cabecera h1 { font-size: clamp(1.8rem, 4vw, 2.6rem); line-height: 1.15; margin: 0 0 12px; }
+.bajada { max-width: 720px; color: #d6dce5; margin: 0 0 16px; }
+.actualizado { font-size: .85rem; color: #aeb8c6; margin: 0; }
+
+.resumen { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; margin: -24px 0 24px; }
+.tarjeta { background: var(--papel); border: 1px solid var(--linea); border-radius: var(--radio); padding: 16px 18px; box-shadow: 0 1px 2px rgba(0,0,0,.04); }
+.tarjeta .etiqueta { font-size: .78rem; color: var(--suave); text-transform: uppercase; letter-spacing: .05em; }
+.tarjeta .valor { font-size: 1.5rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.tarjeta .nota { font-size: .8rem; color: var(--suave); }
+
+.filtros { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 8px; }
+.filtros label { display: flex; flex-direction: column; gap: 4px; font-size: .8rem; color: var(--suave); }
+.filtros .buscar { flex: 1 1 260px; }
+.filtros input, .filtros select {
+  font: inherit; font-size: .95rem; padding: 9px 12px; border: 1px solid var(--linea);
+  border-radius: 8px; background: var(--papel); color: var(--tinta); min-width: 180px;
+}
+.filtros input:focus, .filtros select:focus { outline: 2px solid var(--acento); outline-offset: 1px; }
+.conteo { font-size: .85rem; color: var(--suave); margin: 8px 0 10px; }
+
+.tabla-contenedor { background: var(--papel); border: 1px solid var(--linea); border-radius: var(--radio); overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: .92rem; }
+th, td { padding: 11px 14px; text-align: right; border-bottom: 1px solid var(--linea); white-space: nowrap; }
+th.izq, td.izq { text-align: left; }
+thead th { position: sticky; top: 0; background: #faf9f6; font-size: .78rem; text-transform: uppercase; letter-spacing: .04em; color: var(--suave); cursor: pointer; user-select: none; }
+thead th:hover { color: var(--tinta); }
+thead th.activo { color: var(--acento); }
+thead th.activo::after { content: " ↓"; }
+thead th.activo.asc::after { content: " ↑"; }
+tbody tr.fila { cursor: pointer; }
+tbody tr.fila:hover { background: var(--acento-claro); }
+td.num { font-variant-numeric: tabular-nums; }
+td .sub { display: block; font-size: .78rem; color: var(--suave); }
+.chip { display: inline-block; font-size: .72rem; font-weight: 600; padding: 2px 8px; border-radius: 999px; color: #fff; }
+.chip.Senado { background: var(--senado); }
+.chip.Camara { background: var(--camara); }
+.sin-dato { color: #a3a9b2; }
+
+tr.detalle td { background: #fbfaf7; white-space: normal; text-align: left; }
+.detalle-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; padding: 6px 0; }
+.detalle-grid h3 { font-size: .85rem; margin: 0 0 6px; }
+.detalle-grid table { font-size: .82rem; }
+.detalle-grid td { padding: 4px 6px; border-bottom: 1px dashed var(--linea); }
+.detalle-grid td:last-child { text-align: right; font-variant-numeric: tabular-nums; }
+.detalle a { color: var(--acento); }
+
+.notas { margin: 36px 0; font-size: .92rem; }
+.notas h2 { font-size: 1.1rem; margin: 24px 0 8px; }
+.notas a { color: var(--acento); }
+.pie { border-top: 1px solid var(--linea); padding: 20px 0 40px; font-size: .82rem; color: var(--suave); }
+
+@media (max-width: 720px) {
+  .ocultar-movil { display: none; }
+  th, td { padding: 10px; }
+}

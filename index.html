@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dietas y asignaciones parlamentarias · Chile</title>
+<meta name="description" content="Consulta la dieta, los gastos operacionales y el personal de apoyo de cada diputado y senador de Chile, con datos oficiales de transparencia activa actualizados cada mes.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="cabecera">
+  <div class="envoltura">
+    <p class="antetitulo">Transparencia · Congreso Nacional de Chile</p>
+    <h1>¿Cuánto reciben nuestros parlamentarios?</h1>
+    <p class="bajada">Dieta, gastos operacionales y personal de apoyo de los 155 diputados y 50 senadores, tomados de las fuentes oficiales de cada cámara y actualizados de forma automática cada mes.</p>
+    <p class="actualizado" id="actualizado">Cargando datos…</p>
+  </div>
+</header>
+
+<main class="envoltura">
+  <section class="resumen" id="resumen" aria-label="Resumen"></section>
+
+  <section class="filtros" aria-label="Filtros">
+    <label class="buscar">
+      <span>Buscar</span>
+      <input id="buscar" type="search" placeholder="Nombre o apellido" autocomplete="off">
+    </label>
+    <label>
+      <span>Cámara</span>
+      <select id="camara">
+        <option value="">Ambas</option>
+        <option value="Senado">Senado</option>
+        <option value="Cámara de Diputadas y Diputados">Cámara de Diputadas y Diputados</option>
+      </select>
+    </label>
+    <label>
+      <span>Partido</span>
+      <select id="partido"><option value="">Todos</option></select>
+    </label>
+  </section>
+
+  <p class="conteo" id="conteo"></p>
+
+  <div class="tabla-contenedor">
+    <table id="tabla">
+      <thead>
+        <tr>
+          <th data-campo="nombre" class="izq">Nombre</th>
+          <th data-campo="camara" class="izq">Cámara</th>
+          <th data-campo="partido" class="izq ocultar-movil">Partido</th>
+          <th data-campo="dieta_bruta">Dieta bruta</th>
+          <th data-campo="gastos_operacionales">Gastos operacionales</th>
+          <th data-campo="personal_apoyo" class="ocultar-movil">Personal de apoyo</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <section class="notas" id="metodologia">
+    <h2>Cómo leer estos datos</h2>
+    <ul>
+      <li><strong>Dieta parlamentaria:</strong> es la remuneración del parlamentario. Por mandato constitucional es la misma para diputados y senadores. En el Senado se muestra también el monto líquido después de impuestos, salud y previsión.</li>
+      <li><strong>Gastos operacionales y personal de apoyo:</strong> son asignaciones parlamentarias. Según la Resolución N°12 del Consejo Resolutivo de Asignaciones Parlamentarias, son recursos administrados por cada corporación para el ejercicio de la función parlamentaria y no ingresan al patrimonio del parlamentario.</li>
+      <li>El monto «traspaso desde gastos operacionales a personal de apoyo» se muestra en el detalle, pero no se suma al total de gastos operacionales para no contarlo dos veces.</li>
+      <li>Las cámaras publican los gastos con uno o dos meses de desfase. El periodo de cada dato se indica arriba.</li>
+      <li>El personal de apoyo del Senado y las asesorías externas todavía no están incluidos.</li>
+    </ul>
+    <h2>Fuentes</h2>
+    <ul>
+      <li><a href="https://www.senado.cl/transparencia/dietas" target="_blank" rel="noopener">Senado · Dietas</a> y <a href="https://www.senado.cl/transparencia/gastos-operacionales-senadores" target="_blank" rel="noopener">Gastos operacionales</a></li>
+      <li><a href="https://www.camara.cl/transparencia/transparencia_activa.aspx" target="_blank" rel="noopener">Cámara de Diputadas y Diputados · Transparencia activa</a></li>
+      <li><a href="https://opendata.camara.cl/" target="_blank" rel="noopener">Cámara · Datos abiertos</a> (militancia)</li>
+    </ul>
+    <p>Datos descargables: <a href="data/parlamentarios.json">parlamentarios.json</a> · <a href="data/meta.json">meta.json</a></p>
+  </section>
+</main>
+
+<footer class="pie">
+  <div class="envoltura">Proyecto ciudadano sin fines de lucro. Los datos son públicos por la Ley N° 20.285 de Transparencia.</div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
