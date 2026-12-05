@@ -37,6 +37,9 @@ CAMARA_OPENDATA = (
     "WSDiputado.asmx/retornarDiputadosPeriodoActual"
 )
 TRASPASO = "TRASPASO DESDE GASTOS OPERACIONALES"
+# Dieta parlamentaria vigente desde el 11-03-2026 según senado.cl/transparencia/dietas.
+# Revisar y actualizar a mano si cambia.
+DIETA_RESPALDO = 8_239_091
 
 s = requests.Session()
 s.headers["User-Agent"] = UA
@@ -354,10 +357,17 @@ def camara(dieta_bruta: int) -> tuple[list[dict], list[int]]:
 # ---------------------------------------------------------------- main
 
 def main():
-    senadores, periodo_senado = senado()
-    if len(senadores) < 45:
-        raise RuntimeError(f"Senado: solo {len(senadores)} senadores")
-    dieta = max(p["dieta_bruta"] for p in senadores)
+    # Si el Senado falla, se usa la dieta vigente publicada por el Senado
+    # (DIETA_RESPALDO) y se sigue con la Cámara.
+    senadores, periodo_senado = [], {"dieta": None, "gastos": None}
+    try:
+        senadores, periodo_senado = senado()
+        if len(senadores) < 45:
+            raise RuntimeError(f"solo {len(senadores)} senadores")
+    except Exception as e:  # noqa: BLE001
+        log(f"AVISO Senado: no se publican datos de senadores ({e})")
+        senadores, periodo_senado = [], {"dieta": None, "gastos": None}
+    dieta = max((p["dieta_bruta"] for p in senadores), default=DIETA_RESPALDO)
 
     # Si la Cámara falla, se publica igual lo del Senado.
     diputados, periodo_camara = [], None
@@ -369,6 +379,9 @@ def main():
     except Exception as e:  # noqa: BLE001
         log(f"AVISO Cámara: no se publican datos de diputados ({e})")
         diputados, periodo_camara = [], None
+
+    if not senadores and not diputados:
+        raise RuntimeError("ninguna fuente entregó datos")
 
     ahora = dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat()
     datos = {
