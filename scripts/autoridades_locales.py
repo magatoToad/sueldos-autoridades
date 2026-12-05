@@ -95,7 +95,14 @@ def filas_csv(nombre: str):
 
 
 def region(t: str) -> str:
-    return re.sub(r"^Regi[oó]n\s+(de\s+|del\s+)?", "", (t or "").strip(), flags=re.I)
+    r = re.sub(r"^Regi[oó]n\s+(de\s+|del\s+)?", "", (t or "").strip(), flags=re.I)
+    if "higgins" in r.lower():
+        return "O'Higgins"
+    if r.lower().startswith("magallanes"):
+        return "Magallanes y la Antártica Chilena"
+    if r.lower().startswith(("aysén", "aysen")):
+        return "Aysén"
+    return r
 
 
 def comuna_de(organismo: str) -> str:
@@ -104,11 +111,10 @@ def comuna_de(organismo: str) -> str:
 
 def es_alcalde(*campos: str) -> bool:
     # "Alcalde"/"Alcaldesa", pero no "Alcaldía" (personal de la unidad del alcalde)
-    for c in campos:
-        p = plano(c)
-        if re.match(r"alcalde(sa)?\b", p) and not any(x in p for x in EXCLUIR_ALCALDE):
-            return True
-    return False
+    todos = " ".join(plano(c) for c in campos)
+    if any(x in todos for x in EXCLUIR_ALCALDE):
+        return False
+    return any(re.match(r"alcalde(sa)?\b", plano(c)) for c in campos)
 
 
 def prioridad(estamento: str) -> int:
@@ -213,11 +219,14 @@ def main():
         # bajo el mínimo legal de un alcalde grado 6: probable pago parcial o error de carga
         a["revisar"] = a["bruta"] < 3_000_000
     # Consejeros: solo el mes más reciente informado por cada gobierno regional
+    # (el mes más reciente con al menos 5 consejeros, para no quedarse con una carga parcial)
+    conteo = Counter((c["codigo"], tuple(c["periodo"])) for c in consejeros.values())
     ultimo = {}
-    for c in consejeros.values():
-        ultimo[c["codigo"]] = max(ultimo.get(c["codigo"], (0, 0)), tuple(c["periodo"]))
+    for (cod, per), k in conteo.items():
+        if k >= 5:
+            ultimo[cod] = max(ultimo.get(cod, (0, 0)), per)
     lista_c = sorted((c for c in consejeros.values()
-                      if tuple(c["periodo"]) == ultimo[c["codigo"]] and tuple(c["periodo"]) >= limite),
+                      if tuple(c["periodo"]) == ultimo.get(c["codigo"]) and tuple(c["periodo"]) >= limite),
                      key=lambda x: (x["region"], x["nombre"]))
     for x in lista_a + lista_c:
         x["fuente"] = FICHA.format(codigo=x["codigo"])
