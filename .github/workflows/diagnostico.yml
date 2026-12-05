@@ -7,18 +7,18 @@ jobs:
     steps:
       - name: Tamaños y encabezados
         run: |
-          B=https://www.cplt.cl/transparencia_activa/datoabierto/archivos
+          B=https://consejotransparencia.cl/transparencia_activa/datoabierto/archivos
           for f in TA_PersonalPlanta.csv TA_Otras_autoridades.csv; do
             echo "== $f"
-            curl -sI "$B/$f" | grep -iE '^(HTTP|content-length|last-modified|content-type)'
-            curl -s "$B/$f" | head -c 1500 | iconv -f latin1 -t utf-8 2>/dev/null || true
+            curl -sIL "$B/$f" | grep -iE '^(HTTP|content-length|last-modified|content-type)'
+            curl -sL "$B/$f" | head -c 1500 | iconv -f latin1 -t utf-8 2>/dev/null || true
             echo
           done
       - name: Descargar y contar
         run: |
-          B=https://www.cplt.cl/transparencia_activa/datoabierto/archivos
-          time curl -s -o planta.csv "$B/TA_PersonalPlanta.csv"
-          time curl -s -o otras.csv "$B/TA_Otras_autoridades.csv"
+          B=https://consejotransparencia.cl/transparencia_activa/datoabierto/archivos
+          time curl -sL -o planta.csv "$B/TA_PersonalPlanta.csv"
+          time curl -sL -o otras.csv "$B/TA_Otras_autoridades.csv"
           ls -lh *.csv; wc -l *.csv
           file planta.csv otras.csv
           echo "== filas con ALCALDE (planta), primeras 5"; grep -ai 'alcalde' planta.csv | grep -aiv 'secretar\|subrog\|asesor\|chofer\|conductor' | head -5
