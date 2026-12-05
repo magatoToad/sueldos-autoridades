@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05T02:01:51+00:00",
+ "generado": "2026-12-05T02:33:51+00:00",
  "dieta": {
   "monto": 8239091,
   "vigente_desde": "2026-03-11",
@@ -37,14 +37,14 @@
    "partido": "Partido Por la Democracia",
    "territorio": "Circunscripción 3 · Antofagasta",
    "dieta_bruta": 8239091,
+   "dieta_liquida": 6559000,
+   "asignaciones": 24076095,
+   "total_mensual": 32315186,
    "enlaces": {
     "Dieta bruta y líquida": "https://www.senado.cl/transparencia/dietas",
     "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
     "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
-   },
-   "dieta_liquida": 6559000,
-   "asignaciones": 24076095,
-   "total_mensual": 32315186
+   }
   },
   {
    "id": "S2",
@@ -54,14 +54,14 @@
    "partido": "Partido Socialista",
    "territorio": "Circunscripción 2 · Tarapacá",
    "dieta_bruta": 8239091,
+   "dieta_liquida": 6559000,
+   "asignaciones": 24076095,
+   "total_mensual": 32315186,
    "enlaces": {
     "Dieta bruta y líquida": "https://www.senado.cl/transparencia/dietas",
     "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
     "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
-   },
-   "dieta_liquida": 6559000,
-   "asignaciones": 24076095,
-   "total_mensual": 32315186
+   }
   },
   {
    "id": "S3",
@@ -71,14 +71,14 @@
    "partido": "Renovación Nacional",
    "territorio": "Circunscripción 9 · Maule",
    "dieta_bruta": 8239091,
+   "dieta_liquida": 6559000,
+   "asignaciones": 24076095,
+   "total_mensual": 32315186,
    "enlaces": {
     "Dieta bruta y líquida": "https://www.senado.cl/transparencia/dietas",
     "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
     "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
-   },
-   "dieta_liquida": 6559000,
-   "asignaciones": 24076095,
-   "total_mensual": 32315186
+   }
   },
   {
    "id": "S4",
@@ -88,65 +88,65 @@
    "partido": "Renovación Nacional",
    "territorio": "Circunscripción 11 · La Araucanía",
    "dieta_bruta": 8239091,
+   "dieta_liquida": 6559000,
+   "asignaciones": 24076095,
+   "total_mensual": 32315186,
    "enlaces": {
     "Dieta bruta y líquida": "https://www.senado.cl/transparencia/dietas",
     "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
     "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
-   },
-   "dieta_liquida": 6559000,
-   "asignaciones": 24076095,
-   "total_mensual": 32315186
+   }
   },
   {
    "id": "S5",
    "camara": "Senado",
    "nombre": "Karim Bianchi Retamales",
    "apellidos": "Bianchi Retamales",
-   "partido": "Independiente",
+   "partido": "Independientes",
    "territorio": "Circunscripción 15 · Magallanes y la Antártica Chilena",
    "dieta_bruta": 8239091,
+   "dieta_liquida": 6559000,
+   "asignaciones": 24076095,
+   "total_mensual": 32315186,
    "enlaces": {
     "Dieta bruta y líquida": "https://www.senado.cl/transparencia/dietas",
     "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
     "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
-   },
-   "dieta_liquida": 6559000,
-   "asignaciones": 24076095,
-   "total_mensual": 32315186
+   }
   },
   {
    "id": "S6",
    "camara": "Senado",
    "nombre": "Miguel Ángel Calisto Águila",
    "apellidos": "Calisto Águila",
-   "partido": "Independiente",
+   "partido": "Independientes",
    "territorio": "Circunscripción 14 · Aysén del General Carlos Ibáñez del Campo",
    "dieta_bruta": 8239091,
+   "dieta_liquida": 6559000,
+   "asignaciones": 24076095,
+   "total_mensual": 32315186,
    "enlaces": {
     "Dieta bruta y líquida": "https://www.senado.cl/transparencia/dietas",
     "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
     "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
-   },
-   "dieta_liquida": 6559000,
-   "asignaciones": 24076095,
-   "total_mensual": 32315186
+   }
   },
   {
    "id": "S7",
    "camara": "Senado",
    "nombre": "Fabiola Campillai Rojas",
    "apellidos": "Campillai Rojas",
-   "partido": "Independiente",
+   "partido": "Independientes",
    "territorio": "Circunscripción 7 · Metropolitana de Santiago",
    "dieta_bruta": 8239091,
+   "dieta_liquida": 6559000,
+   "asignaciones": 24076095,
+   "total_mensual": 32315186,
    "enlaces": {
     "Dieta bruta y líquida": "https://www.senado.cl/transparencia/dietas",
     "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
     "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
-   },
-   "dieta_liquida": 6559000,
-   "asignaciones": 24076095,
-   "total_mensual": 32315186
+   }
   },
   {
    "id": "S8",
@@ -156,31 +156,31 @@
    "partido": "Partido Comunista",
    "territorio": "Circunscripción 6 · Valparaíso",
    "dieta_bruta": 8239091,
+   "dieta_liquida": 6559000,
+   "asignaciones": 24076095,
+   "total_mensual": 32315186,
    "enlaces": {
     "Dieta bruta y líquida": "https://www.senado.cl/transparencia/dietas",
     "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
     "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
-   },
-   "dieta_liquida": 6559000,
-   "asignaciones": 24076095,
-   "total_mensual": 32315186
+   }
   },
   {
    "id": "S9",
    "camara": "Senado",
    "nombre": "Rodolfo Carter Fernández",
    "apellidos": "Carter Fernández",
-   "partido": "Independiente",
+   "partido": "Independientes",
    "territorio": "Circunscripción 11 · La Araucanía",
    "dieta_bruta": 8239091,
+   "dieta_liquida": 6559000,
+   "asignaciones": 24076095,
+   "total_mensual": 32315186,
    "enlaces": {
     "Dieta bruta y líquida": "https://www.senado.cl/transparencia/dietas",
     "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
     "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
-   },
-   "dieta_liquida": 6559000,
-   "asignaciones": 24076095,
-   "total_mensual": 32315186
+   }
   },
   {
    "id": "S10",
@@ -190,14 +190,14 @@
    "partido": "Partido Por la Democracia",
    "territorio": "Circunscripción 16 · Ñuble",
    "dieta_bruta": 8239091,
+   "dieta_liquida": 6559000,
+   "asignaciones": 24076095,
+   "total_mensual": 32315186,
    "enlaces": {
     "Dieta bruta y líquida": "https://www.senado.cl/transparencia/dietas",
     "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
     "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
-   },
-   "dieta_liquida": 6559000,
-   "asignaciones": 24076095,
-   "total_mensual": 32315186
+   }
   },
   {
    "id": "S11",
@@ -207,14 +207,14 @@
    "partido": "Partido Socialista",
    "territorio": "Circunscripción 8 · Libertador General Bernardo O'Higgins",
    "dieta_bruta": 8239091,
+   "dieta_liquida": 6559000,
+   "asignaciones": 24076095,
+   "total_mensual": 32315186,
    "enlaces": {
     "Dieta bruta y líquida": "https://www.senado.cl/transparencia/dietas",
     "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
     "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
-   },
-   "dieta_liquida": 6559000,
-   "asignaciones": 24076095,
-   "total_mensual": 32315186
+   }
   },
   {
    "id": "S12",
@@ -224,14 +224,14 @@
    "partido": "Partido Por la Democracia",
    "territorio": "Circunscripción 11 · La Araucanía",
    "dieta_bruta": 8239091,
+   "dieta_liquida": 6559000,
+   "asignaciones": 24076095,
+   "total_mensual": 32315186,
    "enlaces": {
     "Dieta bruta y líquida": "https://www.senado.cl/transparencia/dietas",
     "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
     "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
-   },
-   "dieta_liquida": 6559000,
-   "asignaciones": 24076095,
-   "total_mensual": 32315186
+   }
   },
   {
    "id": "S13",
@@ -241,14 +241,14 @@
    "partido": "Partido Socialista",
    "territorio": "Circunscripción 4 · Atacama",
    "dieta_bruta": 8239091,
+   "dieta_liquida": 6559000,
+   "asignaciones": 24076095,
+   "total_mensual": 32315186,
    "enlaces": {
     "Dieta bruta y líquida": "https://www.senado.cl/transparencia/dietas",
     "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
     "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
-   },
-   "dieta_liquida": 6559000,
-   "asignaciones": 24076095,
-   "total_mensual": 32315186
+   }
   },
   {
    "id": "S14",
@@ -258,14 +258,14 @@
    "partido": "Evolución Política",
    "territorio": "Circunscripción 7 · Metropolitana de Santiago",
    "dieta_bruta": 8239091,
+   "dieta_liquida": 6559000,
+   "asignaciones": 24076095,
+   "total_mensual": 32315186,
    "enlaces": {
     "Dieta bruta y líquida": "https://www.senado.cl/transparencia/dietas",
     "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
     "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
-   },
-   "dieta_liquida": 6559000,
-   "asignaciones": 24076095,
-   "total_mensual": 32315186
+   }
   },
   {
    "id": "S15",
@@ -275,31 +275,31 @@
    "partido": "Partido Socialista",
    "territorio": "Circunscripción 12 · Los Ríos",
    "dieta_bruta": 8239091,
+   "dieta_liquida": 6559000,
+   "asignaciones": 24076095,
+   "total_mensual": 32315186,
    "enlaces": {
     "Dieta bruta y líquida": "https://www.senado.cl/transparencia/dietas",
     "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
     "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
-   },
-   "dieta_liquida": 6559000,
-   "asignaciones": 24076095,
-   "total_mensual": 32315186
+   }
   },
   {
    "id": "S16",
    "camara": "Senado",
    "nombre": "Rojo Edwards",
    "apellidos": "Edwards",
-   "partido": "Independiente",
+   "partido": "Independientes",
    "territorio": "Circunscripción 7 · Metropolitana de Santiago",
    "dieta_bruta": 8239091,
+   "dieta_liquida": 6559000,
+   "asignaciones": 24076095,
+   "total_mensual": 32315186,
    "enlaces": {
     "Dieta bruta y líquida": "https://www.senado.cl/transparencia/dietas",
     "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
     "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
-   },
-   "dieta_liquida": 6559000,
-   "asignaciones": 24076095,
-   "total_mensual": 32315186
+   }
   },
   {
    "id": "S17",
@@ -309,14 +309,14 @@
    "partido": "Partido Socialista",
    "territorio": "Circunscripción 13 · Los Lagos",
    "dieta_bruta": 8239091,
+   "dieta_liquida": 6559000,
+   "asignaciones": 24076095,
+   "total_mensual": 32315186,
    "enlaces": {
     "Dieta bruta y líquida": "https://www.senado.cl/transparencia/dietas",
     "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
     "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
-   },
-   "dieta_liquida": 6559000,
-   "asignaciones": 24076095,
-   "total_mensual": 32315186
+   }
   },
   {
    "id": "S18",
@@ -326,14 +326,14 @@
    "partido": "Partido Demócrata Cristiano",
    "territorio": "Circunscripción 12 · Los Ríos",
    "dieta_bruta": 8239091,
+   "dieta_liquida": 6559000,
+   "asignaciones": 24076095,
+   "total_mensual": 32315186,
    "enlaces": {
     "Dieta bruta y líquida": "https://www.senado.cl/transparencia/dietas",
     "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
     "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
-   },
-   "dieta_liquida": 6559000,
-   "asignaciones": 24076095,
-   "total_mensual": 32315186
+   }
   },
   {
    "id": "S19",
@@ -343,14 +343,14 @@
    "partido": "Renovación Nacional",
    "territorio": "Circunscripción 6 · Valparaíso",
    "dieta_bruta": 8239091,
+   "dieta_liquida": 6559000,
+   "asignaciones": 24076095,
+   "total_mensual": 32315186,
    "enlaces": {
     "Dieta bruta y líquida": "https://www.senado.cl/transparencia/dietas",
     "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
     "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
-   },
-   "dieta_liquida": 6559000,
-   "asignaciones": 24076095,
-   "total_mensual": 32315186
+   }
   },
   {
    "id": "S20",
@@ -360,14 +360,14 @@
    "partido": "Unión Demócrata Independiente",
    "territorio": "Circunscripción 5 · Coquimbo",
    "dieta_bruta": 8239091,
+   "dieta_liquida": 6559000,
+   "asignaciones": 24076095,
+   "total_mensual": 32315186,
    "enlaces": {
     "Dieta bruta y líquida": "https://www.senado.cl/transparencia/dietas",
     "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
     "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
-   },
-   "dieta_liquida": 6559000,
-   "asignaciones": 24076095,
-   "total_mensual": 32315186
+   }
   },
   {
    "id": "S21",
@@ -377,14 +377,14 @@
    "partido": "Renovación Nacional",
    "territorio": "Circunscripción 12 · Los Ríos",
    "dieta_bruta": 8239091,
+   "dieta_liquida": 6559000,
+   "asignaciones": 24076095,
+   "total_mensual": 32315186,
    "enlaces": {
     "Dieta bruta y líquida": "https://www.senado.cl/transparencia/dietas",
     "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
     "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
-   },
-   "dieta_liquida": 6559000,
-   "asignaciones": 24076095,
-   "total_mensual": 32315186
+   }
   },
   {
    "id": "S22",
@@ -394,14 +394,14 @@
    "partido": "Partido Demócrata Cristiano",
    "territorio": "Circunscripción 11 · La Araucanía",
    "dieta_bruta": 8239091,
+   "dieta_liquida": 6559000,
+   "asignaciones": 24076095,
+   "total_mensual": 32315186,
    "enlaces": {
     "Dieta bruta y líquida": "https://www.senado.cl/transparencia/dietas",
     "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
     "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
-   },
-   "dieta_liquida": 6559000,
-   "asignaciones": 24076095,
-   "total_mensual": 32315186
+   }
   },
   {
    "id": "S23",
@@ -411,14 +411,14 @@
    "partido": "Frente Amplio",
    "territorio": "Circunscripción 6 · Valparaíso",
    "dieta_bruta": 8239091,
+   "dieta_liquida": 6559000,
+   "asignaciones": 24076095,
+   "total_mensual": 32315186,
    "enlaces": {
     "Dieta bruta y líquida": "https://www.senado.cl/transparencia/dietas",
     "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
     "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
-   },
-   "dieta_liquida": 6559000,
-   "asignaciones": 24076095,
-   "total_mensual": 32315186
+   }
   },
   {
    "id": "S24",
@@ -428,14 +428,14 @@
    "partido": "Partido Nacional Libertario",
    "territorio": "Circunscripción 11 · La Araucanía",
    "dieta_bruta": 8239091,
+   "dieta_liquida": 6559000,
+   "asignaciones": 24076095,
+   "total_mensual": 32315186,
    "enlaces": {
     "Dieta bruta y líquida": "https://www.senado.cl/transparencia/dietas",
     "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
     "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
-   },
-   "dieta_liquida": 6559000,
-   "asignaciones": 24076095,
-   "total_mensual": 32315186
+   }
   },
   {
    "id": "S25",
@@ -445,31 +445,31 @@
    "partido": "Evolución Política",
    "territorio": "Circunscripción 10 · Biobío",
    "dieta_bruta": 8239091,
+   "dieta_liquida": 6559000,
+   "asignaciones": 24076095,
+   "total_mensual": 32315186,
    "enlaces": {
     "Dieta bruta y líquida": "https://www.senado.cl/transparencia/dietas",
     "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
     "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
-   },
-   "dieta_liquida": 6559000,
-   "asignaciones": 24076095,
-   "total_mensual": 32315186
+   }
   },
   {
    "id": "S26",
    "camara": "Senado",
    "nombre": "Alejandro Kusanovic Glusevic",
    "apellidos": "Kusanovic Glusevic",
-   "partido": "Independiente",
+   "partido": "Independientes",
    "territorio": "Circunscripción 15 · Magallanes y la Antártica Chilena",
    "dieta_bruta": 8239091,
+   "dieta_liquida": 6559000,
+   "asignaciones": 24076095,
+   "total_mensual": 32315186,
    "enlaces": {
     "Dieta bruta y líquida": "https://www.senado.cl/transparencia/dietas",
     "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
     "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
-   },
-   "dieta_liquida": 6559000,
-   "asignaciones": 24076095,
-   "total_mensual": 32315186
+   }
   },
   {
    "id": "S27",
@@ -479,31 +479,31 @@
    "partido": "Renovación Nacional",
    "territorio": "Circunscripción 13 · Los Lagos",
    "dieta_bruta": 8239091,
+   "dieta_liquida": 6559000,
+   "asignaciones": 24076095,
+   "total_mensual": 32315186,
    "enlaces": {
     "Dieta bruta y líquida": "https://www.senado.cl/transparencia/dietas",
     "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
     "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
-   },
-   "dieta_liquida": 6559000,
-   "asignaciones": 24076095,
-   "total_mensual": 32315186
+   }
   },
   {
    "id": "S28",
    "camara": "Senado",
    "nombre": "Enrique Lee Flores",
    "apellidos": "Lee Flores",
-   "partido": "Independiente",
+   "partido": "Independientes",
    "territorio": "Circunscripción 1 · Arica y Parinacota",
    "dieta_bruta": 8239091,
+   "dieta_liquida": 6559000,
+   "asignaciones": 24076095,
+   "total_mensual": 32315186,
    "enlaces": {
     "Dieta bruta y líquida": "https://www.senado.cl/transparencia/dietas",
     "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
     "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
-   },
-   "dieta_liquida": 6559000,
-   "asignaciones": 24076095,
-   "total_mensual": 32315186
+   }
   },
   {
    "id": "S29",
@@ -513,14 +513,14 @@
    "partido": "Renovación Nacional",
    "territorio": "Circunscripción 6 · Valparaíso",
    "dieta_bruta": 8239091,
+   "dieta_liquida": 6559000,
+   "asignaciones": 24076095,
+   "total_mensual": 32315186,
    "enlaces": {
     "Dieta bruta y líquida": "https://www.senado.cl/transparencia/dietas",
     "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
     "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
-   },
-   "dieta_liquida": 6559000,
-   "asignaciones": 24076095,
-   "total_mensual": 32315186
+   }
   },
   {
    "id": "S30",
@@ -530,14 +530,14 @@
    "partido": "Unión Demócrata Independiente",
    "territorio": "Circunscripción 8 · Libertador General Bernardo O'Higgins",
    "dieta_bruta": 8239091,
+   "dieta_liquida": 6559000,
+   "asignaciones": 24076095,
+   "total_mensual": 32315186,
    "enlaces": {
     "Dieta bruta y líquida": "https://www.senado.cl/transparencia/dietas",
     "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
     "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
-   },
-   "dieta_liquida": 6559000,
-   "asignaciones": 24076095,
-   "total_mensual": 32315186
+   }
   },
   {
    "id": "S31",
@@ -547,14 +547,14 @@
    "partido": "Partido Liberal de Chile",
    "territorio": "Circunscripción 1 · Arica y Parinacota",
    "dieta_bruta": 8239091,
+   "dieta_liquida": 6559000,
+   "asignaciones": 24076095,
+   "total_mensual": 32315186,
    "enlaces": {
     "Dieta bruta y líquida": "https://www.senado.cl/transparencia/dietas",
     "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
     "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
-   },
-   "dieta_liquida": 6559000,
-   "asignaciones": 24076095,
-   "total_mensual": 32315186
+   }
   },
   {
    "id": "S32",
@@ -564,14 +564,14 @@
    "partido": "Unión Demócrata Independiente",
    "territorio": "Circunscripción 13 · Los Lagos",
    "dieta_bruta": 8239091,
+   "dieta_liquida": 6559000,
+   "asignaciones": 24076095,
+   "total_mensual": 32315186,
    "enlaces": {
     "Dieta bruta y líquida": "https://www.senado.cl/transparencia/dietas",
     "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
     "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
-   },
-   "dieta_liquida": 6559000,
-   "asignaciones": 24076095,
-   "total_mensual": 32315186
+   }
   },
   {
    "id": "S33",
@@ -581,14 +581,14 @@
    "partido": "Partido Comunista",
    "territorio": "Circunscripción 5 · Coquimbo",
    "dieta_bruta": 8239091,
+   "dieta_liquida": 6559000,
+   "asignaciones": 24076095,
+   "total_mensual": 32315186,
    "enlaces": {
     "Dieta bruta y líquida": "https://www.senado.cl/transparencia/dietas",
     "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
     "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
-   },
-   "dieta_liquida": 6559000,
-   "asignaciones": 24076095,
-   "total_mensual": 32315186
+   }
   },
   {
    "id": "S34",
@@ -598,31 +598,31 @@
    "partido": "Renovación Nacional",
    "territorio": "Circunscripción 3 · Antofagasta",
    "dieta_bruta": 8239091,
+   "dieta_liquida": 6559000,
+   "asignaciones": 24076095,
+   "total_mensual": 32315186,
    "enlaces": {
     "Dieta bruta y líquida": "https://www.senado.cl/transparencia/dietas",
     "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
     "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
-   },
-   "dieta_liquida": 6559000,
-   "asignaciones": 24076095,
-   "total_mensual": 32315186
+   }
   },
   {
    "id": "S35",
    "camara": "Senado",
    "nombre": "Ximena Ordenes Neira",
    "apellidos": "Ordenes Neira",
-   "partido": "Independiente",
+   "partido": "Independientes",
    "territorio": "Circunscripción 14 · Aysén del General Carlos Ibáñez del Campo",
    "dieta_bruta": 8239091,
+   "dieta_liquida": 6559000,
+   "asignaciones": 24076095,
+   "total_mensual": 32315186,
    "enlaces": {
     "Dieta bruta y líquida": "https://www.senado.cl/transparencia/dietas",
     "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
     "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
-   },
-   "dieta_liquida": 6559000,
-   "asignaciones": 24076095,
-   "total_mensual": 32315186
+   }
   },
   {
    "id": "S36",
@@ -632,14 +632,14 @@
    "partido": "Renovación Nacional",
    "territorio": "Circunscripción 7 · Metropolitana de Santiago",
    "dieta_bruta": 8239091,
+   "dieta_liquida": 6559000,
+   "asignaciones": 24076095,
+   "total_mensual": 32315186,
    "enlaces": {
     "Dieta bruta y líquida": "https://www.senado.cl/transparencia/dietas",
     "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
     "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
-   },
-   "dieta_liquida": 6559000,
-   "asignaciones": 24076095,
-   "total_mensual": 32315186
+   }
   },
   {
    "id": "S37",
@@ -649,14 +649,14 @@
    "partido": "Partido Comunista",
    "territorio": "Circunscripción 7 · Metropolitana de Santiago",
    "dieta_bruta": 8239091,
+   "dieta_liquida": 6559000,
+   "asignaciones": 24076095,
+   "total_mensual": 32315186,
    "enlaces": {
     "Dieta bruta y líquida": "https://www.senado.cl/transparencia/dietas",
     "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
     "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
-   },
-   "dieta_liquida": 6559000,
-   "asignaciones": 24076095,
-   "total_mensual": 32315186
+   }
   },
   {
    "id": "S38",
@@ -666,14 +666,14 @@
    "partido": "Partido Demócrata Cristiano",
    "territorio": "Circunscripción 4 · Atacama",
    "dieta_bruta": 8239091,
+   "dieta_liquida": 6559000,
+   "asignaciones": 24076095,
+   "total_mensual": 32315186,
    "enlaces": {
     "Dieta bruta y líquida": "https://www.senado.cl/transparencia/dietas",
     "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
     "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
-   },
-   "dieta_liquida": 6559000,
-   "asignaciones": 24076095,
-   "total_mensual": 32315186
+   }
   },
   {
    "id": "S39",
@@ -683,14 +683,14 @@
    "partido": "Partido Socialista",
    "territorio": "Circunscripción 10 · Biobío",
    "dieta_bruta": 8239091,
+   "dieta_liquida": 6559000,
+   "asignaciones": 24076095,
+   "total_mensual": 32315186,
    "enlaces": {
     "Dieta bruta y líquida": "https://www.senado.cl/transparencia/dietas",
     "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
     "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
-   },
-   "dieta_liquida": 6559000,
-   "asignaciones": 24076095,
-   "total_mensual": 32315186
+   }
   },
   {
    "id": "S40",
@@ -700,14 +700,14 @@
    "partido": "Frente Amplio",
    "territorio": "Circunscripción 9 · Maule",
    "dieta_bruta": 8239091,
+   "dieta_liquida": 6559000,
+   "asignaciones": 24076095,
+   "total_mensual": 32315186,
    "enlaces": {
     "Dieta bruta y líquida": "https://www.senado.cl/transparencia/dietas",
     "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
     "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
-   },
-   "dieta_liquida": 6559000,
-   "asignaciones": 24076095,
-   "total_mensual": 32315186
+   }
   },
   {
    "id": "S41",
@@ -717,31 +717,31 @@
    "partido": "Unión Demócrata Independiente",
    "territorio": "Circunscripción 16 · Ñuble",
    "dieta_bruta": 8239091,
+   "dieta_liquida": 6559000,
+   "asignaciones": 24076095,
+   "total_mensual": 32315186,
    "enlaces": {
     "Dieta bruta y líquida": "https://www.senado.cl/transparencia/dietas",
     "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
     "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
-   },
-   "dieta_liquida": 6559000,
-   "asignaciones": 24076095,
-   "total_mensual": 32315186
+   }
   },
   {
    "id": "S42",
    "camara": "Senado",
    "nombre": "Alejandra Sepúlveda Orbenes",
    "apellidos": "Sepúlveda Orbenes",
-   "partido": "Independiente",
+   "partido": "Independientes",
    "territorio": "Circunscripción 8 · Libertador General Bernardo O'Higgins",
    "dieta_bruta": 8239091,
+   "dieta_liquida": 6559000,
+   "asignaciones": 24076095,
+   "total_mensual": 32315186,
    "enlaces": {
     "Dieta bruta y líquida": "https://www.senado.cl/transparencia/dietas",
     "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
     "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
-   },
-   "dieta_liquida": 6559000,
-   "asignaciones": 24076095,
-   "total_mensual": 32315186
+   }
   },
   {
    "id": "S43",
@@ -751,14 +751,14 @@
    "partido": "Partido Republicano",
    "territorio": "Circunscripción 6 · Valparaíso",
    "dieta_bruta": 8239091,
+   "dieta_liquida": 6559000,
+   "asignaciones": 24076095,
+   "total_mensual": 32315186,
    "enlaces": {
     "Dieta bruta y líquida": "https://www.senado.cl/transparencia/dietas",
     "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
     "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
-   },
-   "dieta_liquida": 6559000,
-   "asignaciones": 24076095,
-   "total_mensual": 32315186
+   }
   },
   {
    "id": "S44",
@@ -768,14 +768,14 @@
    "partido": "Partido Republicano",
    "territorio": "Circunscripción 2 · Tarapacá",
    "dieta_bruta": 8239091,
+   "dieta_liquida": 6559000,
+   "asignaciones": 24076095,
+   "total_mensual": 32315186,
    "enlaces": {
     "Dieta bruta y líquida": "https://www.senado.cl/transparencia/dietas",
     "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
     "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
-   },
-   "dieta_liquida": 6559000,
-   "asignaciones": 24076095,
-   "total_mensual": 32315186
+   }
   },
   {
    "id": "S45",
@@ -785,14 +785,14 @@
    "partido": "Partido Republicano",
    "territorio": "Circunscripción 9 · Maule",
    "dieta_bruta": 8239091,
+   "dieta_liquida": 6559000,
+   "asignaciones": 24076095,
+   "total_mensual": 32315186,
    "enlaces": {
     "Dieta bruta y líquida": "https://www.senado.cl/transparencia/dietas",
     "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
     "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
-   },
-   "dieta_liquida": 6559000,
-   "asignaciones": 24076095,
-   "total_mensual": 32315186
+   }
   },
   {
    "id": "S46",
@@ -802,14 +802,14 @@
    "partido": "Unión Demócrata Independiente",
    "territorio": "Circunscripción 10 · Biobío",
    "dieta_bruta": 8239091,
+   "dieta_liquida": 6559000,
+   "asignaciones": 24076095,
+   "total_mensual": 32315186,
    "enlaces": {
     "Dieta bruta y líquida": "https://www.senado.cl/transparencia/dietas",
     "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
     "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
-   },
-   "dieta_liquida": 6559000,
-   "asignaciones": 24076095,
-   "total_mensual": 32315186
+   }
   },
   {
    "id": "S47",
@@ -819,31 +819,31 @@
    "partido": "Federación Regionalista Verde Social",
    "territorio": "Circunscripción 3 · Antofagasta",
    "dieta_bruta": 8239091,
+   "dieta_liquida": 6559000,
+   "asignaciones": 24076095,
+   "total_mensual": 32315186,
    "enlaces": {
     "Dieta bruta y líquida": "https://www.senado.cl/transparencia/dietas",
     "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
     "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
-   },
-   "dieta_liquida": 6559000,
-   "asignaciones": 24076095,
-   "total_mensual": 32315186
+   }
   },
   {
    "id": "S48",
    "camara": "Senado",
    "nombre": "Cristian Vial Maceratta",
    "apellidos": "Vial Maceratta",
-   "partido": "Independiente",
+   "partido": "Independientes",
    "territorio": "Circunscripción 9 · Maule",
    "dieta_bruta": 8239091,
+   "dieta_liquida": 6559000,
+   "asignaciones": 24076095,
+   "total_mensual": 32315186,
    "enlaces": {
     "Dieta bruta y líquida": "https://www.senado.cl/transparencia/dietas",
     "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
     "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
-   },
-   "dieta_liquida": 6559000,
-   "asignaciones": 24076095,
-   "total_mensual": 32315186
+   }
   },
   {
    "id": "S49",
@@ -853,14 +853,14 @@
    "partido": "Partido Socialista",
    "territorio": "Circunscripción 9 · Maule",
    "dieta_bruta": 8239091,
+   "dieta_liquida": 6559000,
+   "asignaciones": 24076095,
+   "total_mensual": 32315186,
    "enlaces": {
     "Dieta bruta y líquida": "https://www.senado.cl/transparencia/dietas",
     "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
     "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
-   },
-   "dieta_liquida": 6559000,
-   "asignaciones": 24076095,
-   "total_mensual": 32315186
+   }
   },
   {
    "id": "S50",
@@ -870,14 +870,14 @@
    "partido": "Partido Demócratas Chile",
    "territorio": "Circunscripción 5 · Coquimbo",
    "dieta_bruta": 8239091,
+   "dieta_liquida": 6559000,
+   "asignaciones": 24076095,
+   "total_mensual": 32315186,
    "enlaces": {
     "Dieta bruta y líquida": "https://www.senado.cl/transparencia/dietas",
     "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
     "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
-   },
-   "dieta_liquida": 6559000,
-   "asignaciones": 24076095,
-   "total_mensual": 32315186
+   }
   },
   {
    "id": "D843",
@@ -887,12 +887,12 @@
    "partido": "Renovación Nacional",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=843"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=843"
+   }
   },
   {
    "id": "D915",
@@ -902,12 +902,12 @@
    "partido": "Partido Nacional Libertario",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=915"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=915"
+   }
   },
   {
    "id": "D1009",
@@ -917,12 +917,12 @@
    "partido": "Unión Demócrata Independiente",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1009"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1009"
+   }
   },
   {
    "id": "D1012",
@@ -932,12 +932,12 @@
    "partido": "Partido Comunista",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1012"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1012"
+   }
   },
   {
    "id": "D1015",
@@ -947,12 +947,12 @@
    "partido": "Frente Amplio",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1015"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1015"
+   }
   },
   {
    "id": "D1017",
@@ -962,12 +962,12 @@
    "partido": "Partido Republicano",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1017"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1017"
+   }
   },
   {
    "id": "D1025",
@@ -977,12 +977,12 @@
    "partido": "Partido Republicano",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1025"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1025"
+   }
   },
   {
    "id": "D1038",
@@ -992,12 +992,12 @@
    "partido": "Partido Socialista",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1038"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1038"
+   }
   },
   {
    "id": "D1044",
@@ -1007,12 +1007,12 @@
    "partido": "Partido Socialista",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1044"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1044"
+   }
   },
   {
    "id": "D1056",
@@ -1022,12 +1022,12 @@
    "partido": "Partido Socialista",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1056"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1056"
+   }
   },
   {
    "id": "D1065",
@@ -1037,12 +1037,12 @@
    "partido": "Unión Demócrata Independiente",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1065"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1065"
+   }
   },
   {
    "id": "D1073",
@@ -1052,12 +1052,12 @@
    "partido": "Partido Socialista",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1073"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1073"
+   }
   },
   {
    "id": "D1074",
@@ -1067,12 +1067,12 @@
    "partido": "Independiente",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1074"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1074"
+   }
   },
   {
    "id": "D1075",
@@ -1082,12 +1082,12 @@
    "partido": "Renovación Nacional",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1075"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1075"
+   }
   },
   {
    "id": "D1086",
@@ -1097,12 +1097,12 @@
    "partido": "Frente Amplio",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1086"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1086"
+   }
   },
   {
    "id": "D1099",
@@ -1112,12 +1112,12 @@
    "partido": "Independiente",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1099"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1099"
+   }
   },
   {
    "id": "D1102",
@@ -1127,12 +1127,12 @@
    "partido": "Independiente",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1102"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1102"
+   }
   },
   {
    "id": "D1104",
@@ -1142,12 +1142,12 @@
    "partido": "Partido Republicano",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1104"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1104"
+   }
   },
   {
    "id": "D1105",
@@ -1157,12 +1157,12 @@
    "partido": "Partido Demócrata Cristiano",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1105"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1105"
+   }
   },
   {
    "id": "D1110",
@@ -1172,12 +1172,12 @@
    "partido": "Independiente",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1110"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1110"
+   }
   },
   {
    "id": "D1116",
@@ -1187,12 +1187,12 @@
    "partido": "Independiente",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1116"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1116"
+   }
   },
   {
    "id": "D1119",
@@ -1202,12 +1202,12 @@
    "partido": "Partido Cristiano de Chile",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1119"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1119"
+   }
   },
   {
    "id": "D1122",
@@ -1217,12 +1217,12 @@
    "partido": "Partido Comunista",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1122"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1122"
+   }
   },
   {
    "id": "D1131",
@@ -1232,12 +1232,12 @@
    "partido": "Renovación Nacional",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1131"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1131"
+   }
   },
   {
    "id": "D1132",
@@ -1247,12 +1247,12 @@
    "partido": "Evolución Política",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1132"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1132"
+   }
   },
   {
    "id": "D1140",
@@ -1262,12 +1262,12 @@
    "partido": "Unión Demócrata Independiente",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1140"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1140"
+   }
   },
   {
    "id": "D1141",
@@ -1277,12 +1277,12 @@
    "partido": "Partido Liberal de Chile",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1141"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1141"
+   }
   },
   {
    "id": "D1148",
@@ -1292,12 +1292,12 @@
    "partido": "Frente Amplio",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1148"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1148"
+   }
   },
   {
    "id": "D1152",
@@ -1307,12 +1307,12 @@
    "partido": "Partido Nacional Libertario",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1152"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1152"
+   }
   },
   {
    "id": "D1159",
@@ -1322,12 +1322,12 @@
    "partido": "Partido Comunista",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1159"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1159"
+   }
   },
   {
    "id": "D1165",
@@ -1337,12 +1337,12 @@
    "partido": "Partido Republicano",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1165"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1165"
+   }
   },
   {
    "id": "D1171",
@@ -1352,12 +1352,12 @@
    "partido": "Frente Amplio",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1171"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1171"
+   }
   },
   {
    "id": "D1172",
@@ -1367,12 +1367,12 @@
    "partido": "Partido Republicano",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1172"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1172"
+   }
   },
   {
    "id": "D1174",
@@ -1382,12 +1382,12 @@
    "partido": "Unión Demócrata Independiente",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1174"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1174"
+   }
   },
   {
    "id": "D1175",
@@ -1397,12 +1397,12 @@
    "partido": "Independiente",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1175"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1175"
+   }
   },
   {
    "id": "D1183",
@@ -1412,12 +1412,12 @@
    "partido": "Unión Demócrata Independiente",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1183"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1183"
+   }
   },
   {
    "id": "D1184",
@@ -1427,12 +1427,12 @@
    "partido": "Independiente",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1184"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1184"
+   }
   },
   {
    "id": "D1186",
@@ -1442,12 +1442,12 @@
    "partido": "Frente Amplio",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1186"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1186"
+   }
   },
   {
    "id": "D1190",
@@ -1457,12 +1457,12 @@
    "partido": "Independiente",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1190"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1190"
+   }
   },
   {
    "id": "D1191",
@@ -1472,12 +1472,12 @@
    "partido": "Partido Republicano",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1191"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1191"
+   }
   },
   {
    "id": "D1195",
@@ -1487,12 +1487,12 @@
    "partido": "Independiente",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1195"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1195"
+   }
   },
   {
    "id": "D1199",
@@ -1502,12 +1502,12 @@
    "partido": "Unión Demócrata Independiente",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1199"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1199"
+   }
   },
   {
    "id": "D1204",
@@ -1517,12 +1517,12 @@
    "partido": "Partido Socialista",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1204"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1204"
+   }
   },
   {
    "id": "D1203",
@@ -1532,12 +1532,12 @@
    "partido": "Partido Republicano",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1203"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1203"
+   }
   },
   {
    "id": "D1208",
@@ -1547,12 +1547,12 @@
    "partido": "Partido Demócrata Cristiano",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1208"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1208"
+   }
   },
   {
    "id": "D1211",
@@ -1562,12 +1562,12 @@
    "partido": "Partido Comunista",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1211"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1211"
+   }
   },
   {
    "id": "D1212",
@@ -1577,12 +1577,12 @@
    "partido": "Partido Nacional Libertario",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1212"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1212"
+   }
   },
   {
    "id": "D1217",
@@ -1592,12 +1592,12 @@
    "partido": "Partido Nacional Libertario",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1217"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1217"
+   }
   },
   {
    "id": "D1220",
@@ -1607,12 +1607,12 @@
    "partido": "Partido Republicano",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1220"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1220"
+   }
   },
   {
    "id": "D1222",
@@ -1622,12 +1622,12 @@
    "partido": "Partido Socialista",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1222"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1222"
+   }
   },
   {
    "id": "D1223",
@@ -1637,12 +1637,12 @@
    "partido": "Partido Nacional Libertario",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1223"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1223"
+   }
   },
   {
    "id": "D1225",
@@ -1652,12 +1652,12 @@
    "partido": "Independiente",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1225"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1225"
+   }
   },
   {
    "id": "D1230",
@@ -1667,12 +1667,12 @@
    "partido": "Partido de la Gente",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1230"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1230"
+   }
   },
   {
    "id": "D1236",
@@ -1682,12 +1682,12 @@
    "partido": "Partido de la Gente",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1236"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1236"
+   }
   },
   {
    "id": "D1241",
@@ -1697,12 +1697,12 @@
    "partido": "Partido Demócrata Cristiano",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1241"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1241"
+   }
   },
   {
    "id": "D1242",
@@ -1712,12 +1712,12 @@
    "partido": "Independiente",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1242"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1242"
+   }
   },
   {
    "id": "D1232",
@@ -1727,12 +1727,12 @@
    "partido": "Partido Republicano",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1232"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1232"
+   }
   },
   {
    "id": "D1243",
@@ -1742,12 +1742,12 @@
    "partido": "Partido de la Gente",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1243"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1243"
+   }
   },
   {
    "id": "D1061",
@@ -1757,12 +1757,12 @@
    "partido": "Partido Por la Democracia",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1061"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1061"
+   }
   },
   {
    "id": "D1213",
@@ -1772,12 +1772,12 @@
    "partido": "Partido Comunista",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1213"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1213"
+   }
   },
   {
    "id": "D1193",
@@ -1787,12 +1787,12 @@
    "partido": "Partido de la Gente",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1193"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1193"
+   }
   },
   {
    "id": "D1259",
@@ -1802,12 +1802,12 @@
    "partido": "Partido de la Gente",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1259"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1259"
+   }
   },
   {
    "id": "D803",
@@ -1817,12 +1817,12 @@
    "partido": "Independiente",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=803"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=803"
+   }
   },
   {
    "id": "D1021",
@@ -1832,12 +1832,12 @@
    "partido": "Renovación Nacional",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1021"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1021"
+   }
   },
   {
    "id": "D1059",
@@ -1847,12 +1847,12 @@
    "partido": "Renovación Nacional",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1059"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1059"
+   }
   },
   {
    "id": "D1087",
@@ -1862,12 +1862,12 @@
    "partido": "Frente Amplio",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1087"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1087"
+   }
   },
   {
    "id": "D1114",
@@ -1877,12 +1877,12 @@
    "partido": "Frente Amplio",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1114"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1114"
+   }
   },
   {
    "id": "D1133",
@@ -1892,12 +1892,12 @@
    "partido": "Partido Republicano",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1133"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1133"
+   }
   },
   {
    "id": "D1153",
@@ -1907,12 +1907,12 @@
    "partido": "Frente Amplio",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1153"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1153"
+   }
   },
   {
    "id": "D1177",
@@ -1922,12 +1922,12 @@
    "partido": "Frente Amplio",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1177"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1177"
+   }
   },
   {
    "id": "D1194",
@@ -1937,12 +1937,12 @@
    "partido": "Partido Republicano",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1194"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1194"
+   }
   },
   {
    "id": "D1240",
@@ -1952,12 +1952,12 @@
    "partido": "Partido de la Gente",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1240"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1240"
+   }
   },
   {
    "id": "D1107",
@@ -1967,12 +1967,12 @@
    "partido": "Frente Amplio",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1107"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1107"
+   }
   },
   {
    "id": "D1205",
@@ -1982,12 +1982,12 @@
    "partido": "Partido Por la Democracia",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1205"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1205"
+   }
   },
   {
    "id": "D1250",
@@ -1997,12 +1997,12 @@
    "partido": "Partido Comunista",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1250"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1250"
+   }
   },
   {
    "id": "D1216",
@@ -2012,12 +2012,12 @@
    "partido": "Partido Republicano",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1216"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1216"
+   }
   },
   {
    "id": "D1150",
@@ -2027,12 +2027,12 @@
    "partido": "Partido Republicano",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1150"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1150"
+   }
   },
   {
    "id": "D1256",
@@ -2042,12 +2042,12 @@
    "partido": "Frente Amplio",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1256"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1256"
+   }
   },
   {
    "id": "D986",
@@ -2057,12 +2057,12 @@
    "partido": "Partido Radical de Chile",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=986"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=986"
+   }
   },
   {
    "id": "D1077",
@@ -2072,12 +2072,12 @@
    "partido": "Partido Por la Democracia",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1077"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1077"
+   }
   },
   {
    "id": "D1170",
@@ -2087,12 +2087,12 @@
    "partido": "Partido Republicano",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1170"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1170"
+   }
   },
   {
    "id": "D1028",
@@ -2102,12 +2102,12 @@
    "partido": "Renovación Nacional",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1028"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1028"
+   }
   },
   {
    "id": "D1117",
@@ -2117,12 +2117,12 @@
    "partido": "Partido Comunista",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1117"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1117"
+   }
   },
   {
    "id": "D1181",
@@ -2132,12 +2132,12 @@
    "partido": "Partido Socialista",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1181"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1181"
+   }
   },
   {
    "id": "D1229",
@@ -2147,12 +2147,12 @@
    "partido": "Partido Demócrata Cristiano",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1229"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1229"
+   }
   },
   {
    "id": "D1214",
@@ -2162,12 +2162,12 @@
    "partido": "Unión Demócrata Independiente",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1214"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1214"
+   }
   },
   {
    "id": "D872",
@@ -2177,12 +2177,12 @@
    "partido": "Federación Regionalista Verde Social",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=872"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=872"
+   }
   },
   {
    "id": "D1054",
@@ -2192,12 +2192,12 @@
    "partido": "Partido Cristiano de Chile",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1054"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1054"
+   }
   },
   {
    "id": "D1100",
@@ -2207,12 +2207,12 @@
    "partido": "Partido Republicano",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1100"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1100"
+   }
   },
   {
    "id": "D1142",
@@ -2222,12 +2222,12 @@
    "partido": "Partido Socialista",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1142"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1142"
+   }
   },
   {
    "id": "D1178",
@@ -2237,12 +2237,12 @@
    "partido": "Independiente",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1178"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1178"
+   }
   },
   {
    "id": "D1202",
@@ -2252,12 +2252,12 @@
    "partido": "Unión Demócrata Independiente",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1202"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1202"
+   }
   },
   {
    "id": "D1233",
@@ -2267,12 +2267,12 @@
    "partido": "Unión Demócrata Independiente",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1233"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1233"
+   }
   },
   {
    "id": "D815",
@@ -2282,12 +2282,12 @@
    "partido": "Unión Demócrata Independiente",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=815"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=815"
+   }
   },
   {
    "id": "D1013",
@@ -2297,12 +2297,12 @@
    "partido": "Partido Liberal de Chile",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1013"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1013"
+   }
   },
   {
    "id": "D1039",
@@ -2312,12 +2312,12 @@
    "partido": "Partido de la Gente",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1039"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1039"
+   }
   },
   {
    "id": "D1062",
@@ -2327,12 +2327,12 @@
    "partido": "Partido Demócratas Chile",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1062"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1062"
+   }
   },
   {
    "id": "D1082",
@@ -2342,12 +2342,12 @@
    "partido": "Partido Nacional Libertario",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1082"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1082"
+   }
   },
   {
    "id": "D1108",
@@ -2357,12 +2357,12 @@
    "partido": "Renovación Nacional",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1108"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1108"
+   }
   },
   {
    "id": "D1128",
@@ -2372,12 +2372,12 @@
    "partido": "Partido Acción Humanista",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1128"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1128"
+   }
   },
   {
    "id": "D1146",
@@ -2387,12 +2387,12 @@
    "partido": "Partido Republicano",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1146"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1146"
+   }
   },
   {
    "id": "D1166",
@@ -2402,12 +2402,12 @@
    "partido": "Independiente",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1166"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1166"
+   }
   },
   {
    "id": "D1176",
@@ -2417,12 +2417,12 @@
    "partido": "Independiente",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1176"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1176"
+   }
   },
   {
    "id": "D1188",
@@ -2432,12 +2432,12 @@
    "partido": "Partido Comunista",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1188"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1188"
+   }
   },
   {
    "id": "D1197",
@@ -2447,12 +2447,12 @@
    "partido": "Renovación Nacional",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1197"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1197"
+   }
   },
   {
    "id": "D1206",
@@ -2462,12 +2462,12 @@
    "partido": "Independiente",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1206"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1206"
+   }
   },
   {
    "id": "D1218",
@@ -2477,12 +2477,12 @@
    "partido": "Partido Republicano",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1218"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1218"
+   }
   },
   {
    "id": "D1228",
@@ -2492,12 +2492,12 @@
    "partido": "Partido Nacional Libertario",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1228"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1228"
+   }
   },
   {
    "id": "D1238",
@@ -2507,12 +2507,12 @@
    "partido": "Partido Demócrata Cristiano",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1238"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1238"
+   }
   },
   {
    "id": "D1198",
@@ -2522,12 +2522,12 @@
    "partido": "Partido Republicano",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1198"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1198"
+   }
   },
   {
    "id": "D1234",
@@ -2537,12 +2537,12 @@
    "partido": "Unión Demócrata Independiente",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1234"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1234"
+   }
   },
   {
    "id": "D1127",
@@ -2552,12 +2552,12 @@
    "partido": "Frente Amplio",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1127"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1127"
+   }
   },
   {
    "id": "D1143",
@@ -2567,12 +2567,12 @@
    "partido": "Unión Demócrata Independiente",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1143"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1143"
+   }
   },
   {
    "id": "D1157",
@@ -2582,12 +2582,12 @@
    "partido": "Independiente",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1157"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1157"
+   }
   },
   {
    "id": "D1173",
@@ -2597,12 +2597,12 @@
    "partido": "Partido Comunista",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1173"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1173"
+   }
   },
   {
    "id": "D1180",
@@ -2612,12 +2612,12 @@
    "partido": "Frente Amplio",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1180"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1180"
+   }
   },
   {
    "id": "D1187",
@@ -2627,12 +2627,12 @@
    "partido": "Partido Republicano",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1187"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1187"
+   }
   },
   {
    "id": "D1192",
@@ -2642,12 +2642,12 @@
    "partido": "Partido de la Gente",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1192"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1192"
+   }
   },
   {
    "id": "D1196",
@@ -2657,12 +2657,12 @@
    "partido": "Partido Demócrata Cristiano",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1196"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1196"
+   }
   },
   {
    "id": "D1201",
@@ -2672,12 +2672,12 @@
    "partido": "Partido de la Gente",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1201"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1201"
+   }
   },
   {
    "id": "D1210",
@@ -2687,12 +2687,12 @@
    "partido": "Independiente",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1210"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1210"
+   }
   },
   {
    "id": "D1219",
@@ -2702,12 +2702,12 @@
    "partido": "Evolución Política",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1219"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1219"
+   }
   },
   {
    "id": "D1224",
@@ -2717,12 +2717,12 @@
    "partido": "Partido Demócrata Cristiano",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1224"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1224"
+   }
   },
   {
    "id": "D1227",
@@ -2732,12 +2732,12 @@
    "partido": "Renovación Nacional",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1227"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1227"
+   }
   },
   {
    "id": "D1231",
@@ -2747,12 +2747,12 @@
    "partido": "Independiente",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1231"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1231"
+   }
   },
   {
    "id": "D1235",
@@ -2762,12 +2762,12 @@
    "partido": "Partido de la Gente",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1235"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1235"
+   }
   },
   {
    "id": "D1239",
@@ -2777,12 +2777,12 @@
    "partido": "Partido de la Gente",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1239"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1239"
+   }
   },
   {
    "id": "D1189",
@@ -2792,12 +2792,12 @@
    "partido": "Frente Amplio",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1189"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1189"
+   }
   },
   {
    "id": "D1200",
@@ -2807,12 +2807,12 @@
    "partido": "Partido de la Gente",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1200"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1200"
+   }
   },
   {
    "id": "D1244",
@@ -2822,12 +2822,12 @@
    "partido": "Partido Republicano",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1244"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1244"
+   }
   },
   {
    "id": "D1245",
@@ -2837,12 +2837,12 @@
    "partido": "Partido Republicano",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1245"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1245"
+   }
   },
   {
    "id": "D1246",
@@ -2852,12 +2852,12 @@
    "partido": "Partido Socialista",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1246"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1246"
+   }
   },
   {
    "id": "D1247",
@@ -2867,12 +2867,12 @@
    "partido": "Partido Republicano",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1247"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1247"
+   }
   },
   {
    "id": "D1248",
@@ -2882,12 +2882,12 @@
    "partido": "Partido Republicano",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1248"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1248"
+   }
   },
   {
    "id": "D1249",
@@ -2897,12 +2897,12 @@
    "partido": "Independiente",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1249"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1249"
+   }
   },
   {
    "id": "D1251",
@@ -2912,12 +2912,12 @@
    "partido": "Independiente",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1251"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1251"
+   }
   },
   {
    "id": "D1252",
@@ -2927,12 +2927,12 @@
    "partido": "Frente Amplio",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1252"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1252"
+   }
   },
   {
    "id": "D1253",
@@ -2942,12 +2942,12 @@
    "partido": "Partido Republicano",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1253"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1253"
+   }
   },
   {
    "id": "D1254",
@@ -2957,12 +2957,12 @@
    "partido": "Partido Republicano",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1254"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1254"
+   }
   },
   {
    "id": "D1255",
@@ -2972,12 +2972,12 @@
    "partido": "Partido de la Gente",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1255"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1255"
+   }
   },
   {
    "id": "D1257",
@@ -2987,12 +2987,12 @@
    "partido": "Unión Demócrata Independiente",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1257"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1257"
+   }
   },
   {
    "id": "D1258",
@@ -3002,12 +3002,12 @@
    "partido": "Partido de la Gente",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1258"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1258"
+   }
   },
   {
    "id": "D1260",
@@ -3017,12 +3017,12 @@
    "partido": "Partido Socialista",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1260"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1260"
+   }
   },
   {
    "id": "D1261",
@@ -3032,12 +3032,12 @@
    "partido": "Independiente",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1261"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1261"
+   }
   },
   {
    "id": "D1262",
@@ -3047,12 +3047,12 @@
    "partido": "Partido Republicano",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1262"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1262"
+   }
   },
   {
    "id": "D1182",
@@ -3062,12 +3062,12 @@
    "partido": "Independiente",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1182"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1182"
+   }
   },
   {
    "id": "D1263",
@@ -3077,12 +3077,12 @@
    "partido": "Independiente",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1263"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1263"
+   }
   },
   {
    "id": "D1264",
@@ -3092,12 +3092,12 @@
    "partido": "Partido Por la Democracia",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1264"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1264"
+   }
   },
   {
    "id": "D1209",
@@ -3107,12 +3107,12 @@
    "partido": "Frente Amplio",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1209"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1209"
+   }
   },
   {
    "id": "D1221",
@@ -3122,12 +3122,12 @@
    "partido": "Partido Republicano",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1221"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1221"
+   }
   },
   {
    "id": "D1226",
@@ -3137,12 +3137,12 @@
    "partido": "Independiente",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1226"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1226"
+   }
   },
   {
    "id": "D1237",
@@ -3152,12 +3152,12 @@
    "partido": "Renovación Nacional",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1237"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1237"
+   }
   },
   {
    "id": "D1060",
@@ -3167,12 +3167,12 @@
    "partido": "Renovación Nacional",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1060"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1060"
+   }
   },
   {
    "id": "D1207",
@@ -3182,12 +3182,12 @@
    "partido": "Independiente",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1207"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1207"
+   }
   },
   {
    "id": "D1215",
@@ -3197,12 +3197,12 @@
    "partido": "Partido Nacional Libertario",
    "territorio": null,
    "dieta_bruta": 8239091,
-   "enlaces": {
-    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1215"
-   },
    "dieta_liquida": 6559000,
    "asignaciones": 15348874,
-   "total_mensual": 23587965
+   "total_mensual": 23587965,
+   "enlaces": {
+    "Gastos, personal y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1215"
+   }
   }
  ]
 }
