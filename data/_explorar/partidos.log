@@ -1,0 +1,13 @@
+Servel: alcaldes electos 2024
+  1575 filas (acumulado 1575)
+  345 electos
+    {'nombre': 'Patricio Elias Ferreira Rivera', 'comuna': 'Alto Hospicio', 'region': 'De Tarapaca', 'partido': 'Evolucion Politica', 'pacto': 'H. Contigo Chile Mejor'}
+    {'nombre': 'Evelyn Mamani Viza', 'comuna': 'Camiña', 'region': 'De Tarapaca', 'partido': 'Evolucion Politica', 'pacto': 'ZZI. Independientes'}
+    {'nombre': 'Teofilo Pedro Mamani Garcia', 'comuna': 'Colchane', 'region': 'De Tarapaca', 'partido': 'Evolucion Politica', 'pacto': 'ZZI. Independientes'}
+Servel: concejales electos 2024
+  13849 filas (acumulado 13849)
+  2257 electos
+    {'nombre': 'Alfonso Reyes Olivares', 'comuna': 'Llay-Llay', 'region': 'De Valparaiso', 'partido': 'Evolucion Politica', 'pacto': 'T. Tu Comuna Radical', 'subpacto': '---'}
+    {'nombre': 'Tiare Carolina Hernandez Nieto', 'comuna': 'San Joaquin', 'region': 'Metropolitana de Santiago', 'partido': 'Evolucion Politica', 'pacto': 'U. Chile Mucho Mejor', 'subpacto': 'PS e Independientes'}
+    {'nombre': 'Eduardo Alfredo Villalobos Flores', 'comuna': 'San Joaquin', 'region': 'Metropolitana de Santiago', 'partido': 'Evolucion Politica', 'pacto': 'U. Chile Mucho Mejor', 'subpacto': 'PS e Independientes'}
+OK
