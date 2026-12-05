@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05T00:52:31+00:00",
+ "generado": "2026-12-05T00:54:07+00:00",
  "dieta": {
   "monto": 8239091,
   "vigente_desde": "2026-03-11",
@@ -11,7 +11,7 @@
    "camara": "Senado",
    "nombre": "Pedro Araya Guerrero",
    "apellidos": "Araya Guerrero",
-   "partido": "Partido por la Democracia",
+   "partido": "Partido Por la Democracia",
    "territorio": "Circunscripción 3 · Antofagasta",
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -67,7 +67,7 @@
    "camara": "Senado",
    "nombre": "Karim Bianchi Retamales",
    "apellidos": "Bianchi Retamales",
-   "partido": "Independiente",
+   "partido": "Independientes",
    "territorio": "Circunscripción 15 · Magallanes y la Antártica Chilena",
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -81,7 +81,7 @@
    "camara": "Senado",
    "nombre": "Miguel Ángel Calisto Águila",
    "apellidos": "Calisto Águila",
-   "partido": "Independiente",
+   "partido": "Independientes",
    "territorio": "Circunscripción 14 · Aysén del General Carlos Ibáñez del Campo",
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -95,7 +95,7 @@
    "camara": "Senado",
    "nombre": "Fabiola Campillai Rojas",
    "apellidos": "Campillai Rojas",
-   "partido": "Independiente",
+   "partido": "Independientes",
    "territorio": "Circunscripción 7 · Metropolitana de Santiago",
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -123,7 +123,7 @@
    "camara": "Senado",
    "nombre": "Rodolfo Carter Fernández",
    "apellidos": "Carter Fernández",
-   "partido": "Independiente",
+   "partido": "Independientes",
    "territorio": "Circunscripción 11 · La Araucanía",
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -137,7 +137,7 @@
    "camara": "Senado",
    "nombre": "Loreto Carvajal Ambiado",
    "apellidos": "Carvajal Ambiado",
-   "partido": "Partido por la Democracia",
+   "partido": "Partido Por la Democracia",
    "territorio": "Circunscripción 16 · Ñuble",
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -165,7 +165,7 @@
    "camara": "Senado",
    "nombre": "Ricardo Celis Araya",
    "apellidos": "Celis Araya",
-   "partido": "Partido por la Democracia",
+   "partido": "Partido Por la Democracia",
    "territorio": "Circunscripción 11 · La Araucanía",
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -193,7 +193,7 @@
    "camara": "Senado",
    "nombre": "Luciano Cruz-Coke Carvallo",
    "apellidos": "Cruz-Coke Carvallo",
-   "partido": "Evópoli",
+   "partido": "Evolución Política",
    "territorio": "Circunscripción 7 · Metropolitana de Santiago",
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -221,7 +221,7 @@
    "camara": "Senado",
    "nombre": "Rojo Edwards",
    "apellidos": "Rojo Edwards",
-   "partido": "Independiente",
+   "partido": "Independientes",
    "territorio": "Circunscripción 7 · Metropolitana de Santiago",
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -347,7 +347,7 @@
    "camara": "Senado",
    "nombre": "Sebastián Keitel Bianchi",
    "apellidos": "Keitel Bianchi",
-   "partido": "Evópoli",
+   "partido": "Evolución Política",
    "territorio": "Circunscripción 10 · Biobío",
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -361,7 +361,7 @@
    "camara": "Senado",
    "nombre": "Alejandro Kusanovic Glusevic",
    "apellidos": "Kusanovic Glusevic",
-   "partido": "Independiente",
+   "partido": "Independientes",
    "territorio": "Circunscripción 15 · Magallanes y la Antártica Chilena",
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -389,7 +389,7 @@
    "camara": "Senado",
    "nombre": "Enrique Lee Flores",
    "apellidos": "Lee Flores",
-   "partido": "Independiente",
+   "partido": "Independientes",
    "territorio": "Circunscripción 1 · Arica y Parinacota",
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -431,7 +431,7 @@
    "camara": "Senado",
    "nombre": "Vlado Mirosevic Verdugo",
    "apellidos": "Mirosevic Verdugo",
-   "partido": "Partido Liberal",
+   "partido": "Partido Liberal de Chile",
    "territorio": "Circunscripción 1 · Arica y Parinacota",
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -487,7 +487,7 @@
    "camara": "Senado",
    "nombre": "Ximena Ordenes Neira",
    "apellidos": "Ordenes Neira",
-   "partido": "Independiente",
+   "partido": "Independientes",
    "territorio": "Circunscripción 14 · Aysén del General Carlos Ibáñez del Campo",
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -585,7 +585,7 @@
    "camara": "Senado",
    "nombre": "Alejandra Sepúlveda Orbenes",
    "apellidos": "Sepúlveda Orbenes",
-   "partido": "Independiente",
+   "partido": "Independientes",
    "territorio": "Circunscripción 8 · Libertador General Bernardo O'Higgins",
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -669,7 +669,7 @@
    "camara": "Senado",
    "nombre": "Cristian Vial Maceratta",
    "apellidos": "Vial Maceratta",
-   "partido": "Independiente",
+   "partido": "Independientes",
    "territorio": "Circunscripción 9 · Maule",
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -697,7 +697,7 @@
    "camara": "Senado",
    "nombre": "Matías Walker Prieto",
    "apellidos": "Walker Prieto",
-   "partido": "Demócratas",
+   "partido": "Partido Demócratas Chile",
    "territorio": "Circunscripción 5 · Coquimbo",
    "dieta_bruta": 8239091,
    "enlaces": {
