@@ -3,27 +3,10 @@ on: workflow_dispatch
 jobs:
   probar:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 20
     steps:
-      - name: Tamaños y encabezados
-        run: |
-          B=https://consejotransparencia.cl/transparencia_activa/datoabierto/archivos
-          for f in TA_PersonalPlanta.csv TA_Otras_autoridades.csv; do
-            echo "== $f"
-            curl -sIL "$B/$f" | grep -iE '^(HTTP|content-length|last-modified|content-type)'
-            curl -sL "$B/$f" | head -c 1500 | iconv -f latin1 -t utf-8 2>/dev/null || true
-            echo
-          done
-      - name: Descargar y contar
-        run: |
-          B=https://consejotransparencia.cl/transparencia_activa/datoabierto/archivos
-          time curl -sL -o planta.csv "$B/TA_PersonalPlanta.csv"
-          time curl -sL -o otras.csv "$B/TA_Otras_autoridades.csv"
-          ls -lh *.csv; wc -l *.csv
-          file planta.csv otras.csv
-          echo "== filas con ALCALDE (planta), primeras 5"; grep -ai 'alcalde' planta.csv | grep -aiv 'secretar\|subrog\|asesor\|chofer\|conductor' | head -5
-          echo "== total alcalde aprox"; grep -aic ';"\?alcalde' planta.csv || true
-          echo "== otras autoridades: consejeros, primeras 5"; grep -ai 'consejer' otras.csv | head -5
-          echo "== total consejero"; grep -aic 'consejer' otras.csv || true
-          echo "== años en planta (col?)"; head -1 planta.csv
-          echo "== años"; grep -aoE '"?20[12][0-9]"?;' planta.csv | sort | uniq -c | sort -k2 | tail -8
+      - uses: actions/checkout@v4
+      - run: |
+          time curl -sL -o otras.csv https://consejotransparencia.cl/transparencia_activa/datoabierto/archivos/TA_Otras_autoridades.csv
+          ls -lh otras.csv
+          python3 scripts/diag_otras.py otras.csv
