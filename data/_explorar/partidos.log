@@ -1,13 +1,17 @@
 Servel: alcaldes electos 2024
+  346 filas (acumulado 346)
   1575 filas (acumulado 1575)
+  candidaturas con partido: 1575; con más de un partido: 0
   345 electos
-    {'nombre': 'Patricio Elias Ferreira Rivera', 'comuna': 'Alto Hospicio', 'region': 'De Tarapaca', 'partido': 'Evolucion Politica', 'pacto': 'H. Contigo Chile Mejor'}
-    {'nombre': 'Evelyn Mamani Viza', 'comuna': 'Camiña', 'region': 'De Tarapaca', 'partido': 'Evolucion Politica', 'pacto': 'ZZI. Independientes'}
-    {'nombre': 'Teofilo Pedro Mamani Garcia', 'comuna': 'Colchane', 'region': 'De Tarapaca', 'partido': 'Evolucion Politica', 'pacto': 'ZZI. Independientes'}
+    {'nombre': 'Patricio Elias Ferreira Rivera', 'comuna': 'Alto Hospicio', 'region': 'De Tarapaca', 'partido': 'Partido Democrata Cristiano', 'pacto': 'H. Contigo Chile Mejor'}
+    {'nombre': 'Evelyn Mamani Viza', 'comuna': 'Camiña', 'region': 'De Tarapaca', 'partido': 'Independientes', 'pacto': 'ZZI. Independientes'}
+    {'nombre': 'Teofilo Pedro Mamani Garcia', 'comuna': 'Colchane', 'region': 'De Tarapaca', 'partido': 'Independientes', 'pacto': 'ZZI. Independientes'}
 Servel: concejales electos 2024
+  2263 filas (acumulado 2263)
   13849 filas (acumulado 13849)
+  candidaturas con partido: 13849; con más de un partido: 0
   2257 electos
-    {'nombre': 'Alfonso Reyes Olivares', 'comuna': 'Llay-Llay', 'region': 'De Valparaiso', 'partido': 'Evolucion Politica', 'pacto': 'T. Tu Comuna Radical', 'subpacto': '---'}
-    {'nombre': 'Tiare Carolina Hernandez Nieto', 'comuna': 'San Joaquin', 'region': 'Metropolitana de Santiago', 'partido': 'Evolucion Politica', 'pacto': 'U. Chile Mucho Mejor', 'subpacto': 'PS e Independientes'}
-    {'nombre': 'Eduardo Alfredo Villalobos Flores', 'comuna': 'San Joaquin', 'region': 'Metropolitana de Santiago', 'partido': 'Evolucion Politica', 'pacto': 'U. Chile Mucho Mejor', 'subpacto': 'PS e Independientes'}
+    {'nombre': 'Alfonso Reyes Olivares', 'comuna': 'Llay-Llay', 'region': 'De Valparaiso', 'partido': 'Independientes', 'pacto': 'T. Tu Comuna Radical'}
+    {'nombre': 'Tiare Carolina Hernandez Nieto', 'comuna': 'San Joaquin', 'region': 'Metropolitana de Santiago', 'partido': 'Partido Socialista de Chile', 'pacto': 'U. Chile Mucho Mejor'}
+    {'nombre': 'Eduardo Alfredo Villalobos Flores', 'comuna': 'San Joaquin', 'region': 'Metropolitana de Santiago', 'partido': 'Partido Socialista de Chile', 'pacto': 'U. Chile Mucho Mejor'}
 OK
