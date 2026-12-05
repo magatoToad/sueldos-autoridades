@@ -108,7 +108,7 @@ def diputados() -> list[dict]:
             "territorio": None,
             "dieta_bruta": DIETA["monto"],
             "enlaces": {
-                "Gastos operacionales, personal de apoyo y asesorías": CAMARA_FICHA.format(id=did),
+                "Gastos, personal y asesorías": CAMARA_FICHA.format(id=did),
             },
         }
     return list(salida.values())
@@ -118,17 +118,16 @@ def senadores() -> list[dict]:
     datos = json.loads((DATA / "senadores.json").read_text(encoding="utf-8"))
     salida = []
     for i, s in enumerate(datos["senadores"], 1):
-        partes = s["nombre"].split()
         salida.append({
             "id": f"S{i}",
             "camara": "Senado",
             "nombre": s["nombre"],
-            "apellidos": " ".join(partes[-2:]) if len(partes) > 2 else s["nombre"],
+            "apellidos": s["apellidos"],
             "partido": s["partido"],
             "territorio": f'Circunscripción {s["circunscripcion"]} · {s["region"]}',
             "dieta_bruta": DIETA["monto"],
             "enlaces": {
-                "Dieta mensual (bruta y líquida)": DIETA["fuente"],
+                "Dieta bruta y líquida": DIETA["fuente"],
                 "Gastos operacionales": SENADO_GASTOS,
                 "Personal de apoyo": SENADO_APOYO,
             },

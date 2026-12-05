@@ -73,7 +73,7 @@ tr.detalle td { background: #fbfaf7; white-space: normal; text-align: left; }
   th, td { padding: 10px; }
 }
 
-td.enlaces { white-space: normal; min-width: 220px; }
+td.enlaces { white-space: nowrap; }
 td.enlaces a { display: block; color: var(--acento); font-size: .84rem; text-decoration: none; padding: 1px 0; }
 td.enlaces a:hover { text-decoration: underline; }
 td.enlaces a::after { content: " ↗"; font-size: .75em; }
