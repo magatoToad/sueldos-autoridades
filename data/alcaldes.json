@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05T01:34:28+00:00",
+ "generado": "2026-12-05T01:41:25+00:00",
  "fuente": "https://opendata.portaltransparencia.cl/dataset/transparencia-activa-publicada-en-el-portal",
  "total_comunas": 345,
  "alcaldes": [
@@ -2175,7 +2175,7 @@
   {
    "codigo": "MU017",
    "comuna": "Cabo de Hornos y Antártica",
-   "region": "Magallanes",
+   "region": "Magallanes y la Antártica Chilena",
    "nombre": "Jaime Patricio Fernandez Alarcon",
    "cargo": "Alcalde",
    "bruta": 7777025,
@@ -2191,7 +2191,7 @@
   {
    "codigo": "MU130",
    "comuna": "Laguna Blanca",
-   "region": "Magallanes",
+   "region": "Magallanes y la Antártica Chilena",
    "nombre": "Fernando Ivan Ojeda Gonzalez",
    "cargo": "Alcalde",
    "bruta": 9341371,
@@ -2207,7 +2207,7 @@
   {
    "codigo": "MU225",
    "comuna": "Porvenir",
-   "region": "Magallanes",
+   "region": "Magallanes y la Antártica Chilena",
    "nombre": "Jose Gabriel Parada Aguilar",
    "cargo": "Alcalde",
    "bruta": 9236210,
@@ -2223,7 +2223,7 @@
   {
    "codigo": "MU227",
    "comuna": "Primavera",
-   "region": "Magallanes",
+   "region": "Magallanes y la Antártica Chilena",
    "nombre": "Karina Paola Fernandez Marin",
    "cargo": "Alcalde",
    "bruta": 8209308,
@@ -2239,7 +2239,7 @@
   {
    "codigo": "MU234",
    "comuna": "Puerto Natales",
-   "region": "Magallanes",
+   "region": "Magallanes y la Antártica Chilena",
    "nombre": "Ana Ester Mayorga Bahamonde",
    "cargo": "Alcaldesa",
    "bruta": 8464268,
@@ -2255,7 +2255,7 @@
   {
    "codigo": "MU239",
    "comuna": "Punta Arenas",
-   "region": "Magallanes",
+   "region": "Magallanes y la Antártica Chilena",
    "nombre": "Claudio Andres Radonich Jimenez",
    "cargo": "Alcalde",
    "bruta": 11927785,
@@ -2271,7 +2271,7 @@
   {
    "codigo": "MU275",
    "comuna": "Río Verde",
-   "region": "Magallanes",
+   "region": "Magallanes y la Antártica Chilena",
    "nombre": "Silvia Tatiana Vasquez Barrientos",
    "cargo": "Alcalde",
    "bruta": 10373458,
@@ -2287,7 +2287,7 @@
   {
    "codigo": "MU288",
    "comuna": "San Gregorio",
-   "region": "Magallanes",
+   "region": "Magallanes y la Antártica Chilena",
    "nombre": "Jeannette Isabel Andrade Ruiz",
    "cargo": "Alcaldesa",
    "bruta": 10492903,
@@ -2303,7 +2303,7 @@
   {
    "codigo": "MU320",
    "comuna": "Timaukel",
-   "region": "Magallanes",
+   "region": "Magallanes y la Antártica Chilena",
    "nombre": "Luis Segundo Barria Andrade",
    "cargo": "Alcalde",
    "bruta": 8110213,
@@ -2319,7 +2319,7 @@
   {
    "codigo": "MU325",
    "comuna": "Torres del Paine",
-   "region": "Magallanes",
+   "region": "Magallanes y la Antártica Chilena",
    "nombre": "Anahí Marcela Cárdenas Rodríguez",
    "cargo": "Alcaldesa",
    "bruta": 10397350,
@@ -2666,22 +2666,6 @@
    "grado": "4",
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU283"
-  },
-  {
-   "codigo": "MU290",
-   "comuna": "San Javier",
-   "region": "Maule",
-   "nombre": "Luis Reveliño Alarcón Núñez",
-   "cargo": "Alcalde",
-   "bruta": 9781336,
-   "liquida": 7615654,
-   "periodo": [
-    2026,
-    10
-   ],
-   "grado": "4",
-   "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU290"
   },
   {
    "codigo": "MU312",
@@ -3480,7 +3464,7 @@
   {
    "codigo": "MU044",
    "comuna": "Chimbarongo",
-   "region": "OHiggins",
+   "region": "O'Higgins",
    "nombre": "Marco Antonio Contreras Jorquera",
    "cargo": "Alcalde",
    "bruta": 6711426,
@@ -3496,7 +3480,7 @@
   {
    "codigo": "MU039",
    "comuna": "Chépica",
-   "region": "OHiggins",
+   "region": "O'Higgins",
    "nombre": "Fabian Andres Soto Gonzalez",
    "cargo": "Alcalde",
    "bruta": 5925624,
@@ -3512,7 +3496,7 @@
   {
    "codigo": "MU051",
    "comuna": "Codegua",
-   "region": "OHiggins",
+   "region": "O'Higgins",
    "nombre": "Jose Alexander Flores Osorio",
    "cargo": "Alcalde",
    "bruta": 8342343,
@@ -3528,7 +3512,7 @@
   {
    "codigo": "MU054",
    "comuna": "Coinco",
-   "region": "OHiggins",
+   "region": "O'Higgins",
    "nombre": "Juan Exequiel Abarca Padilla",
    "cargo": "Alcalde",
    "bruta": 9449750,
@@ -3544,7 +3528,7 @@
   {
    "codigo": "MU059",
    "comuna": "Coltauco",
-   "region": "OHiggins",
+   "region": "O'Higgins",
    "nombre": "Felix Andres Sanchez Vergara",
    "cargo": "Alcalde",
    "bruta": 10619983,
@@ -3560,7 +3544,7 @@
   {
    "codigo": "MU081",
    "comuna": "Doñihue",
-   "region": "OHiggins",
+   "region": "O'Higgins",
    "nombre": "Ricardo Boris Acuña Gonzalez",
    "cargo": "Alcalde",
    "bruta": 7391657,
@@ -3576,7 +3560,7 @@
   {
    "codigo": "MU100",
    "comuna": "Graneros",
-   "region": "OHiggins",
+   "region": "O'Higgins",
    "nombre": "Juan Marcelo Minanir Matus",
    "cargo": "Alcalde",
    "bruta": 5895578,
@@ -3592,7 +3576,7 @@
   {
    "codigo": "MU119",
    "comuna": "La Estrella",
-   "region": "OHiggins",
+   "region": "O'Higgins",
    "nombre": "Valentin Geronimo Vidal Rubio",
    "cargo": "Alcalde",
    "bruta": 5895578,
@@ -3608,7 +3592,7 @@
   {
    "codigo": "MU134",
    "comuna": "Las Cabras",
-   "region": "OHiggins",
+   "region": "O'Higgins",
    "nombre": "Juan Pablo Flores Astorga",
    "cargo": "Alcalde",
    "bruta": 10170360,
@@ -3624,7 +3608,7 @@
   {
    "codigo": "MU141",
    "comuna": "Litueche",
-   "region": "OHiggins",
+   "region": "O'Higgins",
    "nombre": "Rodrigo Alejandro Palominos Vidal",
    "cargo": "Alcalde",
    "bruta": 5955670,
@@ -3640,7 +3624,7 @@
   {
    "codigo": "MU147",
    "comuna": "Lolol",
-   "region": "OHiggins",
+   "region": "O'Higgins",
    "nombre": "Jose Alfredo Roman Chavez",
    "cargo": "Alcalde",
    "bruta": 9449750,
@@ -3656,7 +3640,7 @@
   {
    "codigo": "MU160",
    "comuna": "Machalí",
-   "region": "OHiggins",
+   "region": "O'Higgins",
    "nombre": "Juan Carlos Abud Parra",
    "cargo": "Alcalde",
    "bruta": 10636864,
@@ -3672,7 +3656,7 @@
   {
    "codigo": "MU164",
    "comuna": "Malloa",
-   "region": "OHiggins",
+   "region": "O'Higgins",
    "nombre": "Luis Manuel Barra Villanueva",
    "cargo": "Alcalde",
    "bruta": 6679574,
@@ -3688,7 +3672,7 @@
   {
    "codigo": "MU165",
    "comuna": "Marchige",
-   "region": "OHiggins",
+   "region": "O'Higgins",
    "nombre": "Sebastian Hernan Flores Labarca",
    "cargo": "Alcalde",
    "bruta": 6647722,
@@ -3704,7 +3688,7 @@
   {
    "codigo": "MU176",
    "comuna": "Mostazal",
-   "region": "OHiggins",
+   "region": "O'Higgins",
    "nombre": "Veronica del Pilar Arroyo Arancibia",
    "cargo": "Alcalde",
    "bruta": 7459849,
@@ -3719,7 +3703,7 @@
   {
    "codigo": "MU179",
    "comuna": "Nancagua",
-   "region": "OHiggins",
+   "region": "O'Higgins",
    "nombre": "Gabriel Antonio Ahumada Diaz",
    "cargo": "Alcalde",
    "bruta": 9740671,
@@ -3735,14 +3719,14 @@
   {
    "codigo": "MU180",
    "comuna": "Navidad",
-   "region": "OHiggins",
-   "nombre": "Carlos Patricio Catalan Nuñez",
+   "region": "O'Higgins",
+   "nombre": "Yanko Antonio Blumen Antivilo",
    "cargo": "Alcalde",
-   "bruta": 9007507,
-   "liquida": 7077403,
+   "bruta": 10607932,
+   "liquida": 8206655,
    "periodo": [
     2026,
-    10
+    7
    ],
    "grado": "4",
    "revisar": false,
@@ -3751,7 +3735,7 @@
   {
    "codigo": "MU188",
    "comuna": "Olivar",
-   "region": "OHiggins",
+   "region": "O'Higgins",
    "nombre": "María Estrella Montero Carrasco",
    "cargo": "Alcaldesa",
    "bruta": 9449752,
@@ -3767,7 +3751,7 @@
   {
    "codigo": "MU199",
    "comuna": "Palmilla",
-   "region": "OHiggins",
+   "region": "O'Higgins",
    "nombre": "Carlos Carrero Perez",
    "cargo": "Alcalde",
    "bruta": 5895578,
@@ -3783,7 +3767,7 @@
   {
    "codigo": "MU203",
    "comuna": "Paredones",
-   "region": "OHiggins",
+   "region": "O'Higgins",
    "nombre": "Moises Antonio Carvacho Vargas",
    "cargo": "Alcalde",
    "bruta": 8506843,
@@ -3799,7 +3783,7 @@
   {
    "codigo": "MU213",
    "comuna": "Peralillo",
-   "region": "OHiggins",
+   "region": "O'Higgins",
    "nombre": "Claudio Abraham Cumsille Chomali",
    "cargo": "Alcalde",
    "bruta": 9449750,
@@ -3815,7 +3799,7 @@
   {
    "codigo": "MU216",
    "comuna": "Peumo",
-   "region": "OHiggins",
+   "region": "O'Higgins",
    "nombre": "Fermin Alejandro Carreño Carreño",
    "cargo": "Alcalde",
    "bruta": 8633559,
@@ -3831,7 +3815,7 @@
   {
    "codigo": "MU218",
    "comuna": "Pichidegua",
-   "region": "OHiggins",
+   "region": "O'Higgins",
    "nombre": "Ruben Adolfo Ceron Gonzalez",
    "cargo": "Alcalde",
    "bruta": 9417902,
@@ -3846,7 +3830,7 @@
   {
    "codigo": "MU219",
    "comuna": "Pichilemu",
-   "region": "OHiggins",
+   "region": "O'Higgins",
    "nombre": "Roberto Cordova Carreño",
    "cargo": "Alcalde",
    "bruta": 9417899,
@@ -3861,7 +3845,7 @@
   {
    "codigo": "MU223",
    "comuna": "Placilla",
-   "region": "OHiggins",
+   "region": "O'Higgins",
    "nombre": "Marcelo Andres Gonzalez Farias",
    "cargo": "Alcalde",
    "bruta": 8342343,
@@ -3877,7 +3861,7 @@
   {
    "codigo": "MU237",
    "comuna": "Pumanque",
-   "region": "OHiggins",
+   "region": "O'Higgins",
    "nombre": "Victor Gonzalo Baraona Bezanilla",
    "cargo": "Alcalde",
    "bruta": 8695345,
@@ -3893,7 +3877,7 @@
   {
    "codigo": "MU260",
    "comuna": "Rancagua",
-   "region": "OHiggins",
+   "region": "O'Higgins",
    "nombre": "Raimundo Agliati Marchant",
    "cargo": "Alcalde",
    "bruta": 11133767,
@@ -3909,7 +3893,7 @@
   {
    "codigo": "MU266",
    "comuna": "Rengo",
-   "region": "OHiggins",
+   "region": "O'Higgins",
    "nombre": "Enrique del Barrio Hernandez",
    "cargo": "Alcalde",
    "bruta": 10979436,
@@ -3924,7 +3908,7 @@
   {
    "codigo": "MU267",
    "comuna": "Requínoa",
-   "region": "OHiggins",
+   "region": "O'Higgins",
    "nombre": "Waldo Antonio Valdivia Montecinos",
    "cargo": "Alcalde",
    "bruta": 6357846,
@@ -3940,7 +3924,7 @@
   {
    "codigo": "MU287",
    "comuna": "San Fernando",
-   "region": "OHiggins",
+   "region": "O'Higgins",
    "nombre": "Pablo Francisco Silva Perez",
    "cargo": "Alcalde",
    "bruta": 10636864,
@@ -3956,7 +3940,7 @@
   {
    "codigo": "MU303",
    "comuna": "San Vicente de Tagua Tagua",
-   "region": "OHiggins",
+   "region": "O'Higgins",
    "nombre": "Guido Hernan Carreño Reyes",
    "cargo": "Alcalde",
    "bruta": 10638037,
@@ -3972,7 +3956,7 @@
   {
    "codigo": "MU305",
    "comuna": "Santa Cruz",
-   "region": "OHiggins",
+   "region": "O'Higgins",
    "nombre": "Yamil Andres Ethit Romero",
    "cargo": "Alcalde",
    "bruta": 10447204,
@@ -4606,22 +4590,6 @@
    "grado": "4",
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU309"
-  },
-  {
-   "codigo": "MU332",
-   "comuna": "Valparaíso",
-   "region": "Valparaíso",
-   "nombre": "Camila Tatiana Nieto Hernández",
-   "cargo": "Alcalde",
-   "bruta": 9806632,
-   "liquida": 7630093,
-   "periodo": [
-    2026,
-    10
-   ],
-   "grado": "2",
-   "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU332"
   },
   {
    "codigo": "MU338",
