@@ -1,80 +1,223 @@
 (() => {
   const CLP = new Intl.NumberFormat("es-CL", { style: "currency", currency: "CLP", maximumFractionDigits: 0 });
+  const MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
   const $ = (id) => document.getElementById(id);
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const plano = (s) => (s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
-  const fechaLarga = (s) => new Date(s.length === 10 ? s + "T12:00:00" : s)
-    .toLocaleDateString("es-CL", { day: "numeric", month: "long", year: "numeric" });
+  const fecha = (s) => new Date(s.length === 10 ? s + "T12:00:00" : s).toLocaleDateString("es-CL", { day: "numeric", month: "long", year: "numeric" });
+  const mes = (p) => (p ? `${MESES[p[1] - 1]} ${p[0]}` : "");
+  const plata = (v) => (v == null ? `<span class="sin-dato">sin dato</span>` : CLP.format(v));
+  const enlace = (u, t) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`;
+  const promedio = (a) => (a.length ? a.reduce((x, y) => x + y, 0) / a.length : null);
+  const tarjeta = ([e, v, n]) => `<div class="tarjeta"><div class="etiqueta">${e}</div><div class="valor">${v}</div><div class="nota">${n || ""}</div></div>`;
 
-  let datos = [];
-  let orden = { campo: "nombre", asc: true };
+  const cache = {};
+  const cargar = (archivo) => (cache[archivo] ||= fetch(`data/${archivo}`, { cache: "no-cache" })
+    .then((r) => (r.ok ? r.json() : null)).catch(() => null));
 
-  fetch("data/parlamentarios.json", { cache: "no-cache" })
-    .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
-    .then(iniciar)
-    .catch(() => {
-      $("actualizado").textContent = "Los datos aún no están disponibles. Vuelve a intentarlo en unos minutos.";
+  // ------------------------------------------------------------------ vistas
+
+  const VISTAS = {
+    parlamentarios: {
+      archivo: "parlamentarios.json",
+      cifra: (j) => `${j.parlamentarios.length} parlamentarios`,
+      filas: (j) => j.parlamentarios,
+      orden: { campo: "apellidos", asc: true },
+      buscarEn: (p) => p.nombre,
+      filtros: (j) => [
+        { id: "camara", etiqueta: "Cámara", valor: (p) => p.camara, opciones: ["Senado", "Cámara de Diputadas y Diputados"] },
+        { id: "partido", etiqueta: "Partido", valor: (p) => p.partido },
+      ],
+      encabezado: (j) => `
+        <h2>Parlamentarios</h2>
+        <p class="vista-intro">La dieta es la remuneración de diputados y senadores, y es la misma para ambos.
+        Los gastos operacionales, el personal de apoyo y las asesorías se revisan en la ficha oficial de cada parlamentario.</p>
+        <p class="actualizado">Lista de diputados revisada el <strong>${fecha(j.generado)}</strong> ·
+        Dieta vigente desde el ${fecha(j.dieta.vigente_desde)} (${enlace(j.dieta.fuente, "fuente")})</p>`,
+      resumen: (j) => {
+        const d = j.dieta.monto, n = j.parlamentarios.length;
+        const dip = j.parlamentarios.filter((p) => p.id[0] === "D").length;
+        return [
+          ["Dieta bruta mensual", CLP.format(d), "Igual para diputados y senadores"],
+          ["Dieta bruta anual", CLP.format(d * 12), "Por parlamentario"],
+          ["Parlamentarios", n, `${dip} diputados · ${n - dip} senadores`],
+          ["Total en dietas al año", CLP.format(d * 12 * n), "Solo dietas, sin asignaciones"],
+        ];
+      },
+      columnas: [
+        { t: "Nombre", campo: "apellidos", izq: true, html: (p) => `<strong>${esc(p.nombre)}</strong>${p.territorio ? `<span class="sub">${esc(p.territorio)}</span>` : ""}` },
+        { t: "Cámara", campo: "camara", izq: true, html: (p) => p.id[0] === "S" ? `<span class="chip senado">Senado</span>` : `<span class="chip camara">Cámara</span>` },
+        { t: "Partido", campo: "partido", izq: true, movil: false, html: (p) => esc(p.partido || "—") },
+        { t: "Dieta bruta mensual", campo: "dieta_bruta", html: (p) => plata(p.dieta_bruta) },
+        { t: "Gastos y personal (fuente oficial)", izq: true, clase: "enlaces", html: (p) => Object.entries(p.enlaces || {}).map(([t, u]) => enlace(u, t)).join("") },
+      ],
+      notas: `
+        <li><strong>Dieta parlamentaria:</strong> por el artículo 62 de la Constitución es la misma para diputados y senadores. El monto es el que publica el Senado en su página de transparencia.</li>
+        <li><strong>Gastos operacionales, personal de apoyo y asesorías:</strong> son asignaciones parlamentarias. Según la Resolución N°12 del Consejo Resolutivo de Asignaciones Parlamentarias, son recursos para el ejercicio de la función parlamentaria y no ingresan al patrimonio del parlamentario. Cada cámara los publica mes a mes en la ficha enlazada.</li>
+        <li>La lista de diputados y su militancia se actualizan cada mes desde los datos abiertos de la Cámara (opendata.camara.cl). La lista de senadores se revisa a mano desde senado.cl.</li>`,
+    },
+
+    alcaldes: {
+      archivo: "alcaldes.json",
+      cifra: (j) => `${j.alcaldes.length} comunas con datos`,
+      filas: (j) => j.alcaldes,
+      orden: { campo: "bruta", asc: false },
+      buscarEn: (p) => `${p.comuna} ${p.nombre}`,
+      filtros: () => [{ id: "region", etiqueta: "Región", valor: (p) => p.region }],
+      encabezado: (j) => `
+        <h2>Alcaldes</h2>
+        <p class="vista-intro">Remuneración bruta mensual informada por cada municipalidad. Varía entre comunas según el grado de la escala municipal y las asignaciones de cada una.</p>
+        <p class="actualizado">Datos revisados el <strong>${fecha(j.generado)}</strong> ·
+        Fuente: ${enlace(j.fuente, "datos abiertos del Portal de Transparencia")}</p>`,
+      resumen: (j) => {
+        const v = j.alcaldes.map((a) => a.bruta).filter(Boolean);
+        const max = j.alcaldes.reduce((a, b) => (b.bruta > (a?.bruta || 0) ? b : a), null);
+        const min = j.alcaldes.reduce((a, b) => (b.bruta && b.bruta < (a?.bruta || Infinity) ? b : a), null);
+        return [
+          ["Comunas con datos", `${j.alcaldes.length} de ${j.total_comunas}`, "Las demás no publican el dato en el Portal"],
+          ["Promedio bruto mensual", CLP.format(promedio(v)), "Entre las comunas con datos"],
+          ["Más alto", CLP.format(max.bruta), esc(max.comuna)],
+          ["Más bajo", CLP.format(min.bruta), esc(min.comuna)],
+        ];
+      },
+      columnas: [
+        { t: "Comuna", campo: "comuna", izq: true, html: (p) => `<strong>${esc(p.comuna)}</strong><span class="sub">${esc(p.region)}</span>` },
+        { t: "Alcalde o alcaldesa", campo: "nombre", izq: true, html: (p) => `${esc(p.nombre)}<span class="sub">${esc(p.cargo)}${p.grado ? ` · grado ${esc(p.grado)}` : ""}</span>` },
+        { t: "Bruto mensual", campo: "bruta", html: (p) => `${plata(p.bruta)}<span class="sub">${mes(p.periodo)}</span>` },
+        { t: "Líquido", campo: "liquida", movil: false, html: (p) => plata(p.liquida) },
+        { t: "Fuente", izq: true, clase: "enlaces", html: (p) => enlace(p.fuente, "Transparencia del municipio") },
+      ],
+      notas: `
+        <li><strong>Remuneración bruta:</strong> es el total antes de impuestos y cotizaciones, e incluye las asignaciones del cargo. El líquido es lo que efectivamente se recibe.</li>
+        <li>Cada fila muestra el mes más reciente que publicó esa municipalidad. Algunas publican con atraso, por eso los meses pueden diferir.</li>
+        <li>Si una comuna no aparece, es porque su municipalidad no informó la remuneración del alcalde en los datos abiertos del Portal de Transparencia.</li>
+        <li>Los datos vienen de lo que cada municipalidad publica por Ley de Transparencia y se actualizan cada mes. Si ves un error, la fuente enlazada es la referencia oficial.</li>`,
+    },
+
+    consejeros: {
+      archivo: "consejeros.json",
+      cifra: (j) => `${j.consejeros.length} consejeros con datos`,
+      filas: (j) => j.consejeros,
+      orden: { campo: "region", asc: true },
+      buscarEn: (p) => p.nombre,
+      filtros: () => [{ id: "region", etiqueta: "Región", valor: (p) => p.region }],
+      encabezado: (j) => `
+        <h2>Consejeros regionales</h2>
+        <p class="vista-intro">Los consejeros regionales no tienen sueldo: reciben una dieta fijada por la Ley 19.175, que depende de su asistencia a sesiones del consejo y de comisiones.</p>
+        <p class="actualizado">Datos revisados el <strong>${fecha(j.generado)}</strong> ·
+        Fuente: ${enlace(j.fuente, "datos abiertos del Portal de Transparencia")}</p>`,
+      resumen: (j) => {
+        const v = j.consejeros.map((a) => a.bruta).filter(Boolean);
+        const regiones = new Set(j.consejeros.map((c) => c.region)).size;
+        return [
+          ["Consejeros con datos", j.consejeros.length, `${regiones} regiones`],
+          ["Dieta bruta promedio", CLP.format(promedio(v)), "Mensual, según asistencia"],
+          ["Más alta", CLP.format(Math.max(...v)), "Mensual"],
+          ["Más baja", CLP.format(Math.min(...v)), "Mensual"],
+        ];
+      },
+      columnas: [
+        { t: "Nombre", campo: "nombre", izq: true, html: (p) => `<strong>${esc(p.nombre)}</strong><span class="sub">${esc(p.cargo)}</span>` },
+        { t: "Región", campo: "region", izq: true, html: (p) => esc(p.region) },
+        { t: "Dieta bruta", campo: "bruta", html: (p) => `${plata(p.bruta)}<span class="sub">${mes(p.periodo)}</span>` },
+        { t: "Líquido", campo: "liquida", movil: false, html: (p) => plata(p.liquida) },
+        { t: "Fuente", izq: true, clase: "enlaces", html: (p) => enlace(p.fuente, "Transparencia del gobierno regional") },
+      ],
+      notas: `
+        <li><strong>Dieta:</strong> según el artículo 39 de la Ley 19.175, corresponde a 20 UTM mensuales por asistir a las sesiones del consejo, más 4 UTM por cada sesión de comisión, con un máximo de 12 UTM al mes. El presidente del consejo recibe un 20% más.</li>
+        <li>Por eso la dieta cambia de un mes a otro según la asistencia. Cada fila muestra el mes más reciente que publicó el gobierno regional.</li>
+        <li>Si falta algún consejero, es porque su gobierno regional no lo informó en los datos abiertos del Portal de Transparencia.</li>`,
+    },
+  };
+
+  // ------------------------------------------------------------------ cifras del selector
+
+  Object.entries(VISTAS).forEach(([clave, v]) => cargar(v.archivo).then((j) => {
+    $(`cifra-${clave}`).textContent = j ? v.cifra(j) : "Datos en preparación";
+  }));
+
+  // ------------------------------------------------------------------ navegación
+
+  window.addEventListener("hashchange", () => {
+    mostrar();
+    if (window.innerWidth < 760) $("vista").scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+  mostrar();
+
+  function mostrar() {
+    const clave = location.hash.slice(1);
+    document.querySelectorAll(".opcion").forEach((a) => {
+      const activa = a.dataset.vista === clave;
+      a.classList.toggle("activa", activa);
+      a.setAttribute("aria-selected", activa);
     });
+    const v = VISTAS[clave];
+    if (!v) {
+      $("vista").innerHTML = `<p class="vista-vacia">Elige una de las opciones de arriba para ver el detalle.</p>`;
+      return;
+    }
+    $("vista").innerHTML = `<p class="vista-vacia">Cargando…</p>`;
+    cargar(v.archivo).then((j) => {
+      if (location.hash.slice(1) !== clave) return;
+      if (!j) {
+        $("vista").innerHTML = `<p class="vista-vacia">Estos datos todavía se están preparando. Vuelve a intentarlo más tarde.</p>`;
+        return;
+      }
+      pintarVista(v, j);
+    });
+  }
 
-  function iniciar(j) {
-    datos = j.parlamentarios;
-    const d = j.dieta;
-    $("actualizado").innerHTML =
-      `Lista de diputados revisada el <strong>${fechaLarga(j.generado)}</strong> · ` +
-      `Dieta vigente desde el ${fechaLarga(d.vigente_desde)} (<a href="${esc(d.fuente)}" target="_blank" rel="noopener">fuente</a>)`;
-
-    const dip = datos.filter((p) => p.id.startsWith("D")).length;
-    const sen = datos.length - dip;
-    $("resumen").innerHTML = [
-      ["Dieta bruta mensual", CLP.format(d.monto), "Igual para diputados y senadores"],
-      ["Dieta bruta anual", CLP.format(d.monto * 12), "Por parlamentario"],
-      ["Parlamentarios", datos.length, `${dip} diputados · ${sen} senadores`],
-      ["Total en dietas al año", CLP.format(d.monto * 12 * datos.length), "Solo dietas, sin asignaciones"],
-    ].map(([e, v, n]) => `<div class="tarjeta"><div class="etiqueta">${e}</div><div class="valor">${v}</div><div class="nota">${esc(n)}</div></div>`).join("");
-
-    const partidos = [...new Set(datos.map((p) => p.partido).filter(Boolean))].sort((a, b) => a.localeCompare(b, "es"));
-    $("partido").insertAdjacentHTML("beforeend", partidos.map((p) => `<option>${esc(p)}</option>`).join(""));
-
-    ["buscar", "camara", "partido"].forEach((id) => $(id).addEventListener("input", pintar));
-    document.querySelectorAll("thead th[data-campo]").forEach((th) => th.addEventListener("click", () => {
-      const c = th.dataset.campo;
-      orden = { campo: c, asc: orden.campo === c ? !orden.asc : true };
-      pintar();
+  function pintarVista(v, j) {
+    const filas = v.filas(j);
+    const filtros = v.filtros(j).map((f) => ({
+      ...f,
+      opciones: f.opciones || [...new Set(filas.map(f.valor).filter(Boolean))].sort((a, b) => a.localeCompare(b, "es")),
     }));
-    pintar();
-  }
+    let orden = { ...v.orden };
 
-  function filtrados() {
-    const q = plano($("buscar").value.trim());
-    const cam = $("camara").value, par = $("partido").value;
-    return datos.filter((p) =>
-      (!q || plano(p.nombre).includes(q)) && (!cam || p.camara === cam) && (!par || p.partido === par));
-  }
+    $("vista").innerHTML = `
+      <div class="vista-encabezado">${v.encabezado(j)}</div>
+      <div class="resumen">${v.resumen(j).map(tarjeta).join("")}</div>
+      <div class="filtros">
+        <label class="buscar"><span>Buscar</span><input id="f-buscar" type="search" placeholder="Escribe un nombre${v === VISTAS.alcaldes ? " o una comuna" : ""}" autocomplete="off"></label>
+        ${filtros.map((f) => `<label><span>${f.etiqueta}</span><select id="f-${f.id}"><option value="">Todas</option>${f.opciones.map((o) => `<option>${esc(o)}</option>`).join("")}</select></label>`).join("")}
+      </div>
+      <p class="conteo" id="conteo"></p>
+      <div class="tabla-contenedor"><table>
+        <thead><tr>${v.columnas.map((c, i) => `<th data-i="${i}" class="${c.izq ? "izq" : ""} ${c.movil === false ? "ocultar-movil" : ""} ${c.campo ? "ordenable" : ""}">${c.t}</th>`).join("")}</tr></thead>
+        <tbody id="cuerpo"></tbody>
+      </table></div>
+      <section class="notas"><h3>Cómo leer estos datos</h3><ul>${v.notas}</ul></section>`;
 
-  function comparar(a, b) {
-    const clave = orden.campo === "nombre" ? "apellidos" : orden.campo;
-    const r = String(a[clave] ?? "").localeCompare(String(b[clave] ?? ""), "es");
-    return orden.asc ? r : -r;
-  }
+    const pintarFilas = () => {
+      const q = plano($("f-buscar").value.trim());
+      const lista = filas.filter((p) => (!q || plano(v.buscarEn(p)).includes(q))
+        && filtros.every((f) => { const s = $(`f-${f.id}`).value; return !s || f.valor(p) === s; }));
+      lista.sort((a, b) => {
+        const x = a[orden.campo], y = b[orden.campo];
+        if (x == null) return 1;
+        if (y == null) return -1;
+        const r = typeof x === "number" ? x - y : String(x).localeCompare(String(y), "es");
+        return orden.asc ? r : -r;
+      });
+      $("conteo").textContent = `${lista.length} de ${filas.length} resultados`;
+      document.querySelectorAll("#vista th").forEach((th) => {
+        const c = v.columnas[th.dataset.i];
+        th.classList.toggle("activo", c.campo === orden.campo);
+        th.classList.toggle("asc", c.campo === orden.campo && orden.asc);
+      });
+      $("cuerpo").innerHTML = lista.map((p) => `<tr>${v.columnas.map((c) =>
+        `<td class="${c.izq ? "izq" : "num"} ${c.movil === false ? "ocultar-movil" : ""} ${c.clase || ""}">${c.html(p)}</td>`).join("")}</tr>`).join("")
+        || `<tr><td colspan="${v.columnas.length}" class="izq sin-dato">No hay resultados con esos filtros.</td></tr>`;
+    };
 
-  function pintar() {
-    const lista = filtrados().sort(comparar);
-    $("conteo").textContent = `${lista.length} de ${datos.length} parlamentarios`;
-    document.querySelectorAll("thead th[data-campo]").forEach((th) => {
-      th.classList.toggle("activo", th.dataset.campo === orden.campo);
-      th.classList.toggle("asc", th.dataset.campo === orden.campo && orden.asc);
-    });
-    $("tabla").tBodies[0].innerHTML = lista.map((p) => {
-      const senado = p.id.startsWith("S");
-      const enlaces = Object.entries(p.enlaces || {})
-        .map(([t, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`).join("");
-      return `<tr>
-        <td class="izq"><strong>${esc(p.nombre)}</strong>${p.territorio ? `<span class="sub">${esc(p.territorio)}</span>` : ""}</td>
-        <td class="izq"><span class="chip ${senado ? "Senado" : "Camara"}">${senado ? "Senado" : "Cámara"}</span></td>
-        <td class="izq ocultar-movil">${esc(p.partido || "—")}</td>
-        <td class="num">${CLP.format(p.dieta_bruta)}</td>
-        <td class="izq enlaces">${enlaces}</td>
-      </tr>`;
-    }).join("");
+    $("f-buscar").addEventListener("input", pintarFilas);
+    filtros.forEach((f) => $(`f-${f.id}`).addEventListener("input", pintarFilas));
+    document.querySelectorAll("#vista th.ordenable").forEach((th) => th.addEventListener("click", () => {
+      const c = v.columnas[th.dataset.i];
+      orden = orden.campo === c.campo ? { campo: c.campo, asc: !orden.asc } : { campo: c.campo, asc: typeof filas[0]?.[c.campo] !== "number" };
+      pintarFilas();
+    }));
+    pintarFilas();
   }
 })();

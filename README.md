@@ -1,6 +1,6 @@
-# Dietas parlamentarias · Chile
+# ¿Cuánto reciben nuestras autoridades? · Chile
 
-Sitio estático (GitHub Pages) con la dieta de los 155 diputados y 50 senadores de Chile y enlaces directos a la ficha oficial de transparencia de cada uno (gastos operacionales, personal de apoyo y asesorías).
+Sitio estático (GitHub Pages) con las dietas y remuneraciones de parlamentarios, alcaldes y consejeros regionales de Chile, con enlace a la fuente oficial de cada dato.
 
 Sitio: https://magatotoad.github.io/sueldos-autoridades/
 
@@ -11,6 +11,7 @@ Sitio: https://magatotoad.github.io/sueldos-autoridades/
 | Diputados y militancia | API de datos abiertos de la Cámara (`opendata.camara.cl`) | Automática, día 15 de cada mes (GitHub Actions) |
 | Senadores, circunscripción y partido | `data/senadores.json`, copiado de senado.cl | A mano, si cambia la composición |
 | Dieta vigente | senado.cl/transparencia/dietas (constante `DIETA` en `scripts/actualizar.py`) | A mano, si cambia el monto |
+| Alcaldes y consejeros regionales | Datos abiertos del Portal de Transparencia (CPLT): `TA_PersonalPlanta.csv` y `TA_Otras_autoridades.csv`, procesados por `scripts/autoridades_locales.py` | Automática, día 15 de cada mes |
 
 El Senado y la Cámara rechazan las consultas automáticas a sus páginas de transparencia, así que los montos de asignaciones no se copian: se enlaza a la ficha oficial. Se incorporarán cuando se obtengan en formato de datos abiertos (solicitud por Ley N° 20.285).
 
