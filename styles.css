@@ -99,4 +99,57 @@ td.enlaces a::after { content: " ↗"; font-size: .75em; }
   .filtros select, .filtros input { min-width: 0; width: 100%; }
   .filtros label { flex: 1 1 100%; }
 }
+/* comparación diputado / senador */
+.comparar { background: var(--papel); border: 1px solid var(--linea); border-radius: var(--radio); padding: 16px 18px; margin-bottom: 22px; }
+.comparar-titulo { font-size: 1.05rem; margin: 0 0 12px; }
+.comparar-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.comparar-col h3 { font-size: .95rem; margin: 0 0 6px; padding-bottom: 6px; border-bottom: 3px solid var(--camara); }
+.comparar-col.senado h3 { border-color: var(--senado); }
+.comparar-col ul, .desglose ul { list-style: none; margin: 0; padding: 0; }
+.comparar-col li, .desglose li { display: flex; justify-content: space-between; gap: 10px; padding: 4px 0; font-size: .9rem; border-bottom: 1px dashed var(--linea); }
+.comparar-col li strong, .desglose li strong { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.comparar-col li.sep { border: 0; padding-top: 10px; font-size: .76rem; text-transform: uppercase; letter-spacing: .05em; color: var(--suave); }
+.comparar-col li.total { border-bottom: 0; font-weight: 700; }
+.nota-chica { font-size: .78rem; color: var(--suave); margin: 6px 0 0; }
+
+/* detalle desplegable en la tabla */
+.desglose { margin-top: 4px; text-align: left; }
+.desglose summary { font-size: .78rem; color: var(--acento); cursor: pointer; text-align: right; }
+.desglose ul { min-width: 230px; margin-top: 6px; }
+.desglose li { font-size: .8rem; }
+.desglose li.txt { display: block; white-space: normal; color: var(--suave); border: 0; max-width: 280px; }
+
+/* primera columna fija al desplazar la tabla */
+th.fija, td.fija { position: sticky; left: 0; z-index: 1; background: var(--papel); }
+thead th.fija { background: #faf9f6; z-index: 2; }
+tbody tr:hover td.fija { background: #fafbfd; }
+
+@media (max-width: 760px) {
+  .comparar-grid { grid-template-columns: 1fr; }
+  .resumen { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .tarjeta { padding: 12px; }
+  .tarjeta .valor { font-size: 1.15rem; }
+
+  /* en el teléfono cada fila es una tarjeta, sin desplazamiento lateral */
+  .tabla-contenedor { background: transparent; border: 0; overflow: visible; }
+  table, tbody, tr, td { display: block; width: 100%; }
+  thead { display: none; }
+  tbody tr { background: var(--papel); border: 1px solid var(--linea); border-radius: var(--radio); margin-bottom: 10px; padding: 6px 12px; }
+  tbody tr:hover { background: var(--papel); }
+  td { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 6px 0; border-bottom: 1px dashed var(--linea); text-align: right; }
+  td:last-child { border-bottom: 0; }
+  td::before { content: attr(data-t); flex: 0 0 40%; text-align: left; font-size: .74rem; color: var(--suave); text-transform: uppercase; letter-spacing: .03em; }
+  td > .v { margin-left: auto; text-align: right; min-width: 0; }
+  td.fija > .v, td.enlaces > .v { margin-left: 0; text-align: left; }
+  td.izq { text-align: right; }
+  td.fija { position: static; display: block; text-align: left; padding: 8px 0; font-size: 1rem; background: transparent; }
+  td.fija::before { content: none; }
+  td.enlaces { display: block; text-align: left; white-space: normal; }
+  td.enlaces::before { display: block; margin-bottom: 2px; }
+  td.enlaces a { display: inline-block; margin-right: 12px; }
+  td .sub { text-align: right; }
+  td.num { white-space: normal; }
+  td.fija .sub { text-align: left; }
+  .desglose summary { text-align: right; }
+}
 .aviso { display: block; font-size: .72rem; color: #9a5b00; }

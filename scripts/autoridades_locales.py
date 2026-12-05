@@ -136,6 +136,29 @@ def registro_alcalde(f, cargo, nombre, bruta, liquida, per, prio=1):
     }
 
 
+def extras_planta(f) -> dict:
+    """Montos que el municipio informa aparte del bruto mensual: remuneración
+    adicional, bonos de incentivo, horas extra y viáticos. El bruto ya incluye
+    las asignaciones del cargo (que se listan en el campo 'asignaciones')."""
+    horas = sum(numero(f.get(c)) or 0 for c in ("Pago extra diurnas", "Pago extra nocturnas", "Pago extra festivas"))
+    asig = re.sub(r"\s+", " ", (f.get("asignaciones") or "")).strip(" .;-")
+    return {
+        "asignaciones_txt": asig[:300] or None,
+        "adicional": numero(f.get("remu_adicional")),
+        "bonos": numero(f.get("remu_bonoin")),
+        "horas_extra": horas or None,
+        "viaticos": numero(f.get("viaticos")),
+    }
+
+
+def completar(r: dict) -> dict:
+    """Total del mes = bruto + lo informado aparte (sin viáticos, que son reembolsos)."""
+    extra = sum(r.get(k) or 0 for k in ("adicional", "bonos", "horas_extra"))
+    r["extras"] = extra or None
+    r["total_bruto"] = (r["bruta"] or 0) + extra
+    return r
+
+
 def mejor(actual, nuevo):
     """Se queda con el periodo más reciente; a igual periodo, el mayor monto bruto."""
     if actual is None:
@@ -174,6 +197,7 @@ def main():
                 "cargo": "Presidente(a) del Consejo" if "presiden" in plano(est) else "Consejero(a) regional",
                 "bruta": bruta,
                 "liquida": numero(f.get("renta_liquida")),
+                "viaticos": numero(f.get("viaticos")),
                 "periodo": list(per),
             })
         elif plano(org).startswith(("municipalidad", "ilustre municipalidad")) and "concejal" in plano(est):
@@ -188,12 +212,14 @@ def main():
                 "cargo": "Concejala" if "concejala" in plano(est) else "Concejal",
                 "bruta": bruta,
                 "liquida": numero(f.get("renta_liquida")),
+                "viaticos": numero(f.get("viaticos")),
                 "periodo": list(per),
             })
         elif plano(org).startswith(("municipalidad", "ilustre municipalidad")) and es_alcalde(est):
             if bruta:
                 cargos_alcalde["otras:" + est] += 1
                 r = registro_alcalde(f, est, nombre, bruta, numero(f.get("renta_liquida")), per, 2)
+                r["viaticos"] = numero(f.get("viaticos"))
                 alcaldes[r["codigo"]] = mejor(alcaldes.get(r["codigo"]), r)
     log(f"  {n} filas; {len(consejeros)} consejeros, {len(concejales)} concejales, {len(alcaldes)} alcaldes")
 
@@ -218,6 +244,7 @@ def main():
         nombre = titulo(" ".join(x for x in (f.get("Nombres"), f.get("Paterno"), f.get("Materno")) if x))
         r = registro_alcalde(f, cargo or est, nombre, bruta, numero(f.get("remuliquida_mensual")), per, prioridad(est))
         r["grado"] = (f.get("grado_eus") or "").strip() or None
+        r.update(extras_planta(f))
         alcaldes[r["codigo"]] = mejor(alcaldes.get(r["codigo"]), r)
     log(f"  {n:,} filas leídas en {time.time() - t0:.0f} s")
     log("Cargos reconocidos como alcalde (top 15):")
@@ -231,6 +258,7 @@ def main():
                      key=lambda x: (x["region"], x["comuna"]))
     for a in lista_a:
         a.pop("_prio", None)
+        completar(a)
         # bajo el mínimo legal de un alcalde grado 6: probable pago parcial o error de carga
         a["revisar"] = a["bruta"] < 3_000_000
     # Consejeros y concejales: solo el mes más reciente informado por cada organismo
@@ -250,6 +278,8 @@ def main():
         # el mínimo legal es 7,8 UTM (~$540.000); montos muy bajos son errores de carga del municipio
         k["revisar"] = k["bruta"] < 400_000
     for x in lista_a + lista_c + lista_k:
+        for k in [k for k, v in x.items() if v is None]:
+            x.pop(k)  # sin campos vacíos para aligerar los archivos
         x["fuente"] = FICHA.format(codigo=x["codigo"])
     log(f"Resultado: {len(lista_a)} alcaldes, {len(lista_c)} consejeros regionales, {len(lista_k)} concejales")
     if len(lista_a) < 50 or len(lista_c) < 50 or len(lista_k) < 300:

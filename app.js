@@ -9,11 +9,25 @@
   const plata = (v) => (v == null ? `<span class="sin-dato">sin dato</span>` : CLP.format(v));
   const enlace = (u, t) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`;
   const promedio = (a) => (a.length ? a.reduce((x, y) => x + y, 0) / a.length : null);
+  const millones = (v) => `$${(v / 1e6).toLocaleString("es-CL", { maximumFractionDigits: 1 })} M`;
+  const partidoHtml = (p) => p.partido
+    ? `${esc(p.partido)}${p.pacto && p.pacto !== p.partido ? `<span class="sub">${esc(p.pacto)}</span>` : ""}`
+    : `<span class="sin-dato">sin dato</span>`;
+  const filaDesglose = ([t, v]) => (v ? `<li><span>${t}</span><strong>${CLP.format(v)}</strong></li>` : "");
   const tarjeta = ([e, v, n]) => `<div class="tarjeta"><div class="etiqueta">${e}</div><div class="valor">${v}</div><div class="nota">${n || ""}</div></div>`;
 
   const cache = {};
   const cargar = (archivo) => (cache[archivo] ||= fetch(`data/${archivo}`, { cache: "no-cache" })
     .then((r) => (r.ok ? r.json() : null)).catch(() => null));
+
+  const desgloseAlcalde = (p) => {
+    const filas = [
+      ["Bruto mensual", p.bruta], ["Remuneración adicional", p.adicional], ["Bonos e incentivos", p.bonos],
+      ["Horas extra", p.horas_extra], ["Viáticos (aparte)", p.viaticos],
+    ].map(filaDesglose).join("");
+    return `<details class="desglose"><summary>ver detalle</summary><ul>${filas}
+      ${p.asignaciones_txt ? `<li class="txt">El bruto incluye: ${esc(p.asignaciones_txt)}</li>` : ""}</ul></details>`;
+  };
 
   // ------------------------------------------------------------------ vistas
 
@@ -23,38 +37,67 @@
       cifra: (j) => `${j.parlamentarios.length} parlamentarios`,
       filas: (j) => j.parlamentarios,
       orden: { campo: "apellidos", asc: true },
-      buscarEn: (p) => p.nombre,
+      buscarEn: (p) => `${p.nombre} ${p.partido}`,
       filtros: (j) => [
         { id: "camara", etiqueta: "Cámara", valor: (p) => p.camara, opciones: ["Senado", "Cámara de Diputadas y Diputados"] },
         { id: "partido", etiqueta: "Partido", valor: (p) => p.partido },
       ],
       encabezado: (j) => `
         <h2>Parlamentarios</h2>
-        <p class="vista-intro">La dieta es la remuneración de diputados y senadores, y es la misma para ambos.
-        Los gastos operacionales, el personal de apoyo y las asesorías se revisan en la ficha oficial de cada parlamentario.</p>
-        <p class="actualizado">Lista de diputados revisada el <strong>${fecha(j.generado)}</strong> ·
-        Dieta vigente desde el ${fecha(j.dieta.vigente_desde)} (${enlace(j.dieta.fuente, "fuente")})</p>`,
+        <p class="vista-intro">La <strong>dieta</strong> (el sueldo) es la misma para diputados y senadores: la Constitución la iguala a la de un ministro de Estado.
+        Lo que sí cambia, y mucho, son las <strong>asignaciones parlamentarias</strong>: el dinero mensual que cada uno administra para personal, asesorías y gastos de oficina.</p>
+        <p class="actualizado">Lista revisada el <strong>${fecha(j.generado)}</strong> ·
+        Dieta vigente desde el ${fecha(j.dieta.vigente_desde)} (${enlace(j.dieta.fuente, "fuente")}) ·
+        Asignaciones ${esc(j.asignaciones.vigencia)} (${enlace(j.asignaciones.fuente, "fuente")})</p>`,
       resumen: (j) => {
-        const d = j.dieta.monto, n = j.parlamentarios.length;
+        const a = j.asignaciones, n = j.parlamentarios.length;
         const dip = j.parlamentarios.filter((p) => p.id[0] === "D").length;
         return [
-          ["Dieta bruta mensual", CLP.format(d), "Igual para diputados y senadores"],
-          ["Dieta bruta anual", CLP.format(d * 12), "Por parlamentario"],
-          ["Parlamentarios", n, `${dip} diputados · ${n - dip} senadores`],
-          ["Total en dietas al año", CLP.format(d * 12 * n), "Solo dietas, sin asignaciones"],
+          ["Dieta bruta mensual", CLP.format(j.dieta.monto), "Igual para diputados y senadores"],
+          ["Dieta líquida aprox.", CLP.format(j.dieta.liquida_estimada), "Tras AFP, salud e impuesto"],
+          ["Asignaciones de un senador", CLP.format(a.Senado.total), "Al mes, además de la dieta"],
+          ["Asignaciones de un diputado", CLP.format(a["Cámara de Diputadas y Diputados"].total), `Al mes · ${dip} diputados y ${n - dip} senadores`],
         ];
       },
+      extra: (j) => {
+        const lado = (titulo, clase, a) => `
+          <div class="comparar-col ${clase}">
+            <h3>${titulo}</h3>
+            <ul>
+              ${filaDesglose(["Dieta bruta", j.dieta.monto])}
+              ${filaDesglose(["Dieta líquida aprox.", j.dieta.liquida_estimada])}
+              <li class="sep"><span>Asignaciones</span></li>
+              ${Object.entries(a.detalle).map(filaDesglose).join("")}
+              <li class="total"><span>Total asignaciones</span><strong>${CLP.format(a.total)}</strong></li>
+              <li class="total"><span>Dieta + asignaciones</span><strong>${CLP.format(j.dieta.monto + a.total)}</strong></li>
+            </ul>
+            <p class="nota-chica">${esc(a.nota || "")}</p>
+          </div>`;
+        return `<section class="comparar" aria-label="Diputado y senador comparados">
+          <h3 class="comparar-titulo">¿En qué se diferencia un senador de un diputado?</h3>
+          <div class="comparar-grid">
+            ${lado("Senador o senadora", "senado", j.asignaciones.Senado)}
+            ${lado("Diputado o diputada", "camara", j.asignaciones["Cámara de Diputadas y Diputados"])}
+          </div></section>`;
+      },
       columnas: [
-        { t: "Nombre", campo: "apellidos", izq: true, html: (p) => `<strong>${esc(p.nombre)}</strong>${p.territorio ? `<span class="sub">${esc(p.territorio)}</span>` : ""}` },
+        { t: "Nombre", campo: "apellidos", izq: true, fija: true, html: (p) => `<strong>${esc(p.nombre)}</strong>${p.territorio ? `<span class="sub">${esc(p.territorio)}</span>` : ""}` },
         { t: "Cámara", campo: "camara", izq: true, html: (p) => p.id[0] === "S" ? `<span class="chip senado">Senado</span>` : `<span class="chip camara">Cámara</span>` },
-        { t: "Partido", campo: "partido", izq: true, movil: false, html: (p) => esc(p.partido || "—") },
-        { t: "Dieta bruta mensual", campo: "dieta_bruta", html: (p) => plata(p.dieta_bruta) },
-        { t: "Gastos y personal (fuente oficial)", izq: true, clase: "enlaces", html: (p) => Object.entries(p.enlaces || {}).map(([t, u]) => enlace(u, t)).join("") },
+        { t: "Partido", campo: "partido", izq: true, html: (p) => esc(p.partido || "—") },
+        { t: "Dieta líquida aprox.", campo: "dieta_liquida", html: (p) => `${plata(p.dieta_liquida)}<span class="sub">bruta ${plata(p.dieta_bruta)}</span>` },
+        { t: "Asignaciones al mes", campo: "asignaciones", html: (p) => {
+          const a = (VISTAS.parlamentarios._j.asignaciones[p.camara] || {}).detalle || {};
+          return `${plata(p.asignaciones)}<span class="sub">${Object.entries(a).map(([k, v]) => `${k.split(" ")[0]} ${millones(v)}`).join(" · ")}</span>`;
+        } },
+        { t: "Dieta + asignaciones", campo: "total_mensual", html: (p) => `<strong>${plata(p.total_mensual)}</strong>` },
+        { t: "Gasto real (fuente oficial)", izq: true, clase: "enlaces", html: (p) => Object.entries(p.enlaces || {}).map(([t, u]) => enlace(u, t)).join("") },
       ],
       notas: `
-        <li><strong>Dieta parlamentaria:</strong> por el artículo 62 de la Constitución es la misma para diputados y senadores. El monto es el que publica el Senado en su página de transparencia.</li>
-        <li><strong>Gastos operacionales, personal de apoyo y asesorías:</strong> son asignaciones parlamentarias. Según la Resolución N°12 del Consejo Resolutivo de Asignaciones Parlamentarias, son recursos para el ejercicio de la función parlamentaria y no ingresan al patrimonio del parlamentario. Cada cámara los publica mes a mes en la ficha enlazada.</li>
-        <li>La lista de diputados y su militancia se actualizan cada mes desde los datos abiertos de la Cámara (opendata.camara.cl). La lista de senadores se revisa a mano desde senado.cl.</li>`,
+        <li><strong>Dieta parlamentaria:</strong> por el artículo 62 de la Constitución es la misma para diputados y senadores. El monto bruto es el que publica el Senado en su página de transparencia.</li>
+        <li><strong>Dieta líquida aproximada:</strong> se calcula restando a la dieta bruta la cotización de AFP (10% más comisión promedio) y de salud (7%), ambas hasta el tope imponible de 90 UF, y el impuesto único de segunda categoría de diciembre de 2026. El líquido real de cada parlamentario varía según su AFP, su plan de salud, ahorro voluntario y descuentos por inasistencias; el Senado y la Cámara lo publican en la ficha oficial.</li>
+        <li><strong>Asignaciones:</strong> son los montos mensuales máximos que fija el Consejo Resolutivo de Asignaciones Parlamentarias para 2026. No son sueldo: financian personal de apoyo, asesorías externas y gastos operacionales (oficina, traslados, combustible, difusión), deben rendirse y no ingresan al patrimonio del parlamentario. El gasto real de cada mes puede ser menor y se revisa en la ficha oficial enlazada.</li>
+        <li><strong>Gastos operacionales:</strong> en diputados se muestra el monto fijo; según el distrito se suman entre $365.202 y $1.339.073. En senadores se muestra el monto base, que varía según la región y circunscripción.</li>
+        <li>La lista de diputados y su partido se actualizan cada mes desde los datos abiertos de la Cámara (opendata.camara.cl). La lista de senadores se revisa a mano desde senado.cl.</li>`,
     },
 
     alcaldes: {
@@ -62,8 +105,11 @@
       cifra: (j) => `${j.alcaldes.length} comunas con datos`,
       filas: (j) => j.alcaldes,
       orden: { campo: "bruta", asc: false },
-      buscarEn: (p) => `${p.comuna} ${p.nombre}`,
-      filtros: () => [{ id: "region", etiqueta: "Región", valor: (p) => p.region }],
+      buscarEn: (p) => `${p.comuna} ${p.nombre} ${p.partido || ""}`,
+      filtros: () => [
+        { id: "region", etiqueta: "Región", valor: (p) => p.region },
+        { id: "partido", etiqueta: "Partido", valor: (p) => p.partido || "Sin dato" },
+      ],
       encabezado: (j) => `
         <h2>Alcaldes</h2>
         <p class="vista-intro">Remuneración bruta mensual informada por cada municipalidad. Varía entre comunas según el grado de la escala municipal y las asignaciones de cada una.</p>
@@ -82,14 +128,19 @@
         ];
       },
       columnas: [
-        { t: "Comuna", campo: "comuna", izq: true, html: (p) => `<strong>${esc(p.comuna)}</strong><span class="sub">${esc(p.region)}</span>` },
+        { t: "Comuna", campo: "comuna", izq: true, fija: true, html: (p) => `<strong>${esc(p.comuna)}</strong><span class="sub">${esc(p.region)}</span>` },
         { t: "Alcalde o alcaldesa", campo: "nombre", izq: true, html: (p) => `${esc(p.nombre)}<span class="sub">${esc(p.cargo)}${p.grado ? ` · grado ${esc(p.grado)}` : ""}</span>` },
-        { t: "Bruto mensual", campo: "bruta", html: (p) => `${plata(p.bruta)}<span class="sub">${mes(p.periodo)}</span>${p.revisar ? `<span class="aviso" title="Monto bajo el mínimo legal de un alcalde: probablemente un pago parcial o un error en lo informado por el municipio">posible pago parcial</span>` : ""}` },
-        { t: "Líquido", campo: "liquida", movil: false, html: (p) => plata(p.liquida) },
+        { t: "Partido", campo: "partido", izq: true, html: partidoHtml },
+        { t: "Bruto mensual", campo: "bruta", html: (p) => `${plata(p.bruta)}<span class="sub">${mes(p.periodo)} · incluye asignaciones</span>${p.revisar ? `<span class="aviso" title="Monto bajo el mínimo legal de un alcalde: probablemente un pago parcial o un error en lo informado por el municipio">posible pago parcial</span>` : ""}` },
+        { t: "Líquido", campo: "liquida", html: (p) => `<strong>${plata(p.liquida)}</strong>` },
+        { t: "Bonos y extras", campo: "extras", html: (p) => (p.extras ? plata(p.extras) : `<span class="sin-dato">—</span>`) },
+        { t: "Total bruto del mes", campo: "total_bruto", html: (p) => `${plata(p.total_bruto ?? p.bruta)}${desgloseAlcalde(p)}` },
         { t: "Fuente", izq: true, clase: "enlaces", html: (p) => enlace(p.fuente, "Transparencia del municipio") },
       ],
       notas: `
-        <li><strong>Remuneración bruta:</strong> es el total antes de impuestos y cotizaciones, e incluye las asignaciones del cargo. El líquido es lo que efectivamente se recibe.</li>
+        <li><strong>Remuneración bruta:</strong> es el total antes de impuestos y cotizaciones, e incluye las asignaciones del cargo (municipal, de alcalde, profesional, etc.). El <strong>líquido</strong> es lo que efectivamente se recibe, según lo informa el municipio.</li>
+        <li><strong>Bonos y extras:</strong> suma lo que el municipio informa aparte del bruto: remuneración adicional, bonos e incentivos y horas extra. El <strong>total bruto del mes</strong> es el bruto más esos montos; en «ver detalle» se ve cada parte y las asignaciones incluidas. Los viáticos se muestran aparte porque son reembolsos de gastos de viaje. Un «—» significa que el municipio no informó montos aparte.</li>
+        <li><strong>Partido:</strong> es el partido con que fue electo en las elecciones municipales de 2024, según los resultados del Servel, con el pacto debajo. «Independiente» indica que no milita en un partido, aunque haya ido en un pacto. Si dice «sin dato», quien ocupa el cargo no coincide con la persona electa (por ejemplo, una alcaldía subrogante).</li>
         <li>Cada fila muestra el mes más reciente que publicó esa municipalidad. Algunas publican con atraso, por eso los meses pueden diferir.</li>
         <li>Los montos marcados como «posible pago parcial» están bajo el mínimo legal de un alcalde. Suelen ser pagos de una parte del mes o errores en lo que informó el municipio, y no se consideran en el promedio, el máximo ni el mínimo.</li>
         <li>Si una comuna no aparece, es porque su municipalidad no informó la remuneración del alcalde en los datos abiertos del Portal de Transparencia.</li>
@@ -101,10 +152,11 @@
       cifra: (j) => `${j.concejales.length} concejales en ${j.comunas} comunas`,
       filas: (j) => j.concejales,
       orden: { campo: "comuna", asc: true },
-      buscarEn: (p) => `${p.comuna} ${p.nombre}`,
+      buscarEn: (p) => `${p.comuna} ${p.nombre} ${p.partido || ""}`,
       filtros: () => [
         { id: "region", etiqueta: "Región", valor: (p) => p.region },
         { id: "comuna", etiqueta: "Comuna", valor: (p) => p.comuna, depende: "region" },
+        { id: "partido", etiqueta: "Partido", valor: (p) => p.partido || "Sin dato" },
       ],
       encabezado: (j) => `
         <h2>Concejales</h2>
@@ -121,15 +173,19 @@
         ];
       },
       columnas: [
-        { t: "Nombre", campo: "nombre", izq: true, html: (p) => `<strong>${esc(p.nombre)}</strong><span class="sub">${esc(p.cargo)}</span>` },
+        { t: "Nombre", campo: "nombre", izq: true, fija: true, html: (p) => `<strong>${esc(p.nombre)}</strong><span class="sub">${esc(p.cargo)}</span>` },
         { t: "Comuna", campo: "comuna", izq: true, html: (p) => `${esc(p.comuna)}<span class="sub">${esc(p.region)}</span>` },
+        { t: "Partido", campo: "partido", izq: true, html: partidoHtml },
         { t: "Dieta bruta", campo: "bruta", html: (p) => p.revisar
           ? `<span class="sin-dato">${plata(p.bruta)}</span><span class="aviso" title="El municipio informó un monto que no corresponde a una dieta real">monto mal informado</span>`
           : `${plata(p.bruta)}<span class="sub">${mes(p.periodo)}</span>` },
-        { t: "Líquido", campo: "liquida", movil: false, html: (p) => p.revisar ? `<span class="sin-dato">—</span>` : plata(p.liquida) },
+        { t: "Líquido", campo: "liquida", html: (p) => p.revisar ? `<span class="sin-dato">—</span>` : `<strong>${plata(p.liquida)}</strong>` },
+        { t: "Viáticos", campo: "viaticos", html: (p) => (p.viaticos ? plata(p.viaticos) : `<span class="sin-dato">—</span>`) },
         { t: "Fuente", izq: true, clase: "enlaces", html: (p) => enlace(p.fuente, "Transparencia del municipio") },
       ],
       notas: `
+        <li><strong>Partido:</strong> partido con que fue electo en 2024 según los resultados del Servel, con el pacto debajo. «Independiente» indica que no milita en un partido. Si dice «sin dato», suele tratarse de un concejal que reemplazó a otro durante el periodo.</li>
+        <li><strong>Líquido:</strong> lo que efectivamente recibe, según lo informa el municipio. Los <strong>viáticos</strong> son reembolsos por viajes en comisión de servicio y se informan aparte de la dieta.</li>
         <li>Algunos municipios informaron montos imposibles (por ejemplo, $16). Se muestran como «monto mal informado» y no se consideran en el promedio, el máximo ni el mínimo; la fuente enlazada es la referencia oficial.</li>
         <li><strong>Dieta:</strong> según el artículo 88 de la Ley 18.695, los concejales reciben una dieta mensual de entre 7,8 y 15,6 UTM, que fija cada concejo. Además, en enero reciben 7,8 UTM adicionales si asistieron al menos al 75% de las sesiones del año anterior.</li>
         <li>Por eso la dieta varía entre comunas y, en algunos casos, de un mes a otro. Cada fila muestra el mes más reciente que publicó la municipalidad.</li>
@@ -159,10 +215,10 @@
         ];
       },
       columnas: [
-        { t: "Nombre", campo: "nombre", izq: true, html: (p) => `<strong>${esc(p.nombre)}</strong><span class="sub">${esc(p.cargo)}</span>` },
+        { t: "Nombre", campo: "nombre", izq: true, fija: true, html: (p) => `<strong>${esc(p.nombre)}</strong><span class="sub">${esc(p.cargo)}</span>` },
         { t: "Región", campo: "region", izq: true, html: (p) => esc(p.region) },
         { t: "Dieta bruta", campo: "bruta", html: (p) => `${plata(p.bruta)}<span class="sub">${mes(p.periodo)}</span>` },
-        { t: "Líquido", campo: "liquida", movil: false, html: (p) => plata(p.liquida) },
+        { t: "Líquido", campo: "liquida", html: (p) => plata(p.liquida) },
         { t: "Fuente", izq: true, clase: "enlaces", html: (p) => enlace(p.fuente, "Transparencia del gobierno regional") },
       ],
       notas: `
@@ -216,17 +272,21 @@
       opciones: f.opciones || [...new Set(filas.map(f.valor).filter(Boolean))].sort((a, b) => a.localeCompare(b, "es")),
     }));
     let orden = { ...v.orden };
+    v._j = j;
 
     $("vista").innerHTML = `
       <div class="vista-encabezado">${v.encabezado(j)}</div>
       <div class="resumen">${v.resumen(j).map(tarjeta).join("")}</div>
+      ${v.extra ? v.extra(j) : ""}
       <div class="filtros">
-        <label class="buscar"><span>Buscar</span><input id="f-buscar" type="search" placeholder="Escribe un nombre${v === VISTAS.alcaldes || v === VISTAS.concejales ? " o una comuna" : ""}" autocomplete="off"></label>
+        <label class="buscar"><span>Buscar</span><input id="f-buscar" type="search" placeholder="Escribe un nombre${v === VISTAS.alcaldes || v === VISTAS.concejales ? ", comuna o partido" : " o partido"}" autocomplete="off"></label>
         ${filtros.map((f) => `<label><span>${f.etiqueta}</span><select id="f-${f.id}"><option value="">Todas</option>${f.opciones.map((o) => `<option>${esc(o)}</option>`).join("")}</select></label>`).join("")}
+        <label><span>Ordenar por</span><select id="f-orden">${v.columnas.map((c, i) => c.campo
+          ? `<option value="${i}" ${c.campo === orden.campo ? "selected" : ""}>${esc(c.t)}</option>` : "").join("")}</select></label>
       </div>
       <p class="conteo" id="conteo"></p>
       <div class="tabla-contenedor"><table>
-        <thead><tr>${v.columnas.map((c, i) => `<th data-i="${i}" class="${c.izq ? "izq" : ""} ${c.movil === false ? "ocultar-movil" : ""} ${c.campo ? "ordenable" : ""}">${c.t}</th>`).join("")}</tr></thead>
+        <thead><tr>${v.columnas.map((c, i) => `<th data-i="${i}" class="${c.izq ? "izq" : ""} ${c.fija ? "fija" : ""} ${c.movil === false ? "ocultar-movil" : ""} ${c.campo ? "ordenable" : ""}">${c.t}</th>`).join("")}</tr></thead>
         <tbody id="cuerpo"></tbody>
       </table></div>
       <section class="notas"><h3>Cómo leer estos datos</h3><ul>${v.notas}</ul></section>`;
@@ -249,7 +309,7 @@
         th.classList.toggle("asc", c.campo === orden.campo && orden.asc);
       });
       $("cuerpo").innerHTML = lista.map((p) => `<tr>${v.columnas.map((c) =>
-        `<td class="${c.izq ? "izq" : "num"} ${c.movil === false ? "ocultar-movil" : ""} ${c.clase || ""}">${c.html(p)}</td>`).join("")}</tr>`).join("")
+        `<td data-t="${esc(c.t)}" class="${c.izq ? "izq" : "num"} ${c.fija ? "fija" : ""} ${c.movil === false ? "ocultar-movil" : ""} ${c.clase || ""}"><div class="v">${c.html(p)}</div></td>`).join("")}</tr>`).join("")
         || `<tr><td colspan="${v.columnas.length}" class="izq sin-dato">No hay resultados con esos filtros.</td></tr>`;
     };
 
@@ -263,11 +323,18 @@
       });
       pintarFilas();
     }));
+    const numerico = (campo) => filas.some((p) => typeof p[campo] === "number");
     document.querySelectorAll("#vista th.ordenable").forEach((th) => th.addEventListener("click", () => {
       const c = v.columnas[th.dataset.i];
-      orden = orden.campo === c.campo ? { campo: c.campo, asc: !orden.asc } : { campo: c.campo, asc: typeof filas[0]?.[c.campo] !== "number" };
+      orden = orden.campo === c.campo ? { campo: c.campo, asc: !orden.asc } : { campo: c.campo, asc: !numerico(c.campo) };
+      $("f-orden").value = th.dataset.i;
       pintarFilas();
     }));
+    $("f-orden").addEventListener("input", () => {
+      const c = v.columnas[$("f-orden").value];
+      orden = { campo: c.campo, asc: !numerico(c.campo) };  // montos: de mayor a menor
+      pintarFilas();
+    });
     pintarFilas();
   }
 })();

@@ -17,7 +17,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU166"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU166",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU171",
@@ -33,7 +35,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU171"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU171",
+   "partido": "Partido Por la Democracia",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU189",
@@ -49,7 +53,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU189"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU189",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU310",
@@ -65,7 +71,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU310"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU310",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU314",
@@ -81,7 +89,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU314"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU314",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU322",
@@ -97,7 +107,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU322"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU322",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU024",
@@ -113,7 +125,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU024"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU024",
+   "partido": "Partido Demócrata Cristiano",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU098",
@@ -128,7 +142,9 @@
     10
    ],
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU098"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU098",
+   "partido": "Partido Republicano de Chile",
+   "pacto": "Republicanos e Independientes"
   },
   {
    "codigo": "MU244",
@@ -144,7 +160,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU244"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU244",
+   "partido": "Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU004",
@@ -160,7 +178,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU004"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU004",
+   "partido": "Partido Radical de Chile",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU021",
@@ -176,7 +196,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU021"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU021",
+   "partido": "Partido Por la Democracia",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU038",
@@ -192,7 +214,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU038"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU038",
+   "partido": "Renovación Nacional",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU080",
@@ -208,7 +232,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU080"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU080",
+   "partido": "Renovación Nacional",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU092",
@@ -224,7 +250,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU092"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU092",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU108",
@@ -240,7 +268,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU108"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU108",
+   "partido": "Independiente",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU318",
@@ -256,7 +286,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU318"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU318",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU331",
@@ -271,7 +303,9 @@
     10
    ],
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU331"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU331",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU013",
@@ -287,7 +321,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU013"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU013",
+   "partido": "Unión Demócrata Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU041",
@@ -303,7 +339,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU041"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU041",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU047",
@@ -319,7 +357,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU047"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU047",
+   "partido": "Renovación Nacional",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU050",
@@ -335,7 +375,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU050"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU050",
+   "partido": "Unión Demócrata Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU070",
@@ -351,7 +393,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU070"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU070",
+   "partido": "Partido Demócrata Cristiano",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU101",
@@ -367,7 +411,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU101"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU101",
+   "partido": "Evolución Política",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU129",
@@ -383,7 +429,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU129"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU129",
+   "partido": "Independiente",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU187",
@@ -415,7 +463,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU273"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU273",
+   "partido": "Unión Demócrata Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU326",
@@ -431,7 +481,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU326"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU326",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU003",
@@ -447,7 +499,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU003"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU003",
+   "partido": "Independiente",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU010",
@@ -463,7 +517,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU010"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU010",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU011",
@@ -479,7 +535,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU011"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU011",
+   "partido": "Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU027",
@@ -495,7 +553,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU027"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU027",
+   "partido": "Renovación Nacional",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU040",
@@ -511,7 +571,9 @@
    ],
    "grado": "3",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU040"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU040",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU061",
@@ -527,7 +589,9 @@
    ],
    "grado": "1",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU061"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU061",
+   "partido": "Partido Social Cristiano",
+   "pacto": "Partido Social Cristiano e Independientes"
   },
   {
    "codigo": "MU068",
@@ -543,7 +607,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU068"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU068",
+   "partido": "Partido Socialista de Chile",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU075",
@@ -559,7 +625,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU075"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU075",
+   "partido": "Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU090",
@@ -575,7 +643,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU090"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU090",
+   "partido": "Partido Socialista de Chile",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU105",
@@ -591,7 +661,9 @@
    ],
    "grado": "3",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU105"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU105",
+   "partido": "Partido Por la Democracia",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU106",
@@ -607,7 +679,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU106"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU106",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU131",
@@ -623,7 +697,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU131"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU131",
+   "partido": "Renovación Nacional",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU137",
@@ -639,7 +715,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU137"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU137",
+   "partido": "Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU151",
@@ -655,7 +733,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU151"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU151",
+   "partido": "Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU153",
@@ -671,7 +751,9 @@
    ],
    "grado": "2",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU153"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU153",
+   "partido": "Partido Radical de Chile",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU177",
@@ -687,7 +769,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU177"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU177",
+   "partido": "Partido Republicano de Chile",
+   "pacto": "Republicanos e Independientes"
   },
   {
    "codigo": "MU178",
@@ -703,7 +787,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU178"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU178",
+   "partido": "Unión Demócrata Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU249",
@@ -719,7 +805,9 @@
    ],
    "grado": "6 E.M.R.",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU249"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU249",
+   "partido": "Independiente",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU251",
@@ -735,7 +823,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU251"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU251",
+   "partido": "Partido Demócrata Cristiano",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU299",
@@ -751,7 +841,9 @@
    ],
    "grado": "3",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU299"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU299",
+   "partido": "Evolución Política",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU302",
@@ -766,7 +858,9 @@
     10
    ],
    "revisar": true,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU302"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU302",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU306",
@@ -782,7 +876,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU306"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU306",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU313",
@@ -798,7 +894,9 @@
    ],
    "grado": "2",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU313"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU313",
+   "partido": "Partido Socialista de Chile",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU321",
@@ -814,7 +912,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU321"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU321",
+   "partido": "Independiente",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU324",
@@ -830,7 +930,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU324"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU324",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU329",
@@ -846,7 +948,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU329"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU329",
+   "partido": "Renovación Nacional",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU343",
@@ -862,7 +966,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU343"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU343",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU007",
@@ -878,7 +984,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU007"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU007",
+   "partido": "Partido Socialista de Chile",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU026",
@@ -893,7 +1001,9 @@
     10
    ],
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU026"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU026",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU060",
@@ -909,7 +1019,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU060"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU060",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU067",
@@ -925,7 +1037,9 @@
    ],
    "grado": "2",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU067"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU067",
+   "partido": "Independiente",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU110",
@@ -941,7 +1055,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU110"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU110",
+   "partido": "Partido Demócrata Cristiano",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU122",
@@ -957,7 +1073,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU122"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU122",
+   "partido": "Partido Socialista de Chile",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU126",
@@ -972,7 +1090,9 @@
     10
    ],
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU126"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU126",
+   "partido": "Renovación Nacional",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU157",
@@ -987,7 +1107,9 @@
     10
    ],
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU157"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU157",
+   "partido": "Partido Socialista de Chile",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU175",
@@ -1003,7 +1125,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU175"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU175",
+   "partido": "Independiente",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU192",
@@ -1019,7 +1143,9 @@
    ],
    "grado": "3",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU192"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU192",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU195",
@@ -1035,7 +1161,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU195"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU195",
+   "partido": "Renovación Nacional",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU238",
@@ -1051,7 +1179,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU238"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU238",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU272",
@@ -1067,7 +1197,9 @@
    ],
    "grado": "06",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU272"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU272",
+   "partido": "Independiente",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU279",
@@ -1083,7 +1215,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU279"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU279",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU335",
@@ -1099,7 +1233,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU335"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU335",
+   "partido": "Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU008",
@@ -1115,7 +1251,9 @@
    ],
    "grado": "3",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU008"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU008",
+   "partido": "Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU045",
@@ -1131,7 +1269,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU045"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU045",
+   "partido": "Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU058",
@@ -1147,7 +1287,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU058"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU058",
+   "partido": "Renovación Nacional",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU071",
@@ -1163,7 +1305,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU071"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU071",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU072",
@@ -1179,7 +1323,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU072"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU072",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU076",
@@ -1195,7 +1341,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU076"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU076",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU088",
@@ -1211,7 +1359,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU088"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU088",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU091",
@@ -1227,7 +1377,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU091"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU091",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU097",
@@ -1243,7 +1395,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU097"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU097",
+   "partido": "Renovación Nacional",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU099",
@@ -1259,7 +1413,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU099"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU099",
+   "partido": "Partido Demócrata Cristiano",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU136",
@@ -1275,7 +1431,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU136"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU136",
+   "partido": "Renovación Nacional",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU148",
@@ -1291,7 +1449,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU148"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU148",
+   "partido": "Independiente",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU150",
@@ -1307,7 +1467,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU150"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU150",
+   "partido": "Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU156",
@@ -1323,7 +1485,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU156"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU156",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU159",
@@ -1339,7 +1503,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU159"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU159",
+   "partido": "Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU172",
@@ -1355,7 +1521,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU172"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU172",
+   "partido": "Independiente",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU194",
@@ -1371,7 +1539,9 @@
    ],
    "grado": "3",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU194"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU194",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU214",
@@ -1387,7 +1557,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU214"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU214",
+   "partido": "Partido Por la Democracia",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU222",
@@ -1403,7 +1575,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU222"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU222",
+   "partido": "Renovación Nacional",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU230",
@@ -1419,7 +1593,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU230"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU230",
+   "partido": "Evolución Política",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU264",
@@ -1435,7 +1611,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU264"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU264",
+   "partido": "Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU277",
@@ -1451,7 +1629,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU277"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU277",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU317",
@@ -1467,7 +1647,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU317"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU317",
+   "partido": "Unión Demócrata Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU323",
@@ -1483,7 +1665,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU323"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU323",
+   "partido": "Unión Demócrata Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU327",
@@ -1499,7 +1683,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU327"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU327",
+   "partido": "Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU334",
@@ -1515,7 +1701,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU334"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU334",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU336",
@@ -1531,7 +1719,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU336"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU336",
+   "partido": "Renovación Nacional",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU339",
@@ -1547,7 +1737,9 @@
    ],
    "grado": "3",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU339"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU339",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU020",
@@ -1563,7 +1755,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU020"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU020",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU031",
@@ -1579,7 +1773,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU031"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU031",
+   "partido": "Partido Socialista de Chile",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU036",
@@ -1595,7 +1791,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU036"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU036",
+   "partido": "Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU049",
@@ -1611,7 +1809,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU049"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU049",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU074",
@@ -1627,7 +1827,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU074"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU074",
+   "partido": "Independiente",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU079",
@@ -1643,7 +1845,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU079"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU079",
+   "partido": "Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU093",
@@ -1659,7 +1863,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU093"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU093",
+   "partido": "Partido Demócrata Cristiano",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU094",
@@ -1675,7 +1881,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU094"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU094",
+   "partido": "Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU095",
@@ -1691,7 +1899,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU095"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU095",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU103",
@@ -1707,7 +1917,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU103"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU103",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU142",
@@ -1723,7 +1935,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU142"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU142",
+   "partido": "Partido Demócrata Cristiano",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU155",
@@ -1739,7 +1953,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU155"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU155",
+   "partido": "Unión Demócrata Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU170",
@@ -1755,7 +1971,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU170"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU170",
+   "partido": "Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU191",
@@ -1771,7 +1989,9 @@
    ],
    "grado": "2",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU191"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU191",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU198",
@@ -1787,7 +2007,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU198"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU198",
+   "partido": "Renovación Nacional",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU233",
@@ -1803,7 +2025,9 @@
    ],
    "grado": "2",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU233"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU233",
+   "partido": "Renovación Nacional",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU235",
@@ -1819,7 +2043,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU235"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU235",
+   "partido": "Unión Demócrata Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU236",
@@ -1835,7 +2061,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU236"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU236",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU240",
@@ -1851,7 +2079,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU240"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU240",
+   "partido": "Independiente",
+   "pacto": "Republicanos e Independientes"
   },
   {
    "codigo": "MU242",
@@ -1867,7 +2097,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU242"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU242",
+   "partido": "Independiente",
+   "pacto": "Republicanos e Independientes"
   },
   {
    "codigo": "MU245",
@@ -1883,7 +2115,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU245"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU245",
+   "partido": "Unión Demócrata Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU246",
@@ -1899,7 +2133,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU246"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU246",
+   "partido": "Partido Demócrata Cristiano",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU247",
@@ -1915,7 +2151,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU247"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU247",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU248",
@@ -1931,7 +2169,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU248"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU248",
+   "partido": "Partido Socialista de Chile",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU255",
@@ -1947,7 +2187,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU255"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU255",
+   "partido": "Independiente",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU274",
@@ -1963,7 +2205,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU274"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU274",
+   "partido": "Renovación Nacional",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU293",
@@ -1979,7 +2223,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU293"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU293",
+   "partido": "Partido Demócrata Cristiano",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU296",
@@ -1995,7 +2241,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU296"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU296",
+   "partido": "Partido Por la Democracia",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU069",
@@ -2011,7 +2259,9 @@
    ],
    "grado": "4º",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU069"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU069",
+   "partido": "Renovación Nacional",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU096",
@@ -2027,7 +2277,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU096"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU096",
+   "partido": "Partido Por la Democracia",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU127",
@@ -2043,7 +2295,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU127"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU127",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU128",
@@ -2059,7 +2313,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU128"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU128",
+   "partido": "Renovación Nacional",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU133",
@@ -2075,7 +2331,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU133"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU133",
+   "partido": "Partido Socialista de Chile",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU154",
@@ -2091,7 +2349,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU154"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU154",
+   "partido": "Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU168",
@@ -2107,7 +2367,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU168"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU168",
+   "partido": "Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU162",
@@ -2123,7 +2385,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU162"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU162",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU196",
@@ -2139,7 +2403,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU196"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU196",
+   "partido": "Independiente",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU200",
@@ -2154,7 +2420,9 @@
     10
    ],
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU200"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU200",
+   "partido": "Partido Socialista de Chile",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU270",
@@ -2170,7 +2438,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU270"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU270",
+   "partido": "Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU017",
@@ -2186,7 +2456,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU017"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU017",
+   "partido": "Partido Demócrata Cristiano",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU130",
@@ -2202,7 +2474,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU130"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU130",
+   "partido": "Partido Socialista de Chile",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU225",
@@ -2218,7 +2492,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU225"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU225",
+   "partido": "Independiente",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU227",
@@ -2234,7 +2510,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU227"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU227",
+   "partido": "Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU234",
@@ -2250,7 +2528,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU234"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU234",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU239",
@@ -2266,7 +2546,9 @@
    ],
    "grado": "3",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU239"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU239",
+   "partido": "Renovación Nacional",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU275",
@@ -2282,7 +2564,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU275"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU275",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU288",
@@ -2298,7 +2582,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU288"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU288",
+   "partido": "Partido Demócrata Cristiano",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU320",
@@ -2314,7 +2600,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU320"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU320",
+   "partido": "Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU325",
@@ -2330,7 +2618,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU325"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU325",
+   "partido": "Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU033",
@@ -2346,7 +2636,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU033"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU033",
+   "partido": "Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU037",
@@ -2362,7 +2654,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU037"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU037",
+   "partido": "Partido Radical de Chile",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU055",
@@ -2378,7 +2672,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU055"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU055",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU064",
@@ -2394,7 +2690,9 @@
    ],
    "grado": "3",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU064"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU064",
+   "partido": "Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU078",
@@ -2410,7 +2708,9 @@
    ],
    "grado": "3",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU078"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU078",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU087",
@@ -2426,7 +2726,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU087"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU087",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU138",
@@ -2442,7 +2744,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU138"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU138",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU140",
@@ -2458,7 +2762,9 @@
    ],
    "grado": "3",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU140"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU140",
+   "partido": "Renovación Nacional",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU149",
@@ -2474,7 +2780,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU149"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU149",
+   "partido": "Independiente",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU169",
@@ -2490,7 +2798,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU169"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU169",
+   "partido": "Partido Demócrata Cristiano",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU174",
@@ -2506,7 +2816,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU174"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU174",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU204",
@@ -2522,7 +2834,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU204"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU204",
+   "partido": "Independiente",
+   "pacto": "Republicanos e Independientes"
   },
   {
    "codigo": "MU206",
@@ -2537,7 +2851,9 @@
     9
    ],
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU206"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU206",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU207",
@@ -2553,7 +2869,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU207"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU207",
+   "partido": "Independiente",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU209",
@@ -2569,7 +2887,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU209"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU209",
+   "partido": "Independiente",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU262",
@@ -2585,7 +2905,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU262"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU262",
+   "partido": "Independiente",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU268",
@@ -2601,7 +2923,9 @@
    ],
    "grado": "E06",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU268"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU268",
+   "partido": "Renovación Nacional",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU276",
@@ -2617,7 +2941,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU276"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU276",
+   "partido": "Renovación Nacional",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU271",
@@ -2633,7 +2959,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU271"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU271",
+   "partido": "Renovación Nacional",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU278",
@@ -2649,7 +2977,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU278"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU278",
+   "partido": "Unión Demócrata Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU283",
@@ -2665,7 +2995,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU283"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU283",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU312",
@@ -2681,7 +3013,9 @@
    ],
    "grado": "2",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU312"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU312",
+   "partido": "Renovación Nacional",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU316",
@@ -2697,7 +3031,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU316"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU316",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU333",
@@ -2713,7 +3049,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU333"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU333",
+   "partido": "Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU337",
@@ -2729,7 +3067,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU337"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU337",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU342",
@@ -2744,7 +3084,9 @@
     10
    ],
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU342"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU342",
+   "partido": "Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU002",
@@ -2760,7 +3102,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU002"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU002",
+   "partido": "Independiente",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU014",
@@ -2776,7 +3120,9 @@
    ],
    "grado": "3",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU014"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU014",
+   "partido": "Unión Demócrata Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU022",
@@ -2792,7 +3138,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU022"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU022",
+   "partido": "Unión Demócrata Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU034",
@@ -2808,7 +3156,9 @@
    ],
    "grado": "2",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU034"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU034",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU035",
@@ -2824,7 +3174,9 @@
    ],
    "grado": "2",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU035"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU035",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU057",
@@ -2840,7 +3192,9 @@
    ],
    "grado": "2",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU057"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU057",
+   "partido": "Unión Demócrata Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU062",
@@ -2856,7 +3210,9 @@
    ],
    "grado": "2",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU062"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU062",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU082",
@@ -2872,7 +3228,9 @@
    ],
    "grado": "2",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU082"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU082",
+   "partido": "Partido Socialista de Chile",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU084",
@@ -2888,7 +3246,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU084"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU084",
+   "partido": "Independiente",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU089",
@@ -2904,7 +3264,9 @@
    ],
    "grado": "2",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU089"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU089",
+   "partido": "Independiente",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU109",
@@ -2920,7 +3282,9 @@
    ],
    "grado": "2",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU109"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU109",
+   "partido": "Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU111",
@@ -2935,7 +3299,9 @@
     10
    ],
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU111"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU111",
+   "partido": "Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU113",
@@ -2950,7 +3316,9 @@
     10
    ],
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU113"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU113",
+   "partido": "Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU117",
@@ -2966,7 +3334,9 @@
    ],
    "grado": "2",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU117"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU117",
+   "partido": "Partido Acción Humanista",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU120",
@@ -2982,7 +3352,9 @@
    ],
    "grado": "1",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU120"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU120",
+   "partido": "Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU121",
@@ -2998,7 +3370,9 @@
    ],
    "grado": "2",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU121"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU121",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU124",
@@ -3014,7 +3388,9 @@
    ],
    "grado": "2",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU124"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU124",
+   "partido": "Partido Demócrata Cristiano",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU125",
@@ -3030,7 +3406,9 @@
    ],
    "grado": "3",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU125"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU125",
+   "partido": "Unión Demócrata Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU132",
@@ -3045,7 +3423,9 @@
     10
    ],
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU132"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU132",
+   "partido": "Independiente",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU144",
@@ -3061,7 +3441,9 @@
    ],
    "grado": "1",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU144"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU144",
+   "partido": "Renovación Nacional",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU145",
@@ -3077,7 +3459,9 @@
    ],
    "grado": "2",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU145"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU145",
+   "partido": "Partido Comunista de Chile",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU146",
@@ -3092,7 +3476,9 @@
     10
    ],
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU146"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU146",
+   "partido": "Partido Por la Democracia",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU163",
@@ -3108,7 +3494,9 @@
    ],
    "grado": "1",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU163"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU163",
+   "partido": "Frente Amplio",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU167",
@@ -3124,7 +3512,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU167"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU167",
+   "partido": "Renovación Nacional",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU173",
@@ -3139,7 +3529,9 @@
     10
    ],
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU173"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU173",
+   "partido": "Unión Demócrata Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU193",
@@ -3155,7 +3547,9 @@
    ],
    "grado": "3",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU193"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU193",
+   "partido": "Partido Socialista de Chile",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU205",
@@ -3171,7 +3565,9 @@
    ],
    "grado": "2",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU205"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU205",
+   "partido": "Independiente",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU211",
@@ -3187,7 +3583,9 @@
    ],
    "grado": "3",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU211"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU211",
+   "partido": "Unión Demócrata Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU212",
@@ -3203,7 +3601,9 @@
    ],
    "grado": "1",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU212"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU212",
+   "partido": "Frente Amplio",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU221",
@@ -3219,7 +3619,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU221"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU221",
+   "partido": "Independiente",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU231",
@@ -3235,7 +3637,9 @@
    ],
    "grado": "2",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU231"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU231",
+   "partido": "Independiente",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU250",
@@ -3251,7 +3655,9 @@
    ],
    "grado": "2",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU250"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU250",
+   "partido": "Independiente",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU257",
@@ -3267,7 +3673,9 @@
    ],
    "grado": "2",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU257"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU257",
+   "partido": "Partido Socialista de Chile",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU265",
@@ -3283,7 +3691,9 @@
    ],
    "grado": "2",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU265"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU265",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU281",
@@ -3299,7 +3709,9 @@
    ],
    "grado": "2",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU281"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU281",
+   "partido": "Partido Socialista de Chile",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU291",
@@ -3315,7 +3727,9 @@
    ],
    "grado": "2",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU291"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU291",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU292",
@@ -3331,7 +3745,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU292"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU292",
+   "partido": "Partido Radical de Chile",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU294",
@@ -3347,7 +3763,9 @@
    ],
    "grado": "2",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU294"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU294",
+   "partido": "Unión Demócrata Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU297",
@@ -3363,7 +3781,9 @@
    ],
    "grado": "06",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU297"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU297",
+   "partido": "Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU301",
@@ -3379,7 +3799,9 @@
    ],
    "grado": "2",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU301"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU301",
+   "partido": "Partido Demócrata Cristiano",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU308",
@@ -3395,7 +3817,9 @@
    ],
    "grado": "1",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU308"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU308",
+   "partido": "Renovación Nacional",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU311",
@@ -3411,7 +3835,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU311"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU311",
+   "partido": "Independiente",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU319",
@@ -3427,7 +3853,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU319"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU319",
+   "partido": "Independiente",
+   "pacto": "Republicanos e Independientes"
   },
   {
    "codigo": "MU341",
@@ -3443,7 +3871,9 @@
    ],
    "grado": "1",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU341"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU341",
+   "partido": "Evolución Política",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU186",
@@ -3459,7 +3889,9 @@
    ],
    "grado": "2",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU186"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU186",
+   "partido": "Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU044",
@@ -3475,7 +3907,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU044"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU044",
+   "partido": "Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU039",
@@ -3491,7 +3925,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU039"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU039",
+   "partido": "Partido Socialista de Chile",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU051",
@@ -3507,7 +3943,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU051"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU051",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU054",
@@ -3523,7 +3961,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU054"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU054",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU059",
@@ -3539,7 +3979,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU059"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU059",
+   "partido": "Renovación Nacional",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU081",
@@ -3555,7 +3997,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU081"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU081",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU100",
@@ -3571,7 +4015,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU100"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU100",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU119",
@@ -3587,7 +4033,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU119"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU119",
+   "partido": "Independiente",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU134",
@@ -3603,7 +4051,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU134"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU134",
+   "partido": "Partido Socialista de Chile",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU141",
@@ -3619,7 +4069,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU141"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU141",
+   "partido": "Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU147",
@@ -3635,7 +4087,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU147"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU147",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU160",
@@ -3651,7 +4105,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU160"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU160",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU164",
@@ -3667,7 +4123,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU164"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU164",
+   "partido": "Independiente",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU165",
@@ -3683,7 +4141,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU165"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU165",
+   "partido": "Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU176",
@@ -3698,7 +4158,9 @@
     9
    ],
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU176"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU176",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU179",
@@ -3730,7 +4192,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU180"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU180",
+   "partido": "Independiente",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU188",
@@ -3746,7 +4210,9 @@
    ],
    "grado": "05",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU188"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU188",
+   "partido": "Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU199",
@@ -3762,7 +4228,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU199"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU199",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU203",
@@ -3778,7 +4246,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU203"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU203",
+   "partido": "Renovación Nacional",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU213",
@@ -3794,7 +4264,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU213"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU213",
+   "partido": "Partido Socialista de Chile",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU216",
@@ -3810,7 +4282,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU216"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU216",
+   "partido": "Independiente",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU218",
@@ -3825,7 +4299,9 @@
     10
    ],
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU218"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU218",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU219",
@@ -3840,7 +4316,9 @@
     10
    ],
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU219"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU219",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU223",
@@ -3856,7 +4334,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU223"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU223",
+   "partido": "Partido Demócrata Cristiano",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU237",
@@ -3872,7 +4352,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU237"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU237",
+   "partido": "Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU260",
@@ -3888,7 +4370,9 @@
    ],
    "grado": "2",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU260"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU260",
+   "partido": "Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU266",
@@ -3903,7 +4387,9 @@
     10
    ],
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU266"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU266",
+   "partido": "Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU267",
@@ -3919,7 +4405,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU267"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU267",
+   "partido": "Independiente",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU287",
@@ -3935,7 +4423,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU287"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU287",
+   "partido": "Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU303",
@@ -3951,7 +4441,9 @@
    ],
    "grado": "04",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU303"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU303",
+   "partido": "Unión Demócrata Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU305",
@@ -3967,7 +4459,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU305"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU305",
+   "partido": "Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU025",
@@ -3983,7 +4477,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU025"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU025",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU056",
@@ -3999,7 +4495,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU056"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU056",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU107",
@@ -4015,7 +4513,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU107"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU107",
+   "partido": "Unión Demócrata Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU112",
@@ -4030,7 +4530,9 @@
     10
    ],
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU112"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU112",
+   "partido": "Independiente",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU217",
@@ -4046,7 +4548,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU217"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU217",
+   "partido": "Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU226",
@@ -4062,7 +4566,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU226"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU226",
+   "partido": "Partido Demócrata Cristiano",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU001",
@@ -4078,7 +4584,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU001"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU001",
+   "partido": "Renovación Nacional",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU016",
@@ -4094,7 +4602,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU016"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU016",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU023",
@@ -4110,7 +4620,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU023"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU023",
+   "partido": "Partido Socialista de Chile",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU029",
@@ -4126,7 +4638,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU029"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU029",
+   "partido": "Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU030",
@@ -4142,7 +4656,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU030"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU030",
+   "partido": "Renovación Nacional",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU032",
@@ -4158,7 +4674,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU032"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU032",
+   "partido": "Independiente",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU085",
@@ -4174,7 +4692,9 @@
    ],
    "grado": "3",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU085"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU085",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU086",
@@ -4190,7 +4710,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU086"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU086",
+   "partido": "Partido Socialista de Chile",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU102",
@@ -4206,7 +4728,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU102"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU102",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU114",
@@ -4222,7 +4746,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU114"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU114",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU115",
@@ -4238,7 +4764,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU115"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU115",
+   "partido": "Independiente",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU116",
@@ -4254,7 +4782,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU116"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU116",
+   "partido": "Independiente",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU118",
@@ -4270,7 +4800,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU118"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU118",
+   "partido": "Partido Socialista de Chile",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU123",
@@ -4286,7 +4818,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU123"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU123",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU139",
@@ -4302,7 +4836,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU139"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU139",
+   "partido": "Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU143",
@@ -4318,7 +4854,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU143"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU143",
+   "partido": "Partido Demócrata Cristiano",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU152",
@@ -4334,7 +4872,9 @@
    ],
    "grado": "3",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU152"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU152",
+   "partido": "Unión Demócrata Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU183",
@@ -4350,7 +4890,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU183"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU183",
+   "partido": "Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU190",
@@ -4366,7 +4908,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU190"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU190",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU201",
@@ -4382,7 +4926,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU201"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU201",
+   "partido": "Independiente",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU202",
@@ -4398,7 +4944,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU202"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU202",
+   "partido": "Renovación Nacional",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU215",
@@ -4414,7 +4962,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU215"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU215",
+   "partido": "Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU229",
@@ -4430,7 +4980,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU229"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU229",
+   "partido": "Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU243",
@@ -4446,7 +4998,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU243"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU243",
+   "partido": "Independiente",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU253",
@@ -4462,7 +5016,9 @@
    ],
    "grado": "3",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU253"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU253",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU254",
@@ -4478,7 +5034,9 @@
    ],
    "grado": "3",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU254"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU254",
+   "partido": "Renovación Nacional",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU258",
@@ -4494,7 +5052,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU258"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU258",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU269",
@@ -4509,7 +5069,9 @@
     10
    ],
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU269"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU269",
+   "partido": "Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU280",
@@ -4525,7 +5087,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU280"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU280",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU284",
@@ -4541,7 +5105,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU284"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU284",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU286",
@@ -4557,7 +5123,9 @@
    ],
    "grado": "3",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU286"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU286",
+   "partido": "Independiente",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU307",
@@ -4573,7 +5141,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU307"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU307",
+   "partido": "Independiente",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU309",
@@ -4589,7 +5159,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU309"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU309",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU338",
@@ -4605,7 +5177,9 @@
    ],
    "grado": "3",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU338"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU338",
+   "partido": "Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU340",
@@ -4621,7 +5195,9 @@
    ],
    "grado": "1",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU340"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU340",
+   "partido": "Frente Amplio",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU345",
@@ -4637,7 +5213,9 @@
    ],
    "grado": "3",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU345"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU345",
+   "partido": "Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU015",
@@ -4653,7 +5231,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU015"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU015",
+   "partido": "Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU042",
@@ -4669,7 +5249,9 @@
    ],
    "grado": "2",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU042"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU042",
+   "partido": "Partido Por la Democracia",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU043",
@@ -4685,7 +5267,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU043"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU043",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU048",
@@ -4701,7 +5285,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU048"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU048",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU052",
@@ -4717,7 +5303,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU052"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU052",
+   "partido": "Independiente",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU053",
@@ -4733,7 +5321,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU053"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU053",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU083",
@@ -4749,7 +5339,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU083"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU083",
+   "partido": "Renovación Nacional",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU182",
@@ -4765,7 +5357,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU182"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU182",
+   "partido": "Independiente",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU208",
@@ -4781,7 +5375,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU208"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU208",
+   "partido": "Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU220",
@@ -4797,7 +5393,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU220"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU220",
+   "partido": "Independiente",
+   "pacto": "Republicanos e Independientes"
   },
   {
    "codigo": "MU224",
@@ -4813,7 +5411,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU224"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU224",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU252",
@@ -4829,7 +5429,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU252"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU252",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU259",
@@ -4845,7 +5447,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU259"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU259",
+   "partido": "Independiente",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU261",
@@ -4861,7 +5465,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU261"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU261",
+   "partido": "Renovación Nacional",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU282",
@@ -4877,7 +5483,9 @@
    ],
    "grado": "4",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU282"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU282",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU285",
@@ -4893,7 +5501,9 @@
    ],
    "grado": "6",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU285"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU285",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU289",
@@ -4909,7 +5519,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU289"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU289",
+   "partido": "Renovación Nacional",
+   "pacto": "Chile Vamos"
   },
   {
    "codigo": "MU295",
@@ -4925,7 +5537,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU295"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU295",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU328",
@@ -4941,7 +5555,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU328"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU328",
+   "partido": "Independiente",
+   "pacto": "Independientes"
   },
   {
    "codigo": "MU344",
@@ -4957,7 +5573,9 @@
    ],
    "grado": "5",
    "revisar": false,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU344"
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU344",
+   "partido": "Partido Socialista de Chile",
+   "pacto": "Contigo Chile Mejor"
   },
   {
    "codigo": "MU185",
@@ -4975,5 +5593,6 @@
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU185"
   }
- ]
+ ],
+ "fuente_partidos": "https://www.servel.cl/biblioteca-de-documentos/resultados-electorales-historicos/"
 }

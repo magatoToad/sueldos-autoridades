@@ -5,6 +5,11 @@ on:
     # día 15 de cada mes, 13:17 UTC (≈10:17 hora de Chile)
     - cron: '17 13 15 * *'
   workflow_dispatch:
+  # al cambiar los scripts, se regeneran los datos
+  push:
+    branches: [main]
+    paths:
+      - scripts/*.py
 
 permissions:
   contents: write
@@ -33,6 +38,10 @@ jobs:
         # si falla, se conservan los datos del mes anterior y se publica lo demás
         continue-on-error: true
         run: python scripts/autoridades_locales.py
+
+      - name: Partido de alcaldes y concejales (resultados del Servel 2024)
+        continue-on-error: true
+        run: python scripts/partidos_locales.py
 
       - name: Guardar cambios
         run: |

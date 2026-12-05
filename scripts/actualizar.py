@@ -32,6 +32,62 @@ DIETA = {
     "fuente": "https://www.senado.cl/transparencia/dietas",
 }
 
+# Asignaciones parlamentarias mensuales 2026 fijadas por el Consejo Resolutivo
+# de Asignaciones Parlamentarias. No son sueldo: financian personal, asesorías
+# y gastos de oficina, y se rinden. Son distintas para cada cámara.
+#   - Personal de apoyo y asesorías: https://www.consejoresolutivo.cl/tipos-de-asignaciones/
+#   - Gastos operacionales diputados: Oficio N°030/2026 del Consejo Resolutivo
+#     (monto fijo + componente variable según distrito).
+#   - Gastos operacionales senadores: monto base; el Senado indica que varía
+#     según región y circunscripción.
+ASIGNACIONES = {
+    "vigencia": "2026",
+    "fuente": "https://www.consejoresolutivo.cl/tipos-de-asignaciones/",
+    "Senado": {
+        "Personal de apoyo": 11_406_149,
+        "Gastos operacionales": 8_221_723,
+        "Asesorías externas": 4_448_223,
+        "nota_gastos": "Monto base; varía según región y circunscripción",
+    },
+    "Cámara de Diputadas y Diputados": {
+        "Personal de apoyo": 8_071_230,
+        "Gastos operacionales": 6_048_371,
+        "Asesorías externas": 1_229_273,
+        "nota_gastos": "Monto fijo; se suman entre $365.202 y $1.339.073 según el distrito",
+    },
+}
+
+# Parámetros para estimar la dieta líquida (diciembre de 2026). El líquido
+# real de cada parlamentario varía según su AFP, plan de salud, ahorro
+# voluntario y descuentos por inasistencia; este cálculo es una referencia.
+LIQUIDO = {
+    "uf": 41_450,             # UF a inicios de diciembre de 2026 (SII)
+    "tope_uf": 90.0,          # tope imponible 2026 (Superintendencia de Pensiones)
+    "afp": 0.1116,            # 10% + comisión promedio aprox. de las AFP
+    "salud": 0.07,            # cotización legal de salud
+    # tabla del impuesto único de 2ª categoría, diciembre 2026 (Circular SII N°42/2026)
+    "tramos": [(982_827, 0, 0), (2_184_060, .04, 39_313.08), (3_640_100, .08, 126_675.48),
+               (5_096_140, .135, 326_880.98), (6_552_180, .23, 811_014.28),
+               (8_736_240, .304, 1_295_875.60), (22_568_620, .35, 1_697_742.64),
+               (float("inf"), .40, 2_826_173.64)],
+}
+
+
+def liquido_estimado(bruto: int) -> int:
+    imponible = min(bruto, LIQUIDO["tope_uf"] * LIQUIDO["uf"])
+    cotiz = imponible * (LIQUIDO["afp"] + LIQUIDO["salud"])
+    base = bruto - cotiz
+    factor, rebaja = next((f, r) for hasta, f, r in LIQUIDO["tramos"] if base <= hasta)
+    impuesto = max(0, base * factor - rebaja)
+    return int(round(bruto - cotiz - impuesto, -3))
+
+
+def asignaciones_de(camara: str) -> dict:
+    a = ASIGNACIONES[camara]
+    montos = {k: v for k, v in a.items() if isinstance(v, int)}
+    return {"detalle": montos, "total": sum(montos.values())}
+
+
 OPENDATA = (
     "https://opendata.camara.cl/camaradiputados/WServices/"
     "WSDiputado.asmx/retornarDiputadosPeriodoActual"
@@ -68,6 +124,16 @@ def texto(e, nombre) -> str:
     return (h.text or "").strip() if h is not None and h.text else ""
 
 
+def montos(camara: str) -> dict:
+    asig = asignaciones_de(camara)["total"]
+    return {
+        "dieta_bruta": DIETA["monto"],
+        "dieta_liquida": liquido_estimado(DIETA["monto"]),
+        "asignaciones": asig,
+        "total_mensual": DIETA["monto"] + asig,
+    }
+
+
 def diputados() -> list[dict]:
     r = requests.get(OPENDATA, timeout=90, headers={"User-Agent": "sueldos-autoridades/1.0"})
     r.raise_for_status()
@@ -99,14 +165,20 @@ def diputados() -> list[dict]:
             if ini >= ultima[1]:
                 ultima = (nombre_p, ini)
         partido = vigente or ultima[0]
+        distrito = ""
+        for nodo in periodo.iter():
+            if local(nodo.tag) == "Distrito":
+                distrito = texto(nodo, "Numero") or texto(nodo, "Id") or (nodo.text or "").strip()
+                if distrito:
+                    break
         salida[did] = {
             "id": f"D{did}",
             "camara": "Cámara de Diputadas y Diputados",
             "nombre": f"{nombres} {apellidos}".strip(),
             "apellidos": apellidos,
-            "partido": partido or "Independiente",
-            "territorio": None,
-            "dieta_bruta": DIETA["monto"],
+            "partido": "Independiente" if (partido or "Independientes") == "Independientes" else partido,
+            "territorio": f"Distrito {distrito}" if distrito.isdigit() else None,
+            **montos("Cámara de Diputadas y Diputados"),
             "enlaces": {
                 "Gastos, personal y asesorías": CAMARA_FICHA.format(id=did),
             },
@@ -125,7 +197,7 @@ def senadores() -> list[dict]:
             "apellidos": s["apellidos"],
             "partido": s["partido"],
             "territorio": f'Circunscripción {s["circunscripcion"]} · {s["region"]}',
-            "dieta_bruta": DIETA["monto"],
+            **montos("Senado"),
             "enlaces": {
                 "Dieta bruta y líquida": DIETA["fuente"],
                 "Gastos operacionales": SENADO_GASTOS,
@@ -146,7 +218,15 @@ def main():
     ahora = dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat()
     datos = {
         "generado": ahora,
-        "dieta": DIETA,
+        "dieta": {**DIETA, "liquida_estimada": liquido_estimado(DIETA["monto"])},
+        "asignaciones": {
+            "vigencia": ASIGNACIONES["vigencia"],
+            "fuente": ASIGNACIONES["fuente"],
+            "Senado": {**asignaciones_de("Senado"), "nota": ASIGNACIONES["Senado"]["nota_gastos"]},
+            "Cámara de Diputadas y Diputados": {
+                **asignaciones_de("Cámara de Diputadas y Diputados"),
+                "nota": ASIGNACIONES["Cámara de Diputadas y Diputados"]["nota_gastos"]},
+        },
         "parlamentarios": sen + dip,
     }
     (DATA / "parlamentarios.json").write_text(
