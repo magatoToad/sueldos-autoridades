@@ -246,6 +246,9 @@ def main():
 
     lista_c = sorted(ultimo_mes(consejeros, 5), key=lambda x: (x["region"], x["nombre"]))
     lista_k = sorted(ultimo_mes(concejales, 3), key=lambda x: (x["region"], x["comuna"], x["nombre"]))
+    for k in lista_k:
+        # el mínimo legal es 7,8 UTM (~$540.000); montos muy bajos son errores de carga del municipio
+        k["revisar"] = k["bruta"] < 400_000
     for x in lista_a + lista_c + lista_k:
         x["fuente"] = FICHA.format(codigo=x["codigo"])
     log(f"Resultado: {len(lista_a)} alcaldes, {len(lista_c)} consejeros regionales, {len(lista_k)} concejales")

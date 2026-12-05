@@ -112,7 +112,7 @@
         <p class="actualizado">Datos revisados el <strong>${fecha(j.generado)}</strong> ·
         Fuente: ${enlace(j.fuente, "datos abiertos del Portal de Transparencia")}</p>`,
       resumen: (j) => {
-        const v = j.concejales.map((a) => a.bruta).filter(Boolean);
+        const v = j.concejales.filter((a) => a.bruta && !a.revisar).map((a) => a.bruta);
         return [
           ["Concejales con datos", j.concejales.length, `${j.comunas} de 345 comunas`],
           ["Dieta bruta promedio", CLP.format(promedio(v)), "Mensual"],
@@ -123,11 +123,14 @@
       columnas: [
         { t: "Nombre", campo: "nombre", izq: true, html: (p) => `<strong>${esc(p.nombre)}</strong><span class="sub">${esc(p.cargo)}</span>` },
         { t: "Comuna", campo: "comuna", izq: true, html: (p) => `${esc(p.comuna)}<span class="sub">${esc(p.region)}</span>` },
-        { t: "Dieta bruta", campo: "bruta", html: (p) => `${plata(p.bruta)}<span class="sub">${mes(p.periodo)}</span>` },
-        { t: "Líquido", campo: "liquida", movil: false, html: (p) => plata(p.liquida) },
+        { t: "Dieta bruta", campo: "bruta", html: (p) => p.revisar
+          ? `<span class="sin-dato">${plata(p.bruta)}</span><span class="aviso" title="El municipio informó un monto que no corresponde a una dieta real">monto mal informado</span>`
+          : `${plata(p.bruta)}<span class="sub">${mes(p.periodo)}</span>` },
+        { t: "Líquido", campo: "liquida", movil: false, html: (p) => p.revisar ? `<span class="sin-dato">—</span>` : plata(p.liquida) },
         { t: "Fuente", izq: true, clase: "enlaces", html: (p) => enlace(p.fuente, "Transparencia del municipio") },
       ],
       notas: `
+        <li>Algunos municipios informaron montos imposibles (por ejemplo, $16). Se muestran como «monto mal informado» y no se consideran en el promedio, el máximo ni el mínimo; la fuente enlazada es la referencia oficial.</li>
         <li><strong>Dieta:</strong> según el artículo 88 de la Ley 18.695, los concejales reciben una dieta mensual de entre 7,8 y 15,6 UTM, que fija cada concejo. Además, en enero reciben 7,8 UTM adicionales si asistieron al menos al 75% de las sesiones del año anterior.</li>
         <li>Por eso la dieta varía entre comunas y, en algunos casos, de un mes a otro. Cada fila muestra el mes más reciente que publicó la municipalidad.</li>
         <li>Si una comuna o un concejal no aparece, es porque la municipalidad no lo informó en los datos abiertos del Portal de Transparencia.</li>`,
