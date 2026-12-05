@@ -1,0 +1,223 @@
+"""Alcaldes y consejeros regionales desde los datos abiertos del Portal de Transparencia.
+
+Fuente: conjunto "Transparencia Activa (todos los organismos)" del Consejo para
+la Transparencia (opendata.portaltransparencia.cl), archivos CSV publicados para
+su reutilización:
+
+  - TA_Otras_autoridades.csv  (~100 MB): dietas de autoridades. Aquí están los
+    consejeros regionales y algunos alcaldes.
+  - TA_PersonalPlanta.csv     (~9 GB): personal de planta. Aquí están la
+    mayoría de los alcaldes. Se lee en streaming y solo se guardan las filas
+    de alcaldes de municipalidades.
+
+Escribe data/alcaldes.json y data/consejeros.json.
+"""
+from __future__ import annotations
+
+import csv
+import datetime as dt
+import io
+import json
+import re
+import sys
+import time
+import unicodedata
+from collections import Counter
+from pathlib import Path
+
+import requests
+
+RAIZ = Path(__file__).resolve().parent.parent
+DATA = RAIZ / "data"
+BASE = "https://consejotransparencia.cl/transparencia_activa/datoabierto/archivos/"
+FICHA = "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/{codigo}"
+UA = {"User-Agent": "sueldos-autoridades/1.0 (+https://magatotoad.github.io/sueldos-autoridades/)"}
+
+MESES = {m: i for i, m in enumerate(
+    ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto",
+     "septiembre", "octubre", "noviembre", "diciembre"], 1)}
+EXCLUIR_ALCALDE = ("subrog", "secretar", "asesor", "gabinete", "chofer", "conductor",
+                   "jefe", "jefa", "director", "administrador", "encargad", "apoyo", "suplente")
+
+csv.field_size_limit(10**8)
+
+
+def log(*a):
+    print(*a, flush=True)
+
+
+def plano(t: str) -> str:
+    t = unicodedata.normalize("NFKD", t or "").encode("ascii", "ignore").decode()
+    return re.sub(r"\s+", " ", t.lower()).strip()
+
+
+def numero(t: str) -> int | None:
+    t = (t or "").strip().replace(".", "").replace(",", ".")
+    try:
+        v = float(t)
+    except ValueError:
+        return None
+    return int(round(v)) if v > 0 else None
+
+
+def titulo(t: str) -> str:
+    menores = {"de", "del", "la", "las", "los", "y"}
+    ps = [w.capitalize() for w in (t or "").lower().split()]
+    return " ".join(w.lower() if i and w.lower() in menores else w for i, w in enumerate(ps))
+
+
+def periodo(fila) -> tuple[int, int] | None:
+    try:
+        a = int(fila.get("anyo") or 0)
+    except ValueError:
+        return None
+    m = MESES.get(plano(fila.get("Mes")))
+    hoy = dt.date.today()
+    if not m or a < hoy.year - 2 or (a, m) > (hoy.year, hoy.month):
+        return None
+    return a, m
+
+
+def filas_csv(nombre: str):
+    """Recorre un CSV remoto en streaming, sin guardarlo en disco."""
+    for intento in range(3):
+        try:
+            with requests.get(BASE + nombre, headers=UA, stream=True, timeout=120) as r:
+                r.raise_for_status()
+                r.raw.decode_content = True
+                texto = io.TextIOWrapper(r.raw, encoding="latin-1", newline="")
+                yield from csv.DictReader(texto, delimiter=";")
+                return
+        except (requests.RequestException, OSError) as e:
+            log(f"  reintento {intento + 1} {nombre}: {e}")
+            time.sleep(30)
+    raise RuntimeError(f"No se pudo descargar {nombre}")
+
+
+def region(t: str) -> str:
+    return re.sub(r"^Regi[oó]n\s+(de\s+|del\s+)?", "", (t or "").strip(), flags=re.I)
+
+
+def comuna_de(organismo: str) -> str:
+    return re.sub(r"^(Ilustre\s+)?Municipalidad\s+de\s+", "", organismo or "", flags=re.I).strip()
+
+
+def es_alcalde(*campos: str) -> bool:
+    for c in campos:
+        p = plano(c)
+        if p.startswith("alcald") and not any(x in p for x in EXCLUIR_ALCALDE):
+            return True
+    return False
+
+
+def registro_alcalde(f, cargo, nombre, bruta, liquida, per):
+    return {
+        "codigo": f.get("organismo_codigo"),
+        "comuna": comuna_de(f.get("organismo_nombre")),
+        "region": region(f.get("region")),
+        "nombre": nombre,
+        "cargo": "Alcaldesa" if "alcaldesa" in plano(cargo) else "Alcalde",
+        "bruta": bruta,
+        "liquida": liquida,
+        "periodo": list(per),
+    }
+
+
+def mejor(actual, nuevo):
+    """Se queda con el periodo más reciente; a igual periodo, el mayor monto bruto."""
+    if actual is None:
+        return nuevo
+    return max(actual, nuevo, key=lambda x: (tuple(x["periodo"]), x["bruta"] or 0))
+
+
+def main():
+    alcaldes: dict[str, dict] = {}
+    consejeros: dict[tuple, dict] = {}
+    cargos_alcalde = Counter()
+
+    # 1) Otras autoridades: consejeros regionales y algunos alcaldes
+    log("Descargando TA_Otras_autoridades.csv")
+    n = 0
+    for f in filas_csv("TA_Otras_autoridades.csv"):
+        n += 1
+        per = periodo(f)
+        if not per:
+            continue
+        org = f.get("organismo_nombre") or ""
+        est = f.get("Tipo Estamento") or ""
+        bruta = numero(f.get("renta_bruta_mensual"))
+        nombre = titulo(" ".join(x for x in (f.get("nombre_per"), f.get("apellido_paterno"),
+                                             f.get("apellido_materno")) if x))
+        if plano(org).startswith("gobierno regional") and ("consej" in plano(est) or "presiden" in plano(est)):
+            if not bruta:
+                continue
+            k = (f.get("organismo_codigo"), plano(nombre))
+            consejeros[k] = mejor(consejeros.get(k), {
+                "codigo": f.get("organismo_codigo"),
+                "gore": org.split("(")[0].strip(),
+                "region": region(f.get("region")),
+                "nombre": nombre,
+                "cargo": "Presidente(a) del Consejo" if "presiden" in plano(est) else "Consejero(a) regional",
+                "bruta": bruta,
+                "liquida": numero(f.get("renta_liquida")),
+                "periodo": list(per),
+            })
+        elif plano(org).startswith(("municipalidad", "ilustre municipalidad")) and es_alcalde(est):
+            if bruta:
+                cargos_alcalde["otras:" + est] += 1
+                r = registro_alcalde(f, est, nombre, bruta, numero(f.get("renta_liquida")), per)
+                alcaldes[r["codigo"]] = mejor(alcaldes.get(r["codigo"]), r)
+    log(f"  {n} filas; {len(consejeros)} consejeros, {len(alcaldes)} alcaldes")
+
+    # 2) Personal de planta: la mayoría de los alcaldes (archivo de ~9 GB)
+    log("Leyendo TA_PersonalPlanta.csv en streaming (puede tardar)")
+    n, t0 = 0, time.time()
+    for f in filas_csv("TA_PersonalPlanta.csv"):
+        n += 1
+        if n % 2_000_000 == 0:
+            log(f"  {n:,} filas, {len(alcaldes)} alcaldes, {time.time() - t0:.0f} s")
+        org = f.get("organismo_nombre") or ""
+        if not org.lower().lstrip().startswith(("municipalidad", "ilustre municipalidad")):
+            continue
+        est, cargo = f.get("Tipo Estamento") or "", f.get("Tipo cargo") or ""
+        if not es_alcalde(cargo, est):
+            continue
+        per = periodo(f)
+        bruta = numero(f.get("remuneracionbruta_mensual"))
+        if not per or not bruta:
+            continue
+        cargos_alcalde["planta:" + cargo + " / " + est] += 1
+        nombre = titulo(" ".join(x for x in (f.get("Nombres"), f.get("Paterno"), f.get("Materno")) if x))
+        r = registro_alcalde(f, cargo or est, nombre, bruta, numero(f.get("remuliquida_mensual")), per)
+        r["grado"] = (f.get("grado_eus") or "").strip() or None
+        alcaldes[r["codigo"]] = mejor(alcaldes.get(r["codigo"]), r)
+    log(f"  {n:,} filas leídas en {time.time() - t0:.0f} s")
+    log("Cargos reconocidos como alcalde (top 15):")
+    for c, k in cargos_alcalde.most_common(15):
+        log(f"  {k:6d}  {c}")
+
+    lista_a = sorted(alcaldes.values(), key=lambda x: (x["region"], x["comuna"]))
+    lista_c = sorted(consejeros.values(), key=lambda x: (x["region"], x["nombre"]))
+    for x in lista_a + lista_c:
+        x["fuente"] = FICHA.format(codigo=x["codigo"])
+    log(f"Resultado: {len(lista_a)} alcaldes, {len(lista_c)} consejeros regionales")
+    if len(lista_a) < 50 or len(lista_c) < 50:
+        raise RuntimeError("muy pocos registros; no se publica")
+
+    ahora = dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat()
+    fuente = "https://opendata.portaltransparencia.cl/dataset/transparencia-activa-publicada-en-el-portal"
+    (DATA / "alcaldes.json").write_text(json.dumps(
+        {"generado": ahora, "fuente": fuente, "total_comunas": 345, "alcaldes": lista_a},
+        ensure_ascii=False, indent=1), encoding="utf-8")
+    (DATA / "consejeros.json").write_text(json.dumps(
+        {"generado": ahora, "fuente": fuente, "consejeros": lista_c},
+        ensure_ascii=False, indent=1), encoding="utf-8")
+    log("OK")
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except Exception as e:  # noqa: BLE001
+        log(f"ERROR: {e}")
+        sys.exit(1)

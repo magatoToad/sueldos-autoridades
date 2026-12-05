@@ -9,10 +9,14 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: actualizar-datos
+  cancel-in-progress: false
+
 jobs:
   actualizar:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
 
@@ -22,8 +26,13 @@ jobs:
 
       - run: pip install -r scripts/requirements.txt
 
-      - name: Descargar lista de diputados (opendata.camara.cl)
+      - name: Parlamentarios (opendata.camara.cl)
         run: python scripts/actualizar.py
+
+      - name: Alcaldes y consejeros regionales (datos abiertos del Portal de Transparencia)
+        # si falla, se conservan los datos del mes anterior y se publica lo demás
+        continue-on-error: true
+        run: python scripts/autoridades_locales.py
 
       - name: Guardar cambios
         run: |
@@ -34,5 +43,6 @@ jobs:
             echo "Sin cambios"
           else
             git commit -m "Datos actualizados $(date -u +%Y-%m-%d)"
+            git pull --rebase --quiet
             git push
           fi
