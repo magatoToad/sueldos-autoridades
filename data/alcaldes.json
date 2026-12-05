@@ -1,0 +1,4742 @@
+{
+ "generado": "2026-12-05T01:28:00+00:00",
+ "fuente": "https://opendata.portaltransparencia.cl/dataset/transparencia-activa-publicada-en-el-portal",
+ "total_comunas": 345,
+ "alcaldes": [
+  {
+   "codigo": "MU166",
+   "comuna": "María Elena",
+   "region": "Antofagasta",
+   "nombre": "Viviana del Rosario Cuello Rivera",
+   "cargo": "Alcalde",
+   "bruta": 7037909,
+   "liquida": 5724371,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU166"
+  },
+  {
+   "codigo": "MU171",
+   "comuna": "Mejillones",
+   "region": "Antofagasta",
+   "nombre": "Marcelino Carvajal Ferreira",
+   "cargo": "Alcalde",
+   "bruta": 7831229,
+   "liquida": 4219604,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU171"
+  },
+  {
+   "codigo": "MU189",
+   "comuna": "Ollague",
+   "region": "Antofagasta",
+   "nombre": "Jhean Ramirez Dominguez",
+   "cargo": "Alcalde",
+   "bruta": 8405184,
+   "liquida": 8970218,
+   "periodo": [
+    2026,
+    9
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU189"
+  },
+  {
+   "codigo": "MU310",
+   "comuna": "Sierra Gorda",
+   "region": "Antofagasta",
+   "nombre": "Adriana Nataly Rivera Vega",
+   "cargo": "Alcaldesa",
+   "bruta": 7932517,
+   "liquida": 5534233,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU310"
+  },
+  {
+   "codigo": "MU314",
+   "comuna": "Taltal",
+   "region": "Antofagasta",
+   "nombre": "Mario Acuña Villalobos",
+   "cargo": "Alcalde",
+   "bruta": 7932517,
+   "liquida": 6760462,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU314"
+  },
+  {
+   "codigo": "MU322",
+   "comuna": "Tocopilla",
+   "region": "Antofagasta",
+   "nombre": "Ljubica Elena Kurtovic Cortes",
+   "cargo": "Alcaldesa",
+   "bruta": 7069761,
+   "liquida": 5789649,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU322"
+  },
+  {
+   "codigo": "MU012",
+   "comuna": "Arica",
+   "region": "Arica y Parinacota",
+   "nombre": "Orlando Severo Vargas Pizarro",
+   "cargo": "Alcalde",
+   "bruta": 9968406,
+   "liquida": 8144506,
+   "periodo": [
+    2025,
+    7
+   ],
+   "grado": "3",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU012"
+  },
+  {
+   "codigo": "MU024",
+   "comuna": "Camarones",
+   "region": "Arica y Parinacota",
+   "nombre": "Cristian Javier Zavala Soto",
+   "cargo": "Alcalde",
+   "bruta": 11582197,
+   "liquida": 8177276,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU024"
+  },
+  {
+   "codigo": "MU098",
+   "comuna": "General Lagos",
+   "region": "Arica y Parinacota",
+   "nombre": "Alex Fernando Castillo Blas",
+   "cargo": "Alcalde",
+   "bruta": 11528179,
+   "liquida": 9028747,
+   "periodo": [
+    2026,
+    10
+   ],
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU098"
+  },
+  {
+   "codigo": "MU244",
+   "comuna": "Putre",
+   "region": "Arica y Parinacota",
+   "nombre": "Javier Tito Huaylla",
+   "cargo": "Alcalde",
+   "bruta": 8536786,
+   "liquida": 6813282,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU244"
+  },
+  {
+   "codigo": "MU004",
+   "comuna": "Alto del Carmen",
+   "region": "Atacama",
+   "nombre": "Cristian Didy Olivares Iriarte",
+   "cargo": "Alcalde",
+   "bruta": 9728455,
+   "liquida": 7566674,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU004"
+  },
+  {
+   "codigo": "MU021",
+   "comuna": "Caldera",
+   "region": "Atacama",
+   "nombre": "Brunilda Clementina Gonzalez Anjel",
+   "cargo": "Alcaldesa",
+   "bruta": 9744381,
+   "liquida": 7669001,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU021"
+  },
+  {
+   "codigo": "MU038",
+   "comuna": "Chañaral",
+   "region": "Atacama",
+   "nombre": "Alex Alberto Ahumada Monroy",
+   "cargo": "Alcalde",
+   "bruta": 9696603,
+   "liquida": 7699497,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU038"
+  },
+  {
+   "codigo": "MU080",
+   "comuna": "Diego de Almagro",
+   "region": "Atacama",
+   "nombre": "Mario Edwar Araya Rojas",
+   "cargo": "Alcalde",
+   "bruta": 7069763,
+   "liquida": 4859368,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU080"
+  },
+  {
+   "codigo": "MU092",
+   "comuna": "Freirina",
+   "region": "Atacama",
+   "nombre": "Fernando Alberto Ruhl Perez",
+   "cargo": "Alcalde",
+   "bruta": 8972373,
+   "liquida": 7205336,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU092"
+  },
+  {
+   "codigo": "MU108",
+   "comuna": "Huasco",
+   "region": "Atacama",
+   "nombre": "Rigoberto Briceño Tapia",
+   "cargo": "Alcalde",
+   "bruta": 9737422,
+   "liquida": 6596061,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU108"
+  },
+  {
+   "codigo": "MU318",
+   "comuna": "Tierra Amarilla",
+   "region": "Atacama",
+   "nombre": "Cristobal Andres Zuñiga Arancibia",
+   "cargo": "Alcalde",
+   "bruta": 7085687,
+   "liquida": 5799358,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU318"
+  },
+  {
+   "codigo": "MU331",
+   "comuna": "Vallenar",
+   "region": "Atacama",
+   "nombre": "Victor Manuel Isla Lutz",
+   "cargo": "Alcalde",
+   "bruta": 7755266,
+   "liquida": 6289070,
+   "periodo": [
+    2026,
+    10
+   ],
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU331"
+  },
+  {
+   "codigo": "MU013",
+   "comuna": "Aysén",
+   "region": "Aysén",
+   "nombre": "Luis Alberto Martinez Gallardo",
+   "cargo": "Alcalde",
+   "bruta": 7818283,
+   "liquida": 6194505,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU013"
+  },
+  {
+   "codigo": "MU041",
+   "comuna": "Chile Chico",
+   "region": "Aysén",
+   "nombre": "Ariel Keim Hermosilla",
+   "cargo": "Alcalde",
+   "bruta": 9579137,
+   "liquida": 6106667,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU041"
+  },
+  {
+   "codigo": "MU047",
+   "comuna": "Cisnes",
+   "region": "Aysén",
+   "nombre": "Francisco Javier Roncagliolo Lepio",
+   "cargo": "Alcalde",
+   "bruta": 7270180,
+   "liquida": 5203599,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU047"
+  },
+  {
+   "codigo": "MU050",
+   "comuna": "Cochrane",
+   "region": "Aysén",
+   "nombre": "Patricio Ulloa Georgía",
+   "cargo": "Alcalde",
+   "bruta": 9807354,
+   "liquida": 7918475,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU050"
+  },
+  {
+   "codigo": "MU070",
+   "comuna": "Coyhaique",
+   "region": "Aysén",
+   "nombre": "Carlos Patricio Gatica Villegas",
+   "cargo": "Alcalde",
+   "bruta": 8734362,
+   "liquida": 7248843,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU070"
+  },
+  {
+   "codigo": "MU101",
+   "comuna": "Guaitecas",
+   "region": "Aysén",
+   "nombre": "Bans Ramiro Puinao Carimoney",
+   "cargo": "Alcalde",
+   "bruta": 10087193,
+   "liquida": 8051620,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU101"
+  },
+  {
+   "codigo": "MU129",
+   "comuna": "Lago Verde",
+   "region": "Aysén",
+   "nombre": "Claudia Andrea Valdés Vasquéz",
+   "cargo": "Alcaldesa",
+   "bruta": 7116847,
+   "liquida": 6439366,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU129"
+  },
+  {
+   "codigo": "MU187",
+   "comuna": "OHiggins",
+   "region": "Aysén",
+   "nombre": "Raquel Odeth Torres Cuevas",
+   "cargo": "Alcaldesa",
+   "bruta": 7210087,
+   "liquida": 6120480,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU187"
+  },
+  {
+   "codigo": "MU273",
+   "comuna": "Río Ibáñez",
+   "region": "Aysén",
+   "nombre": "Marcelo Daniel Jelvez Cardenas",
+   "cargo": "Alcalde",
+   "bruta": 8994986,
+   "liquida": 8707647,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU273"
+  },
+  {
+   "codigo": "MU326",
+   "comuna": "Tortel",
+   "region": "Aysén",
+   "nombre": "Marisela Jimenez Cruces",
+   "cargo": "Alcaldesa",
+   "bruta": 10891055,
+   "liquida": 8669334,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU326"
+  },
+  {
+   "codigo": "MU003",
+   "comuna": "Alto Biobío",
+   "region": "Biobío",
+   "nombre": "Felix Segundo Vita Manquepi",
+   "cargo": "Alcalde",
+   "bruta": 6296897,
+   "liquida": 4670546,
+   "periodo": [
+    2026,
+    9
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU003"
+  },
+  {
+   "codigo": "MU010",
+   "comuna": "Antuco",
+   "region": "Biobío",
+   "nombre": "Sandra Liliana Bobadilla Cisterna",
+   "cargo": "Alcaldesa",
+   "bruta": 6934427,
+   "liquida": 5414189,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU010"
+  },
+  {
+   "codigo": "MU011",
+   "comuna": "Arauco",
+   "region": "Biobío",
+   "nombre": "Juan Mauricio Alarcon Guzman",
+   "cargo": "Alcalde",
+   "bruta": 8167266,
+   "liquida": 6546208,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU011"
+  },
+  {
+   "codigo": "MU027",
+   "comuna": "Cañete",
+   "region": "Biobío",
+   "nombre": "Jorge James Radonich Barra",
+   "cargo": "Alcalde",
+   "bruta": 11230284,
+   "liquida": 8556438,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU027"
+  },
+  {
+   "codigo": "MU040",
+   "comuna": "Chiguayante",
+   "region": "Biobío",
+   "nombre": "Jorge Carlos Lozano Zapata",
+   "cargo": "Alcalde",
+   "bruta": 11263352,
+   "liquida": 8707272,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "3",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU040"
+  },
+  {
+   "codigo": "MU061",
+   "comuna": "Concepción",
+   "region": "Biobío",
+   "nombre": "Héctor Juan Muñoz Uribe",
+   "cargo": "Alcalde",
+   "bruta": 9369654,
+   "liquida": 6921288,
+   "periodo": [
+    2026,
+    9
+   ],
+   "grado": "1",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU061"
+  },
+  {
+   "codigo": "MU068",
+   "comuna": "Coronel",
+   "region": "Biobío",
+   "nombre": "Boris Felipe Chamorro Rebolledo",
+   "cargo": "Alcalde",
+   "bruta": 7810622,
+   "liquida": 5630451,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU068"
+  },
+  {
+   "codigo": "MU075",
+   "comuna": "Curanilahue",
+   "region": "Biobío",
+   "nombre": "Luis Gengnagel Gutiererz",
+   "cargo": "Alcalde",
+   "bruta": 9374878,
+   "liquida": 7692766,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU075"
+  },
+  {
+   "codigo": "MU090",
+   "comuna": "Florida",
+   "region": "Biobío",
+   "nombre": "Rodrigo Alexis Montero Cuevas",
+   "cargo": "Alcalde",
+   "bruta": 9761733,
+   "liquida": null,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU090"
+  },
+  {
+   "codigo": "MU105",
+   "comuna": "Hualpén",
+   "region": "Biobío",
+   "nombre": "Miguel Angel Rivera Morales",
+   "cargo": "Alcalde",
+   "bruta": 11265773,
+   "liquida": 8685833,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "3",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU105"
+  },
+  {
+   "codigo": "MU106",
+   "comuna": "Hualqui",
+   "region": "Biobío",
+   "nombre": "Ricardo Wladimir Fuentes Palma",
+   "cargo": "Alcalde",
+   "bruta": 10284567,
+   "liquida": 6680089,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU106"
+  },
+  {
+   "codigo": "MU131",
+   "comuna": "Laja",
+   "region": "Biobío",
+   "nombre": "Vladimir Hilich Fica Toledo",
+   "cargo": "Alcalde",
+   "bruta": 10813763,
+   "liquida": 8318776,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU131"
+  },
+  {
+   "codigo": "MU137",
+   "comuna": "Lebu",
+   "region": "Biobío",
+   "nombre": "Marcela Alejandra Tiznado Fernández",
+   "cargo": "Alcaldesa",
+   "bruta": 9696603,
+   "liquida": 7682754,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU137"
+  },
+  {
+   "codigo": "MU151",
+   "comuna": "Los Alamos",
+   "region": "Biobío",
+   "nombre": "Pablo Cesar Vegas Verdugo",
+   "cargo": "Alcalde",
+   "bruta": 9777792,
+   "liquida": 6186086,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU151"
+  },
+  {
+   "codigo": "MU153",
+   "comuna": "Los Ángeles",
+   "region": "Biobío",
+   "nombre": "Jose Perez Arriagada",
+   "cargo": "Alcalde",
+   "bruta": 11854735,
+   "liquida": 9312140,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "2",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU153"
+  },
+  {
+   "codigo": "MU177",
+   "comuna": "Mulchén",
+   "region": "Biobío",
+   "nombre": "Jose Miguel Muñoz Saez",
+   "cargo": "Alcalde",
+   "bruta": 10814114,
+   "liquida": 8386781,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU177"
+  },
+  {
+   "codigo": "MU178",
+   "comuna": "Nacimiento",
+   "region": "Biobío",
+   "nombre": "Carlos Roberto Toloza Soto",
+   "cargo": "Alcalde",
+   "bruta": 10814114,
+   "liquida": 9486214,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU178"
+  },
+  {
+   "codigo": "MU249",
+   "comuna": "Quilaco",
+   "region": "Biobío",
+   "nombre": "Pablo Antonio Urrutia Maldonado",
+   "cargo": "Alcalde",
+   "bruta": 9176026,
+   "liquida": null,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "6 E.M.R.",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU249"
+  },
+  {
+   "codigo": "MU251",
+   "comuna": "Quilleco",
+   "region": "Biobío",
+   "nombre": "Claudio Edelberto Solar Jara",
+   "cargo": "Alcalde",
+   "bruta": 8215590,
+   "liquida": 6964782,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU251"
+  },
+  {
+   "codigo": "MU299",
+   "comuna": "San Pedro De La Paz",
+   "region": "Biobío",
+   "nombre": "Juan Pablo Spoerer Brito",
+   "cargo": "Alcalde",
+   "bruta": 11229941,
+   "liquida": null,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "3",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU299"
+  },
+  {
+   "codigo": "MU302",
+   "comuna": "San Rosendo",
+   "region": "Biobío",
+   "nombre": "Rabindranath Acuña Olate",
+   "cargo": "Alcalde",
+   "bruta": 688523,
+   "liquida": 6201446,
+   "periodo": [
+    2026,
+    10
+   ],
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU302"
+  },
+  {
+   "codigo": "MU306",
+   "comuna": "Santa Juana",
+   "region": "Biobío",
+   "nombre": "Angel Custodio Castro Medina",
+   "cargo": "Alcalde",
+   "bruta": 9875870,
+   "liquida": 7812323,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU306"
+  },
+  {
+   "codigo": "MU313",
+   "comuna": "Talcahuano",
+   "region": "Biobío",
+   "nombre": "Eduardo Antonio Saavedra Bustos",
+   "cargo": "Alcalde",
+   "bruta": 12373931,
+   "liquida": null,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "2",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU313"
+  },
+  {
+   "codigo": "MU321",
+   "comuna": "Tirúa",
+   "region": "Biobío",
+   "nombre": "Jose Rolando Linco Garrido",
+   "cargo": "Alcalde",
+   "bruta": 8605245,
+   "liquida": 6942105,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU321"
+  },
+  {
+   "codigo": "MU324",
+   "comuna": "Tome",
+   "region": "Biobío",
+   "nombre": "Italo Ismael Caceres Lizana",
+   "cargo": "Alcalde",
+   "bruta": 10071625,
+   "liquida": null,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU324"
+  },
+  {
+   "codigo": "MU329",
+   "comuna": "Tucapel",
+   "region": "Biobío",
+   "nombre": "Jaime Sergio Veloso Jara",
+   "cargo": "Alcalde",
+   "bruta": 10966043,
+   "liquida": 8010915,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU329"
+  },
+  {
+   "codigo": "MU343",
+   "comuna": "Yumbel",
+   "region": "Biobío",
+   "nombre": "Jose Aurelio Saez Vinet",
+   "cargo": "Alcalde",
+   "bruta": 5761314,
+   "liquida": 4688247,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU343"
+  },
+  {
+   "codigo": "MU007",
+   "comuna": "Andacollo",
+   "region": "Coquimbo",
+   "nombre": "Juan Carlos Alfaro Aravena",
+   "cargo": "Alcalde",
+   "bruta": 9529382,
+   "liquida": 6304440,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU007"
+  },
+  {
+   "codigo": "MU026",
+   "comuna": "Canela",
+   "region": "Coquimbo",
+   "nombre": "Waldo Enrique Contreras Cortes",
+   "cargo": "Alcalde",
+   "bruta": 6053319,
+   "liquida": 4870039,
+   "periodo": [
+    2026,
+    10
+   ],
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU026"
+  },
+  {
+   "codigo": "MU060",
+   "comuna": "Combarbalá",
+   "region": "Coquimbo",
+   "nombre": "Marta Angélica Carvajal Cortés",
+   "cargo": "Alcaldesa",
+   "bruta": 6053319,
+   "liquida": 4934568,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU060"
+  },
+  {
+   "codigo": "MU067",
+   "comuna": "Coquimbo",
+   "region": "Coquimbo",
+   "nombre": "Ali Manuel Manouchehri Moghadam Kashan Lobos",
+   "cargo": "Alcalde",
+   "bruta": 8882921,
+   "liquida": 6989297,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "2",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU067"
+  },
+  {
+   "codigo": "MU110",
+   "comuna": "Illapel",
+   "region": "Coquimbo",
+   "nombre": "Denis Miguel Angel Cortes Aguilera",
+   "cargo": "Alcalde",
+   "bruta": 9530786,
+   "liquida": 7168547,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU110"
+  },
+  {
+   "codigo": "MU122",
+   "comuna": "La Higuera",
+   "region": "Coquimbo",
+   "nombre": "Uberlinda Ester Aquea Barraza",
+   "cargo": "Alcaldesa",
+   "bruta": 5964775,
+   "liquida": null,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU122"
+  },
+  {
+   "codigo": "MU126",
+   "comuna": "La Serena",
+   "region": "Coquimbo",
+   "nombre": "Daniela Norambuena Borgheresi",
+   "cargo": "Alcalde",
+   "bruta": 12580894,
+   "liquida": 9399176,
+   "periodo": [
+    2026,
+    10
+   ],
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU126"
+  },
+  {
+   "codigo": "MU157",
+   "comuna": "Los Vilos",
+   "region": "Coquimbo",
+   "nombre": "Christian Frank Gross Hidalgo",
+   "cargo": "Alcalde",
+   "bruta": 9616975,
+   "liquida": 7547168,
+   "periodo": [
+    2026,
+    10
+   ],
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU157"
+  },
+  {
+   "codigo": "MU175",
+   "comuna": "Monte Patria",
+   "region": "Coquimbo",
+   "nombre": "Cristian Daniel Herrera Peña",
+   "cargo": "Alcalde",
+   "bruta": 10678760,
+   "liquida": 8193879,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU175"
+  },
+  {
+   "codigo": "MU192",
+   "comuna": "Ovalle",
+   "region": "Coquimbo",
+   "nombre": "Hector Alberto Vega Campusano",
+   "cargo": "Alcalde",
+   "bruta": 11167315,
+   "liquida": 8352203,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "3",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU192"
+  },
+  {
+   "codigo": "MU195",
+   "comuna": "Paihuano",
+   "region": "Coquimbo",
+   "nombre": "Hernan Andres Ahumada Ahumada",
+   "cargo": "Alcalde",
+   "bruta": 7386739,
+   "liquida": 5852095,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU195"
+  },
+  {
+   "codigo": "MU238",
+   "comuna": "Punitaqui",
+   "region": "Coquimbo",
+   "nombre": "Pedro Humberto Araya Zepeda",
+   "cargo": "Alcalde",
+   "bruta": 8189311,
+   "liquida": 6921951,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU238"
+  },
+  {
+   "codigo": "MU272",
+   "comuna": "Río Hurtado",
+   "region": "Coquimbo",
+   "nombre": "Carmen Juana Olivares de la Rivera",
+   "cargo": "Alcaldesa",
+   "bruta": 8500084,
+   "liquida": 6655725,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "06",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU272"
+  },
+  {
+   "codigo": "MU279",
+   "comuna": "Salamanca",
+   "region": "Coquimbo",
+   "nombre": "Carlos Andres Lillo Alamos",
+   "cargo": "Alcalde",
+   "bruta": 6814945,
+   "liquida": null,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU279"
+  },
+  {
+   "codigo": "MU335",
+   "comuna": "Vicuña",
+   "region": "Coquimbo",
+   "nombre": "Mario Alfonso Aros Carvajal",
+   "cargo": "Alcalde",
+   "bruta": 11224610,
+   "liquida": 8515040,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU335"
+  },
+  {
+   "codigo": "MU008",
+   "comuna": "Angol",
+   "region": "La Araucanía",
+   "nombre": "Jose Enrique Neira Neira",
+   "cargo": "Alcalde",
+   "bruta": 7990495,
+   "liquida": 6426344,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "3",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU008"
+  },
+  {
+   "codigo": "MU045",
+   "comuna": "Cholchol",
+   "region": "La Araucanía",
+   "nombre": "Alvaro Josue Labraña Opazo",
+   "cargo": "Alcalde",
+   "bruta": 10780353,
+   "liquida": 9245745,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU045"
+  },
+  {
+   "codigo": "MU058",
+   "comuna": "Collipulli",
+   "region": "La Araucanía",
+   "nombre": "Manuel Jesus Macaya Ramirez",
+   "cargo": "Alcalde",
+   "bruta": 7003832,
+   "liquida": 5570259,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU058"
+  },
+  {
+   "codigo": "MU071",
+   "comuna": "Cunco",
+   "region": "La Araucanía",
+   "nombre": "Cristian Leonardo Moraga Lagos",
+   "cargo": "Alcalde",
+   "bruta": 10813763,
+   "liquida": 9042753,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU071"
+  },
+  {
+   "codigo": "MU072",
+   "comuna": "Curacautín",
+   "region": "La Araucanía",
+   "nombre": "Hugo Edmundo Vidal Merino",
+   "cargo": "Alcalde",
+   "bruta": 8048539,
+   "liquida": 6536900,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU072"
+  },
+  {
+   "codigo": "MU076",
+   "comuna": "Curarrehue",
+   "region": "La Araucanía",
+   "nombre": "Daniel Antonio Parra Calabrano",
+   "cargo": "Alcalde",
+   "bruta": 6021598,
+   "liquida": 4942319,
+   "periodo": [
+    2026,
+    3
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU076"
+  },
+  {
+   "codigo": "MU088",
+   "comuna": "Ercilla",
+   "region": "La Araucanía",
+   "nombre": "Luis Alberto Orellana Rocha",
+   "cargo": "Alcalde",
+   "bruta": 6814945,
+   "liquida": 5508189,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU088"
+  },
+  {
+   "codigo": "MU091",
+   "comuna": "Freire",
+   "region": "La Araucanía",
+   "nombre": "Jose Antonio Colihuil Binimelis",
+   "cargo": "Alcalde",
+   "bruta": 10780351,
+   "liquida": 8300570,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU091"
+  },
+  {
+   "codigo": "MU097",
+   "comuna": "Galvarino",
+   "region": "La Araucanía",
+   "nombre": "Hans Osvaldo Gonzalez Espinoza",
+   "cargo": "Alcalde",
+   "bruta": 9617018,
+   "liquida": 7292935,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU097"
+  },
+  {
+   "codigo": "MU099",
+   "comuna": "Gorbea",
+   "region": "La Araucanía",
+   "nombre": "Jorge Andrés Romero Martínez",
+   "cargo": "Alcalde",
+   "bruta": 8500084,
+   "liquida": 6626446,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU099"
+  },
+  {
+   "codigo": "MU136",
+   "comuna": "Lautaro",
+   "region": "La Araucanía",
+   "nombre": "Ricardo Armando Jaramillo Galindo",
+   "cargo": "Alcalde",
+   "bruta": 10797233,
+   "liquida": 8827931,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU136"
+  },
+  {
+   "codigo": "MU148",
+   "comuna": "Loncoche",
+   "region": "La Araucanía",
+   "nombre": "Alexis Arturo Pineda Ruiz",
+   "cargo": "Alcalde",
+   "bruta": 10887475,
+   "liquida": 9413138,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU148"
+  },
+  {
+   "codigo": "MU150",
+   "comuna": "Lonquimay",
+   "region": "La Araucanía",
+   "nombre": "Eduardo Andrés Yáñez Rivas",
+   "cargo": "Alcalde",
+   "bruta": 9306819,
+   "liquida": 7527448,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU150"
+  },
+  {
+   "codigo": "MU156",
+   "comuna": "Los Sauces",
+   "region": "La Araucanía",
+   "nombre": "Victor Hugo Gonzalez Rodriguez",
+   "cargo": "Alcalde",
+   "bruta": 6814945,
+   "liquida": 5162631,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU156"
+  },
+  {
+   "codigo": "MU159",
+   "comuna": "Lumaco",
+   "region": "La Araucanía",
+   "nombre": "Richard Alexi Leonelli Contreras",
+   "cargo": "Alcalde",
+   "bruta": 8945728,
+   "liquida": 6433298,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU159"
+  },
+  {
+   "codigo": "MU172",
+   "comuna": "Melipeuco",
+   "region": "La Araucanía",
+   "nombre": "Isaac Alejandro Cuminao Barros",
+   "cargo": "Alcalde",
+   "bruta": 7907195,
+   "liquida": 6377514,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU172"
+  },
+  {
+   "codigo": "MU194",
+   "comuna": "Padre Las Casas",
+   "region": "La Araucanía",
+   "nombre": "Mario Hernán González Rebolledo",
+   "cargo": "Alcalde",
+   "bruta": 11236513,
+   "liquida": 7318481,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "3",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU194"
+  },
+  {
+   "codigo": "MU214",
+   "comuna": "Perquenco",
+   "region": "La Araucanía",
+   "nombre": "Luis Alejandro Sepulveda Tapia",
+   "cargo": "Alcalde",
+   "bruta": 7493611,
+   "liquida": 4323625,
+   "periodo": [
+    2026,
+    9
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU214"
+  },
+  {
+   "codigo": "MU222",
+   "comuna": "Pitrufquén",
+   "region": "La Araucanía",
+   "nombre": "Jacqueline del Carmen Romero Inzunza",
+   "cargo": "Alcaldesa",
+   "bruta": 8500085,
+   "liquida": 7815539,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU222"
+  },
+  {
+   "codigo": "MU230",
+   "comuna": "Pucón",
+   "region": "La Araucanía",
+   "nombre": "Sebastian Diego Alvarez Ramirez",
+   "cargo": "Alcalde",
+   "bruta": 7696183,
+   "liquida": 5882420,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU230"
+  },
+  {
+   "codigo": "MU264",
+   "comuna": "Renaico",
+   "region": "La Araucanía",
+   "nombre": "Claudio Musre Contreras",
+   "cargo": "Alcalde",
+   "bruta": 9656656,
+   "liquida": 7521681,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU264"
+  },
+  {
+   "codigo": "MU277",
+   "comuna": "Saavedra",
+   "region": "La Araucanía",
+   "nombre": "Roberto Ricardo Tripainao Calfulaf",
+   "cargo": "Alcalde",
+   "bruta": 9260451,
+   "liquida": 6164930,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU277"
+  },
+  {
+   "codigo": "MU317",
+   "comuna": "Teodoro Schmidt",
+   "region": "La Araucanía",
+   "nombre": "Baldomero Abel Santos Vidal",
+   "cargo": "Alcalde",
+   "bruta": 10388107,
+   "liquida": 7713326,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU317"
+  },
+  {
+   "codigo": "MU323",
+   "comuna": "Toltén",
+   "region": "La Araucanía",
+   "nombre": "Guillermo Antonio Martinez Soto",
+   "cargo": "Alcalde",
+   "bruta": 9704566,
+   "liquida": null,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU323"
+  },
+  {
+   "codigo": "MU327",
+   "comuna": "Traiguén",
+   "region": "La Araucanía",
+   "nombre": "Luis Armando Alvarez Valenzuela",
+   "cargo": "Alcalde",
+   "bruta": 9585121,
+   "liquida": 7869289,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU327"
+  },
+  {
+   "codigo": "MU334",
+   "comuna": "Victoria",
+   "region": "La Araucanía",
+   "nombre": "Javier Alejandro Jaramillo Soto",
+   "cargo": "Alcalde",
+   "bruta": 10824033,
+   "liquida": 8405875,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU334"
+  },
+  {
+   "codigo": "MU336",
+   "comuna": "Vilcún",
+   "region": "La Araucanía",
+   "nombre": "Katherinne Tatiana Migueles Muñoz",
+   "cargo": "Alcaldesa",
+   "bruta": 9839940,
+   "liquida": null,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU336"
+  },
+  {
+   "codigo": "MU339",
+   "comuna": "Villarrica",
+   "region": "La Araucanía",
+   "nombre": "Pablo Santiago Astete Mermoud",
+   "cargo": "Alcalde",
+   "bruta": 10922542,
+   "liquida": null,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "3",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU339"
+  },
+  {
+   "codigo": "MU020",
+   "comuna": "Calbuco",
+   "region": "Los Lagos",
+   "nombre": "Marco Andres Silva Maldonado",
+   "cargo": "Alcalde",
+   "bruta": 10646340,
+   "liquida": 8331083,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU020"
+  },
+  {
+   "codigo": "MU031",
+   "comuna": "Castro",
+   "region": "Los Lagos",
+   "nombre": "Juan Baltazar Elgueta Cheuquepil",
+   "cargo": "Alcalde",
+   "bruta": 8401990,
+   "liquida": 5576204,
+   "periodo": [
+    2026,
+    6
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU031"
+  },
+  {
+   "codigo": "MU036",
+   "comuna": "Chaitén",
+   "region": "Los Lagos",
+   "nombre": "Maria Clara Lazcano Fernandez",
+   "cargo": "Alcalde",
+   "bruta": 6872072,
+   "liquida": 5771782,
+   "periodo": [
+    2026,
+    9
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU036"
+  },
+  {
+   "codigo": "MU049",
+   "comuna": "Cochamó",
+   "region": "Los Lagos",
+   "nombre": "Francisco Javier Donoso Oyarzun",
+   "cargo": "Alcalde",
+   "bruta": 8695383,
+   "liquida": 6645924,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU049"
+  },
+  {
+   "codigo": "MU074",
+   "comuna": "Curaco de Vélez",
+   "region": "Los Lagos",
+   "nombre": "Javiera Paz Yañez Rebolledo",
+   "cargo": "Alcaldesa",
+   "bruta": 10263535,
+   "liquida": 7986292,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU074"
+  },
+  {
+   "codigo": "MU079",
+   "comuna": "Dalcahue",
+   "region": "Los Lagos",
+   "nombre": "Maria Alejandra Villegas Huichaman",
+   "cargo": "Alcalde",
+   "bruta": 9897237,
+   "liquida": 7837955,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU079"
+  },
+  {
+   "codigo": "MU093",
+   "comuna": "Fresia",
+   "region": "Los Lagos",
+   "nombre": "José Miguel Cárdenas Barría",
+   "cargo": "Alcalde",
+   "bruta": 8533495,
+   "liquida": 6858006,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU093"
+  },
+  {
+   "codigo": "MU094",
+   "comuna": "Frutillar",
+   "region": "Los Lagos",
+   "nombre": "Javier Ignacio Arismendi Valenzuela",
+   "cargo": "Alcalde",
+   "bruta": 10780352,
+   "liquida": null,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU094"
+  },
+  {
+   "codigo": "MU095",
+   "comuna": "Futaleufú",
+   "region": "Los Lagos",
+   "nombre": "Fernando Erwin Grandon Domke",
+   "cargo": "Alcalde",
+   "bruta": 8641947,
+   "liquida": 7133084,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU095"
+  },
+  {
+   "codigo": "MU103",
+   "comuna": "Hualaihué",
+   "region": "Los Lagos",
+   "nombre": "María Cristina Espinoza Ojeda",
+   "cargo": "Alcaldesa",
+   "bruta": 9288791,
+   "liquida": 7500706,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU103"
+  },
+  {
+   "codigo": "MU142",
+   "comuna": "Llanquihue",
+   "region": "Los Lagos",
+   "nombre": "Victor Ruben Angulo Muñoz",
+   "cargo": "Alcalde",
+   "bruta": 8191772,
+   "liquida": null,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU142"
+  },
+  {
+   "codigo": "MU155",
+   "comuna": "Los Muermos",
+   "region": "Los Lagos",
+   "nombre": "Emilio Rafael Gonzalez Burgos",
+   "cargo": "Alcalde",
+   "bruta": 7696182,
+   "liquida": 5759897,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU155"
+  },
+  {
+   "codigo": "MU170",
+   "comuna": "Maullín",
+   "region": "Los Lagos",
+   "nombre": "Nabih Soza Cardenas",
+   "cargo": "Alcalde",
+   "bruta": 7561235,
+   "liquida": 6468335,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU170"
+  },
+  {
+   "codigo": "MU191",
+   "comuna": "Osorno",
+   "region": "Los Lagos",
+   "nombre": "Jaime Alberto Bertin Valenzuela",
+   "cargo": "Alcalde",
+   "bruta": 11951498,
+   "liquida": 9375475,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "2",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU191"
+  },
+  {
+   "codigo": "MU198",
+   "comuna": "Palena",
+   "region": "Los Lagos",
+   "nombre": "Julio César Hernán Delgado Retamal",
+   "cargo": "Alcalde",
+   "bruta": 8690381,
+   "liquida": 7155887,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU198"
+  },
+  {
+   "codigo": "MU233",
+   "comuna": "Puerto Montt",
+   "region": "Los Lagos",
+   "nombre": "Rodrigo Javier Wainraihgt Galilea",
+   "cargo": "Alcalde",
+   "bruta": 12162464,
+   "liquida": 9199016,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "2",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU233"
+  },
+  {
+   "codigo": "MU235",
+   "comuna": "Puerto Octay",
+   "region": "Los Lagos",
+   "nombre": "Maria Elena Ojeda Betancourt",
+   "cargo": "Alcalde",
+   "bruta": 7511508,
+   "liquida": 6426379,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU235"
+  },
+  {
+   "codigo": "MU236",
+   "comuna": "Puerto Varas",
+   "region": "Los Lagos",
+   "nombre": "Tomas Andres Garate Silva",
+   "cargo": "Alcalde",
+   "bruta": 10051432,
+   "liquida": 7851392,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU236"
+  },
+  {
+   "codigo": "MU240",
+   "comuna": "Puqueldón",
+   "region": "Los Lagos",
+   "nombre": "Alejandro Ariel Cardenas Quezada",
+   "cargo": "Alcalde",
+   "bruta": 7144404,
+   "liquida": 5886520,
+   "periodo": [
+    2026,
+    9
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU240"
+  },
+  {
+   "codigo": "MU242",
+   "comuna": "Purranque",
+   "region": "Los Lagos",
+   "nombre": "Alicia Villar Vargas",
+   "cargo": "Alcaldesa",
+   "bruta": 8110429,
+   "liquida": 6884980,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU242"
+  },
+  {
+   "codigo": "MU245",
+   "comuna": "Puyehue",
+   "region": "Los Lagos",
+   "nombre": "Maria Jimena Nuñez Morales",
+   "cargo": "Alcaldesa",
+   "bruta": 8530130,
+   "liquida": 6745726,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU245"
+  },
+  {
+   "codigo": "MU246",
+   "comuna": "Queilén",
+   "region": "Los Lagos",
+   "nombre": "Marcos Patricio Vargas Oyarzún",
+   "cargo": "Alcalde",
+   "bruta": 9911604,
+   "liquida": 7373989,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU246"
+  },
+  {
+   "codigo": "MU247",
+   "comuna": "Quellón",
+   "region": "Los Lagos",
+   "nombre": "Claudio Jorge Barudy Labrín",
+   "cargo": "Alcalde",
+   "bruta": 10761222,
+   "liquida": 7680343,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU247"
+  },
+  {
+   "codigo": "MU248",
+   "comuna": "Quemchi",
+   "region": "Los Lagos",
+   "nombre": "Javier Hernan Ugarte Mansilla",
+   "cargo": "Alcalde",
+   "bruta": 9173007,
+   "liquida": 7278874,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU248"
+  },
+  {
+   "codigo": "MU255",
+   "comuna": "Quinchao",
+   "region": "Los Lagos",
+   "nombre": "Rene Alfonso Garces Alvarez",
+   "cargo": "Alcalde",
+   "bruta": 7444022,
+   "liquida": 4591511,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU255"
+  },
+  {
+   "codigo": "MU274",
+   "comuna": "Río Negro",
+   "region": "Los Lagos",
+   "nombre": "Sebastian Alejandro Cruzat Carcamo",
+   "cargo": "Alcalde",
+   "bruta": 8926154,
+   "liquida": 5794243,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU274"
+  },
+  {
+   "codigo": "MU293",
+   "comuna": "San Juan de la Costa",
+   "region": "Los Lagos",
+   "nombre": "José Luis Muñoz Uribe",
+   "cargo": "Alcalde",
+   "bruta": 10898519,
+   "liquida": 8346279,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU293"
+  },
+  {
+   "codigo": "MU296",
+   "comuna": "San Pablo",
+   "region": "Los Lagos",
+   "nombre": "Marco Antonio Carrillo Bravo",
+   "cargo": "Alcalde",
+   "bruta": 7074479,
+   "liquida": 5797500,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU296"
+  },
+  {
+   "codigo": "MU069",
+   "comuna": "Corral",
+   "region": "Los Ríos",
+   "nombre": "Claudio Oriel Gonzalez Navarro",
+   "cargo": "Alcalde",
+   "bruta": 9958586,
+   "liquida": 7797916,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4º",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU069"
+  },
+  {
+   "codigo": "MU096",
+   "comuna": "Futrono",
+   "region": "Los Ríos",
+   "nombre": "Fernando Javier Flández Montecinos",
+   "cargo": "Alcalde",
+   "bruta": 6053321,
+   "liquida": 5037470,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU096"
+  },
+  {
+   "codigo": "MU127",
+   "comuna": "La Unión",
+   "region": "Los Ríos",
+   "nombre": "Saturnino Casimiro Quezada Solís",
+   "cargo": "Alcalde",
+   "bruta": 10780352,
+   "liquida": 7211026,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU127"
+  },
+  {
+   "codigo": "MU128",
+   "comuna": "Lago Ranco",
+   "region": "Los Ríos",
+   "nombre": "Miguel Angel Meza Shwenke",
+   "cargo": "Alcalde",
+   "bruta": 6761171,
+   "liquida": 5521811,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU128"
+  },
+  {
+   "codigo": "MU133",
+   "comuna": "Lanco",
+   "region": "Los Ríos",
+   "nombre": "Juan Javier Rocha Aguilera",
+   "cargo": "Alcalde",
+   "bruta": 7910495,
+   "liquida": 6344345,
+   "periodo": [
+    2026,
+    9
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU133"
+  },
+  {
+   "codigo": "MU154",
+   "comuna": "Los Lagos",
+   "region": "Los Ríos",
+   "nombre": "Victor David Fritz Aguayo",
+   "cargo": "Alcalde",
+   "bruta": 9529897,
+   "liquida": 5466128,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU154"
+  },
+  {
+   "codigo": "MU168",
+   "comuna": "Mariquina",
+   "region": "Los Ríos",
+   "nombre": "Guillermo Rolando Mitre Gatica",
+   "cargo": "Alcalde",
+   "bruta": 7858812,
+   "liquida": 5413201,
+   "periodo": [
+    2026,
+    9
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU168"
+  },
+  {
+   "codigo": "MU162",
+   "comuna": "Máfil",
+   "region": "Los Ríos",
+   "nombre": "Gonzalo Andres Lara Martinez",
+   "cargo": "Alcalde",
+   "bruta": 6053319,
+   "liquida": 4912121,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU162"
+  },
+  {
+   "codigo": "MU196",
+   "comuna": "Paillaco",
+   "region": "Los Ríos",
+   "nombre": "Cristian Alejandro Navarrete Quezada",
+   "cargo": "Alcalde",
+   "bruta": 9618531,
+   "liquida": null,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU196"
+  },
+  {
+   "codigo": "MU200",
+   "comuna": "Panguipulli",
+   "region": "Los Ríos",
+   "nombre": "Rodrigo Valdivia Orias",
+   "cargo": "Alcalde",
+   "bruta": 7937111,
+   "liquida": 6476465,
+   "periodo": [
+    2026,
+    10
+   ],
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU200"
+  },
+  {
+   "codigo": "MU270",
+   "comuna": "Rio Bueno",
+   "region": "Los Ríos",
+   "nombre": "Luis Roberto Reyes Álvarez",
+   "cargo": "Alcalde",
+   "bruta": 9991997,
+   "liquida": 7272435,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU270"
+  },
+  {
+   "codigo": "MU017",
+   "comuna": "Cabo de Hornos y Antártica",
+   "region": "Magallanes",
+   "nombre": "Jaime Patricio Fernandez Alarcon",
+   "cargo": "Alcalde",
+   "bruta": 7777025,
+   "liquida": 6447164,
+   "periodo": [
+    2026,
+    9
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU017"
+  },
+  {
+   "codigo": "MU130",
+   "comuna": "Laguna Blanca",
+   "region": "Magallanes",
+   "nombre": "Fernando Ivan Ojeda Gonzalez",
+   "cargo": "Alcalde",
+   "bruta": 9341371,
+   "liquida": 7388571,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU130"
+  },
+  {
+   "codigo": "MU225",
+   "comuna": "Porvenir",
+   "region": "Magallanes",
+   "nombre": "Jose Gabriel Parada Aguilar",
+   "cargo": "Alcalde",
+   "bruta": 9236210,
+   "liquida": 6147382,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU225"
+  },
+  {
+   "codigo": "MU227",
+   "comuna": "Primavera",
+   "region": "Magallanes",
+   "nombre": "Karina Paola Fernandez Marin",
+   "cargo": "Alcalde",
+   "bruta": 8209308,
+   "liquida": 6634128,
+   "periodo": [
+    2026,
+    9
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU227"
+  },
+  {
+   "codigo": "MU234",
+   "comuna": "Puerto Natales",
+   "region": "Magallanes",
+   "nombre": "Ana Ester Mayorga Bahamonde",
+   "cargo": "Alcaldesa",
+   "bruta": 8464268,
+   "liquida": 6618458,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU234"
+  },
+  {
+   "codigo": "MU239",
+   "comuna": "Punta Arenas",
+   "region": "Magallanes",
+   "nombre": "Claudio Andres Radonich Jimenez",
+   "cargo": "Alcalde",
+   "bruta": 11927785,
+   "liquida": 9299850,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "3",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU239"
+  },
+  {
+   "codigo": "MU275",
+   "comuna": "Río Verde",
+   "region": "Magallanes",
+   "nombre": "Silvia Tatiana Vasquez Barrientos",
+   "cargo": "Alcalde",
+   "bruta": 10373458,
+   "liquida": 8227452,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU275"
+  },
+  {
+   "codigo": "MU288",
+   "comuna": "San Gregorio",
+   "region": "Magallanes",
+   "nombre": "Jeannette Isabel Andrade Ruiz",
+   "cargo": "Alcaldesa",
+   "bruta": 10492903,
+   "liquida": null,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU288"
+  },
+  {
+   "codigo": "MU320",
+   "comuna": "Timaukel",
+   "region": "Magallanes",
+   "nombre": "Luis Segundo Barria Andrade",
+   "cargo": "Alcalde",
+   "bruta": 8110213,
+   "liquida": 6281721,
+   "periodo": [
+    2026,
+    9
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU320"
+  },
+  {
+   "codigo": "MU325",
+   "comuna": "Torres del Paine",
+   "region": "Magallanes",
+   "nombre": "Anahí Marcela Cárdenas Rodríguez",
+   "cargo": "Alcaldesa",
+   "bruta": 10397350,
+   "liquida": null,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU325"
+  },
+  {
+   "codigo": "MU033",
+   "comuna": "Cauquenes",
+   "region": "Maule",
+   "nombre": "Jorge Eduardo Muñoz Saavedra",
+   "cargo": "Alcalde",
+   "bruta": 7578016,
+   "liquida": 5907544,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU033"
+  },
+  {
+   "codigo": "MU037",
+   "comuna": "Chanco",
+   "region": "Maule",
+   "nombre": "Marcelo Osvaldo Waddington Guajardo",
+   "cargo": "Alcalde",
+   "bruta": 7611778,
+   "liquida": 6152681,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU037"
+  },
+  {
+   "codigo": "MU055",
+   "comuna": "Colbún",
+   "region": "Maule",
+   "nombre": "Pedro Pablo Muñoz Oses",
+   "cargo": "Alcalde",
+   "bruta": 8342343,
+   "liquida": 6529292,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU055"
+  },
+  {
+   "codigo": "MU064",
+   "comuna": "Constitución",
+   "region": "Maule",
+   "nombre": "Carlos Moises Valenzuela Gajardo",
+   "cargo": "Alcalde",
+   "bruta": 11122504,
+   "liquida": 8941993,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "3",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU064"
+  },
+  {
+   "codigo": "MU078",
+   "comuna": "Curicó",
+   "region": "Maule",
+   "nombre": "George Raphael Bordachar Sotomayor",
+   "cargo": "Alcalde",
+   "bruta": 7410403,
+   "liquida": 6218507,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "3",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU078"
+  },
+  {
+   "codigo": "MU087",
+   "comuna": "Empedrado",
+   "region": "Maule",
+   "nombre": "Carlos Alberto Correa Miños",
+   "cargo": "Alcalde",
+   "bruta": 6045808,
+   "liquida": 4907795,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU087"
+  },
+  {
+   "codigo": "MU138",
+   "comuna": "Licantén",
+   "region": "Maule",
+   "nombre": "Claudio Alejandro Reyes Fuenzalida",
+   "cargo": "Alcalde",
+   "bruta": 6647722,
+   "liquida": 5395122,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU138"
+  },
+  {
+   "codigo": "MU140",
+   "comuna": "Linares",
+   "region": "Maule",
+   "nombre": "Mario Alejandro Meza Vasquez",
+   "cargo": "Alcalde",
+   "bruta": 11051010,
+   "liquida": 8219279,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "3",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU140"
+  },
+  {
+   "codigo": "MU149",
+   "comuna": "Longaví",
+   "region": "Maule",
+   "nombre": "Jaime Antonio Briones Jorquera",
+   "cargo": "Alcalde",
+   "bruta": 9417898,
+   "liquida": 7430466,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU149"
+  },
+  {
+   "codigo": "MU169",
+   "comuna": "Maule",
+   "region": "Maule",
+   "nombre": "Pablo Cesar Luna Amigo",
+   "cargo": "Alcalde",
+   "bruta": 10467740,
+   "liquida": 7759193,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU169"
+  },
+  {
+   "codigo": "MU174",
+   "comuna": "Molina",
+   "region": "Maule",
+   "nombre": "Felipe Eduardo Mendez Guzman",
+   "cargo": "Alcalde",
+   "bruta": 8567634,
+   "liquida": 5474754,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU174"
+  },
+  {
+   "codigo": "MU204",
+   "comuna": "Parral",
+   "region": "Maule",
+   "nombre": "Patricio Alejandro Ojeda Alarcon",
+   "cargo": "Alcalde",
+   "bruta": 11219773,
+   "liquida": 8617797,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU204"
+  },
+  {
+   "codigo": "MU206",
+   "comuna": "Pelarco",
+   "region": "Maule",
+   "nombre": "Cristian Boris Cabrera Lazo",
+   "cargo": "Alcalde",
+   "bruta": 6647722,
+   "liquida": 4998065,
+   "periodo": [
+    2026,
+    9
+   ],
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU206"
+  },
+  {
+   "codigo": "MU207",
+   "comuna": "Pelluhue",
+   "region": "Maule",
+   "nombre": "Maria Luz Reyes Orellana",
+   "cargo": "Alcaldesa",
+   "bruta": 7330992,
+   "liquida": 6077278,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU207"
+  },
+  {
+   "codigo": "MU209",
+   "comuna": "Pencahue",
+   "region": "Maule",
+   "nombre": "Jose Miguel Tobar Aravena",
+   "cargo": "Alcalde",
+   "bruta": 6679574,
+   "liquida": 5297614,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU209"
+  },
+  {
+   "codigo": "MU262",
+   "comuna": "Rauco",
+   "region": "Maule",
+   "nombre": "Claudia Andrea Medina Hernandez",
+   "cargo": "Alcalde",
+   "bruta": 9417900,
+   "liquida": 6641398,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU262"
+  },
+  {
+   "codigo": "MU268",
+   "comuna": "Retiro",
+   "region": "Maule",
+   "nombre": "Rafael Antonio Ramirez Parra",
+   "cargo": "Alcalde",
+   "bruta": 6406868,
+   "liquida": 4278182,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "E06",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU268"
+  },
+  {
+   "codigo": "MU276",
+   "comuna": "Romeral",
+   "region": "Maule",
+   "nombre": "Jose Antonio Arellano Lynch",
+   "cargo": "Alcalde",
+   "bruta": 7459849,
+   "liquida": null,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU276"
+  },
+  {
+   "codigo": "MU271",
+   "comuna": "Río Claro",
+   "region": "Maule",
+   "nombre": "Americo Gustavo Guajardo Oyarce",
+   "cargo": "Alcalde",
+   "bruta": 9443357,
+   "liquida": 7228802,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU271"
+  },
+  {
+   "codigo": "MU278",
+   "comuna": "Sagrada Familia",
+   "region": "Maule",
+   "nombre": "Osvaldo del Transito Jorquera Padilla",
+   "cargo": "Alcalde",
+   "bruta": 7476730,
+   "liquida": 6000144,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU278"
+  },
+  {
+   "codigo": "MU283",
+   "comuna": "San Clemente",
+   "region": "Maule",
+   "nombre": "Juan Raul Rojas Vergara",
+   "cargo": "Alcalde",
+   "bruta": 10467736,
+   "liquida": 7720808,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU283"
+  },
+  {
+   "codigo": "MU290",
+   "comuna": "San Javier",
+   "region": "Maule",
+   "nombre": "Luis Reveliño Alarcón Núñez",
+   "cargo": "Alcalde",
+   "bruta": 9781336,
+   "liquida": 7615654,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU290"
+  },
+  {
+   "codigo": "MU312",
+   "comuna": "Talca",
+   "region": "Maule",
+   "nombre": "Juan Carlos Diaz Avendano",
+   "cargo": "Alcalde",
+   "bruta": 12180369,
+   "liquida": 7344992,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "2",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU312"
+  },
+  {
+   "codigo": "MU316",
+   "comuna": "Teno",
+   "region": "Maule",
+   "nombre": "Wildo Richard Farías González",
+   "cargo": "Alcalde",
+   "bruta": 9376619,
+   "liquida": null,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU316"
+  },
+  {
+   "codigo": "MU333",
+   "comuna": "Vichuquén",
+   "region": "Maule",
+   "nombre": "Patricio Andres Rivera Bravo",
+   "cargo": "Alcalde",
+   "bruta": 9592818,
+   "liquida": 7288023,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU333"
+  },
+  {
+   "codigo": "MU337",
+   "comuna": "Villa Alegre",
+   "region": "Maule",
+   "nombre": "Arturo del Carmen Palma Vilches",
+   "cargo": "Alcalde",
+   "bruta": 9096170,
+   "liquida": 7495160,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU337"
+  },
+  {
+   "codigo": "MU342",
+   "comuna": "Yerbas Buenas",
+   "region": "Maule",
+   "nombre": "Jonathan Eduardo Norambuena Barros",
+   "cargo": "Alcalde",
+   "bruta": 11177370,
+   "liquida": 8667635,
+   "periodo": [
+    2026,
+    10
+   ],
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU342"
+  },
+  {
+   "codigo": "MU002",
+   "comuna": "Alhué",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Marcela Chamorro Macias",
+   "cargo": "Alcaldesa",
+   "bruta": 5895578,
+   "liquida": 4816834,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU002"
+  },
+  {
+   "codigo": "MU014",
+   "comuna": "Buin",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Miguel Leonardo Araya Lobos",
+   "cargo": "Alcalde",
+   "bruta": 11051008,
+   "liquida": 8025330,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "3",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU014"
+  },
+  {
+   "codigo": "MU022",
+   "comuna": "Calera de Tango",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Hortensia Maricel Mora Catalan",
+   "cargo": "Alcaldesa",
+   "bruta": 10636864,
+   "liquida": 8209187,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU022"
+  },
+  {
+   "codigo": "MU034",
+   "comuna": "Cerrillos",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Johnny Hernan Yañez Diaz",
+   "cargo": "Alcalde",
+   "bruta": 11984513,
+   "liquida": 8415915,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "2",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU034"
+  },
+  {
+   "codigo": "MU035",
+   "comuna": "Cerro Navia",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Mauro Elias Tamayo Rozas",
+   "cargo": "Alcalde",
+   "bruta": 8781239,
+   "liquida": 6898124,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "2",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU035"
+  },
+  {
+   "codigo": "MU057",
+   "comuna": "Colina",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Isabel Margarita Valenzuela Ahumada",
+   "cargo": "Alcaldesa",
+   "bruta": 8764292,
+   "liquida": 6672111,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "2",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU057"
+  },
+  {
+   "codigo": "MU062",
+   "comuna": "Conchalí",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Rene Arturo de la Vega Fuentes",
+   "cargo": "Alcalde",
+   "bruta": 12052292,
+   "liquida": 9651988,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "2",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU062"
+  },
+  {
+   "codigo": "MU082",
+   "comuna": "El Bosque",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Manuel Francisco Zuñiga Aguilar",
+   "cargo": "Alcalde",
+   "bruta": 12092590,
+   "liquida": 9041577,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "2",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU082"
+  },
+  {
+   "codigo": "MU084",
+   "comuna": "El Monte",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Zandra Sofia Maulen Jofre",
+   "cargo": "Alcalde",
+   "bruta": 6663648,
+   "liquida": 5415152,
+   "periodo": [
+    2026,
+    7
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU084"
+  },
+  {
+   "codigo": "MU089",
+   "comuna": "Estación Central",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Felipe Eduardo Muñoz Vallejos",
+   "cargo": "Alcalde",
+   "bruta": 8764292,
+   "liquida": 4691789,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "2",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU089"
+  },
+  {
+   "codigo": "MU109",
+   "comuna": "Huechuraba",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Maximiliano Luksic Lederer",
+   "cargo": "Alcalde",
+   "bruta": 11984522,
+   "liquida": 8999663,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "2",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU109"
+  },
+  {
+   "codigo": "MU111",
+   "comuna": "Independencia",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Agustín Iglesias Muñoz",
+   "cargo": "Alcalde",
+   "bruta": 12462260,
+   "liquida": 9395336,
+   "periodo": [
+    2026,
+    10
+   ],
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU111"
+  },
+  {
+   "codigo": "MU113",
+   "comuna": "Isla de Maipo",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Juan Pablo Olave Cámbara",
+   "cargo": "Alcalde",
+   "bruta": 10603102,
+   "liquida": 5792545,
+   "periodo": [
+    2026,
+    10
+   ],
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU113"
+  },
+  {
+   "codigo": "MU117",
+   "comuna": "La Cisterna",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Joel Andrés Olmos Espinoza",
+   "cargo": "Alcalde",
+   "bruta": 12082264,
+   "liquida": 9081164,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "2",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU117"
+  },
+  {
+   "codigo": "MU120",
+   "comuna": "La Florida",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Daniel Adolfo Reyes Morales",
+   "cargo": "Alcalde",
+   "bruta": 12500208,
+   "liquida": 9080374,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "1",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU120"
+  },
+  {
+   "codigo": "MU121",
+   "comuna": "La Granja",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Claudio Eugenio Arriagada Macaya",
+   "cargo": "Alcalde",
+   "bruta": 10751963,
+   "liquida": 8493258,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "2",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU121"
+  },
+  {
+   "codigo": "MU124",
+   "comuna": "La Pintana",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Claudia Gerlene Pizarro Peña",
+   "cargo": "Alcaldesa",
+   "bruta": 12530048,
+   "liquida": 7782102,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "2",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU124"
+  },
+  {
+   "codigo": "MU125",
+   "comuna": "La Reina",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Jose Manuel Augusto Palacios Parra",
+   "cargo": "Alcalde",
+   "bruta": 11051012,
+   "liquida": null,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "3",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU125"
+  },
+  {
+   "codigo": "MU132",
+   "comuna": "Lampa",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Jonathan Enrique Opazo Carrasco",
+   "cargo": "Alcalde",
+   "bruta": 7704918,
+   "liquida": 6103573,
+   "periodo": [
+    2026,
+    10
+   ],
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU132"
+  },
+  {
+   "codigo": "MU144",
+   "comuna": "Lo Barnechea",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Felipe Alessandri Vergara",
+   "cargo": "Alcalde",
+   "bruta": 12469136,
+   "liquida": 9078485,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "1",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU144"
+  },
+  {
+   "codigo": "MU145",
+   "comuna": "Lo Espejo",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Javiera Paz Reyes Jara",
+   "cargo": "Alcalde",
+   "bruta": 11878538,
+   "liquida": 8942359,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "2",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU145"
+  },
+  {
+   "codigo": "MU146",
+   "comuna": "Lo Prado",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Maximiliano Rios Galleguillos",
+   "cargo": "Alcalde",
+   "bruta": 8798186,
+   "liquida": 6401039,
+   "periodo": [
+    2026,
+    10
+   ],
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU146"
+  },
+  {
+   "codigo": "MU163",
+   "comuna": "Maipú",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Tomas Vodanovic Escudero",
+   "cargo": "Alcalde",
+   "bruta": 12538452,
+   "liquida": 7897680,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "1",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU163"
+  },
+  {
+   "codigo": "MU167",
+   "comuna": "María Pinto",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Jessica Paola del Carmen Mualim Fajuri",
+   "cargo": "Alcaldesa",
+   "bruta": 5821338,
+   "liquida": 4440763,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU167"
+  },
+  {
+   "codigo": "MU173",
+   "comuna": "Melipilla",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Paula Andrea Garate Rojas",
+   "cargo": "Alcaldesa",
+   "bruta": 8730398,
+   "liquida": 6883763,
+   "periodo": [
+    2026,
+    10
+   ],
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU173"
+  },
+  {
+   "codigo": "MU193",
+   "comuna": "Padre Hurtado",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Felipe Luis Muñoz Heredia",
+   "cargo": "Alcalde",
+   "bruta": 11015222,
+   "liquida": 8475090,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "3",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU193"
+  },
+  {
+   "codigo": "MU197",
+   "comuna": "Paine",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Rodrigo Contreras Gutierrez",
+   "cargo": "Alcalde",
+   "bruta": 7753589,
+   "liquida": 6204342,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "3",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU197"
+  },
+  {
+   "codigo": "MU205",
+   "comuna": "Pedro Aguirre Cerda",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Luis Alberto Astudillo Peiretti",
+   "cargo": "Alcalde",
+   "bruta": 12018416,
+   "liquida": 9086865,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "2",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU205"
+  },
+  {
+   "codigo": "MU211",
+   "comuna": "Peñaflor",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Rodrigo Alejandro Cornejo Inostroza",
+   "cargo": "Alcalde",
+   "bruta": 7717802,
+   "liquida": 5508976,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "3",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU211"
+  },
+  {
+   "codigo": "MU212",
+   "comuna": "Peñalolén",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Miguel Andres Concha Manso",
+   "cargo": "Alcalde",
+   "bruta": 11812277,
+   "liquida": 8908634,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "1",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU212"
+  },
+  {
+   "codigo": "MU221",
+   "comuna": "Pirque",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Jaime Escudero Ramos",
+   "cargo": "Alcalde",
+   "bruta": 10636864,
+   "liquida": 7898067,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU221"
+  },
+  {
+   "codigo": "MU231",
+   "comuna": "Pudahuel",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Italo Bravo Lizana",
+   "cargo": "Alcalde",
+   "bruta": 12018404,
+   "liquida": 11344253,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "2",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU231"
+  },
+  {
+   "codigo": "MU232",
+   "comuna": "Puente Alto",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Matias Jair Toledo Herrera",
+   "cargo": "Alcalde",
+   "bruta": 8759999,
+   "liquida": 6590461,
+   "periodo": [
+    2025,
+    3
+   ],
+   "grado": "GRADO 1",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU232"
+  },
+  {
+   "codigo": "MU250",
+   "comuna": "Quilicura",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Paulina Rebeca Bobadilla Navarrete",
+   "cargo": "Alcaldesa",
+   "bruta": 8747345,
+   "liquida": 6822632,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "2",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU250"
+  },
+  {
+   "codigo": "MU257",
+   "comuna": "Quinta Normal",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Karina Andrea Delfino Mussa",
+   "cargo": "Alcaldesa",
+   "bruta": 8764292,
+   "liquida": 6899728,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "2",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU257"
+  },
+  {
+   "codigo": "MU265",
+   "comuna": "Renca",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Claudio Nicolas Castro Salas",
+   "cargo": "Alcalde",
+   "bruta": 8798186,
+   "liquida": 6745354,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "2",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU265"
+  },
+  {
+   "codigo": "MU281",
+   "comuna": "San Bernardo",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Christopher Antonio White Bahamondes",
+   "cargo": "Alcalde",
+   "bruta": 12025007,
+   "liquida": 9572890,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "2",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU281"
+  },
+  {
+   "codigo": "MU291",
+   "comuna": "San Joaquín",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Cristobal Amaro Labra Bassa",
+   "cargo": "Alcalde",
+   "bruta": 11042761,
+   "liquida": 8464092,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "2",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU291"
+  },
+  {
+   "codigo": "MU292",
+   "comuna": "San José de Maipo",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Roberto Ulises Pérez Catalán",
+   "cargo": "Alcalde",
+   "bruta": 9944142,
+   "liquida": 3714363,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU292"
+  },
+  {
+   "codigo": "MU294",
+   "comuna": "San Miguel",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Carol Cecilia Bown Sepulveda",
+   "cargo": "Alcaldesa",
+   "bruta": 8730398,
+   "liquida": 6853093,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "2",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU294"
+  },
+  {
+   "codigo": "MU297",
+   "comuna": "San Pedro",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Manuel Jesús Devia Vilches",
+   "cargo": "Alcalde",
+   "bruta": 7080245,
+   "liquida": 6189894,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "06",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU297"
+  },
+  {
+   "codigo": "MU301",
+   "comuna": "San Ramón",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Gustavo Eduardo Toro Quintana",
+   "cargo": "Alcalde",
+   "bruta": 8764292,
+   "liquida": null,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "2",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU301"
+  },
+  {
+   "codigo": "MU308",
+   "comuna": "Santiago",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Mario Guillermo Desbordes Jimenez",
+   "cargo": "Alcalde",
+   "bruta": 12925373,
+   "liquida": 9132657,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "1",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU308"
+  },
+  {
+   "codigo": "MU311",
+   "comuna": "Talagante",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Sebastian Enrique Rosas Guerrero",
+   "cargo": "Alcalde",
+   "bruta": 10636513,
+   "liquida": 8120539,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU311"
+  },
+  {
+   "codigo": "MU319",
+   "comuna": "Tiltil",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Cesar Mena Retamal",
+   "cargo": "Alcalde",
+   "bruta": 10603102,
+   "liquida": 8192986,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU319"
+  },
+  {
+   "codigo": "MU341",
+   "comuna": "Vitacura",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Camila Merino Catalan",
+   "cargo": "Alcaldesa",
+   "bruta": 12391320,
+   "liquida": 9251290,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "1",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU341"
+  },
+  {
+   "codigo": "MU186",
+   "comuna": "Ñuñoa",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Sebastian Sichel Ramirez",
+   "cargo": "Alcalde",
+   "bruta": 11984514,
+   "liquida": 8780097,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "2",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU186"
+  },
+  {
+   "codigo": "MU044",
+   "comuna": "Chimbarongo",
+   "region": "OHiggins",
+   "nombre": "Marco Antonio Contreras Jorquera",
+   "cargo": "Alcalde",
+   "bruta": 6711426,
+   "liquida": 5076389,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU044"
+  },
+  {
+   "codigo": "MU039",
+   "comuna": "Chépica",
+   "region": "OHiggins",
+   "nombre": "Fabian Andres Soto Gonzalez",
+   "cargo": "Alcalde",
+   "bruta": 5925624,
+   "liquida": 4733834,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU039"
+  },
+  {
+   "codigo": "MU051",
+   "comuna": "Codegua",
+   "region": "OHiggins",
+   "nombre": "Jose Alexander Flores Osorio",
+   "cargo": "Alcalde",
+   "bruta": 8342343,
+   "liquida": 7034895,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU051"
+  },
+  {
+   "codigo": "MU054",
+   "comuna": "Coinco",
+   "region": "OHiggins",
+   "nombre": "Juan Exequiel Abarca Padilla",
+   "cargo": "Alcalde",
+   "bruta": 9449750,
+   "liquida": 7089468,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU054"
+  },
+  {
+   "codigo": "MU059",
+   "comuna": "Coltauco",
+   "region": "OHiggins",
+   "nombre": "Felix Andres Sanchez Vergara",
+   "cargo": "Alcalde",
+   "bruta": 10619983,
+   "liquida": 7949581,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU059"
+  },
+  {
+   "codigo": "MU081",
+   "comuna": "Doñihue",
+   "region": "OHiggins",
+   "nombre": "Ricardo Boris Acuña Gonzalez",
+   "cargo": "Alcalde",
+   "bruta": 7391657,
+   "liquida": 5964084,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU081"
+  },
+  {
+   "codigo": "MU100",
+   "comuna": "Graneros",
+   "region": "OHiggins",
+   "nombre": "Juan Marcelo Minanir Matus",
+   "cargo": "Alcalde",
+   "bruta": 5895578,
+   "liquida": 4172878,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU100"
+  },
+  {
+   "codigo": "MU119",
+   "comuna": "La Estrella",
+   "region": "OHiggins",
+   "nombre": "Valentin Geronimo Vidal Rubio",
+   "cargo": "Alcalde",
+   "bruta": 5895578,
+   "liquida": 4549698,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU119"
+  },
+  {
+   "codigo": "MU134",
+   "comuna": "Las Cabras",
+   "region": "OHiggins",
+   "nombre": "Juan Pablo Flores Astorga",
+   "cargo": "Alcalde",
+   "bruta": 10170360,
+   "liquida": 6013302,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU134"
+  },
+  {
+   "codigo": "MU141",
+   "comuna": "Litueche",
+   "region": "OHiggins",
+   "nombre": "Rodrigo Alejandro Palominos Vidal",
+   "cargo": "Alcalde",
+   "bruta": 5955670,
+   "liquida": 4694790,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU141"
+  },
+  {
+   "codigo": "MU147",
+   "comuna": "Lolol",
+   "region": "OHiggins",
+   "nombre": "Jose Alfredo Roman Chavez",
+   "cargo": "Alcalde",
+   "bruta": 9449750,
+   "liquida": 6083854,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU147"
+  },
+  {
+   "codigo": "MU160",
+   "comuna": "Machalí",
+   "region": "OHiggins",
+   "nombre": "Juan Carlos Abud Parra",
+   "cargo": "Alcalde",
+   "bruta": 10636864,
+   "liquida": null,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU160"
+  },
+  {
+   "codigo": "MU164",
+   "comuna": "Malloa",
+   "region": "OHiggins",
+   "nombre": "Luis Manuel Barra Villanueva",
+   "cargo": "Alcalde",
+   "bruta": 6679574,
+   "liquida": null,
+   "periodo": [
+    2026,
+    9
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU164"
+  },
+  {
+   "codigo": "MU165",
+   "comuna": "Marchige",
+   "region": "OHiggins",
+   "nombre": "Sebastian Hernan Flores Labarca",
+   "cargo": "Alcalde",
+   "bruta": 6647722,
+   "liquida": 5383304,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU165"
+  },
+  {
+   "codigo": "MU176",
+   "comuna": "Mostazal",
+   "region": "OHiggins",
+   "nombre": "Veronica del Pilar Arroyo Arancibia",
+   "cargo": "Alcalde",
+   "bruta": 7459849,
+   "liquida": 6003732,
+   "periodo": [
+    2026,
+    9
+   ],
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU176"
+  },
+  {
+   "codigo": "MU179",
+   "comuna": "Nancagua",
+   "region": "OHiggins",
+   "nombre": "Gabriel Antonio Ahumada Diaz",
+   "cargo": "Alcalde",
+   "bruta": 9740671,
+   "liquida": 7569043,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU179"
+  },
+  {
+   "codigo": "MU180",
+   "comuna": "Navidad",
+   "region": "OHiggins",
+   "nombre": "Carlos Patricio Catalan Nuñez",
+   "cargo": "Alcalde",
+   "bruta": 9007507,
+   "liquida": 7077403,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU180"
+  },
+  {
+   "codigo": "MU188",
+   "comuna": "Olivar",
+   "region": "OHiggins",
+   "nombre": "María Estrella Montero Carrasco",
+   "cargo": "Alcaldesa",
+   "bruta": 9449752,
+   "liquida": null,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "05",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU188"
+  },
+  {
+   "codigo": "MU199",
+   "comuna": "Palmilla",
+   "region": "OHiggins",
+   "nombre": "Carlos Carrero Perez",
+   "cargo": "Alcalde",
+   "bruta": 5895578,
+   "liquida": 3822772,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU199"
+  },
+  {
+   "codigo": "MU203",
+   "comuna": "Paredones",
+   "region": "OHiggins",
+   "nombre": "Moises Antonio Carvacho Vargas",
+   "cargo": "Alcalde",
+   "bruta": 8506843,
+   "liquida": 7026361,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU203"
+  },
+  {
+   "codigo": "MU213",
+   "comuna": "Peralillo",
+   "region": "OHiggins",
+   "nombre": "Claudio Abraham Cumsille Chomali",
+   "cargo": "Alcalde",
+   "bruta": 9449750,
+   "liquida": 6858308,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU213"
+  },
+  {
+   "codigo": "MU216",
+   "comuna": "Peumo",
+   "region": "OHiggins",
+   "nombre": "Fermin Alejandro Carreño Carreño",
+   "cargo": "Alcalde",
+   "bruta": 8633559,
+   "liquida": 6794804,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU216"
+  },
+  {
+   "codigo": "MU218",
+   "comuna": "Pichidegua",
+   "region": "OHiggins",
+   "nombre": "Ruben Adolfo Ceron Gonzalez",
+   "cargo": "Alcalde",
+   "bruta": 9417902,
+   "liquida": 7351241,
+   "periodo": [
+    2026,
+    10
+   ],
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU218"
+  },
+  {
+   "codigo": "MU219",
+   "comuna": "Pichilemu",
+   "region": "OHiggins",
+   "nombre": "Roberto Cordova Carreño",
+   "cargo": "Alcalde",
+   "bruta": 9417899,
+   "liquida": 7350598,
+   "periodo": [
+    2026,
+    10
+   ],
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU219"
+  },
+  {
+   "codigo": "MU223",
+   "comuna": "Placilla",
+   "region": "OHiggins",
+   "nombre": "Marcelo Andres Gonzalez Farias",
+   "cargo": "Alcalde",
+   "bruta": 8342343,
+   "liquida": 5282893,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU223"
+  },
+  {
+   "codigo": "MU237",
+   "comuna": "Pumanque",
+   "region": "OHiggins",
+   "nombre": "Victor Gonzalo Baraona Bezanilla",
+   "cargo": "Alcalde",
+   "bruta": 8695345,
+   "liquida": 6939455,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU237"
+  },
+  {
+   "codigo": "MU260",
+   "comuna": "Rancagua",
+   "region": "OHiggins",
+   "nombre": "Raimundo Agliati Marchant",
+   "cargo": "Alcalde",
+   "bruta": 11133767,
+   "liquida": 8373359,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "2",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU260"
+  },
+  {
+   "codigo": "MU266",
+   "comuna": "Rengo",
+   "region": "OHiggins",
+   "nombre": "Enrique del Barrio Hernandez",
+   "cargo": "Alcalde",
+   "bruta": 10979436,
+   "liquida": 9441068,
+   "periodo": [
+    2026,
+    10
+   ],
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU266"
+  },
+  {
+   "codigo": "MU267",
+   "comuna": "Requínoa",
+   "region": "OHiggins",
+   "nombre": "Waldo Antonio Valdivia Montecinos",
+   "cargo": "Alcalde",
+   "bruta": 6357846,
+   "liquida": 5409941,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU267"
+  },
+  {
+   "codigo": "MU287",
+   "comuna": "San Fernando",
+   "region": "OHiggins",
+   "nombre": "Pablo Francisco Silva Perez",
+   "cargo": "Alcalde",
+   "bruta": 10636864,
+   "liquida": 7897466,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU287"
+  },
+  {
+   "codigo": "MU303",
+   "comuna": "San Vicente de Tagua Tagua",
+   "region": "OHiggins",
+   "nombre": "Guido Hernan Carreño Reyes",
+   "cargo": "Alcalde",
+   "bruta": 10638037,
+   "liquida": null,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "04",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU303"
+  },
+  {
+   "codigo": "MU305",
+   "comuna": "Santa Cruz",
+   "region": "OHiggins",
+   "nombre": "Yamil Andres Ethit Romero",
+   "cargo": "Alcalde",
+   "bruta": 10447204,
+   "liquida": 8047298,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU305"
+  },
+  {
+   "codigo": "MU025",
+   "comuna": "Camiña",
+   "region": "Tarapacá",
+   "nombre": "Evelyn Maria Mamani Viza",
+   "cargo": "Alcaldesa",
+   "bruta": 6766911,
+   "liquida": 5422181,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU025"
+  },
+  {
+   "codigo": "MU056",
+   "comuna": "Colchane",
+   "region": "Tarapacá",
+   "nombre": "Teofilo Pedro Mamani Garcia",
+   "cargo": "Alcalde",
+   "bruta": 8348011,
+   "liquida": 6634405,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU056"
+  },
+  {
+   "codigo": "MU107",
+   "comuna": "Huara",
+   "region": "Tarapacá",
+   "nombre": "Jose Andres Bartolo Vinaya",
+   "cargo": "Alcalde",
+   "bruta": 6534055,
+   "liquida": 5339439,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU107"
+  },
+  {
+   "codigo": "MU112",
+   "comuna": "Iquique",
+   "region": "Tarapacá",
+   "nombre": "Mauricio Alejandro Soria Macchiavello",
+   "cargo": "Alcalde",
+   "bruta": 12987619,
+   "liquida": 9155519,
+   "periodo": [
+    2026,
+    10
+   ],
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU112"
+  },
+  {
+   "codigo": "MU217",
+   "comuna": "Pica",
+   "region": "Tarapacá",
+   "nombre": "Ivan Infante Chacon",
+   "cargo": "Alcalde",
+   "bruta": 9471532,
+   "liquida": 6403455,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU217"
+  },
+  {
+   "codigo": "MU226",
+   "comuna": "Pozo Almonte",
+   "region": "Tarapacá",
+   "nombre": "Richard Alfonso Godoy Aguirre",
+   "cargo": "Alcalde",
+   "bruta": 8937149,
+   "liquida": 6948599,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU226"
+  },
+  {
+   "codigo": "MU001",
+   "comuna": "Algarrobo",
+   "region": "Valparaíso",
+   "nombre": "Marco Antonio Gonzalez Candia",
+   "cargo": "Alcalde",
+   "bruta": 8327320,
+   "liquida": 6717357,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU001"
+  },
+  {
+   "codigo": "MU016",
+   "comuna": "Cabildo",
+   "region": "Valparaíso",
+   "nombre": "Alberto Patricio Aliaga Diaz",
+   "cargo": "Alcalde",
+   "bruta": 10153200,
+   "liquida": null,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU016"
+  },
+  {
+   "codigo": "MU023",
+   "comuna": "Calle Larga",
+   "region": "Valparaíso",
+   "nombre": "Dina Patricia Gonzalez Alfaro",
+   "cargo": "Alcaldesa",
+   "bruta": 6129006,
+   "liquida": 7071467,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU023"
+  },
+  {
+   "codigo": "MU029",
+   "comuna": "Cartagena",
+   "region": "Valparaíso",
+   "nombre": "Lily Lidia Isabel Silva Garcia",
+   "cargo": "Alcalde",
+   "bruta": 7459849,
+   "liquida": 5979581,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU029"
+  },
+  {
+   "codigo": "MU030",
+   "comuna": "Casablanca",
+   "region": "Valparaíso",
+   "nombre": "Rodrigo Martinez Roca",
+   "cargo": "Alcalde",
+   "bruta": 11182719,
+   "liquida": 8542952,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU030"
+  },
+  {
+   "codigo": "MU032",
+   "comuna": "Catemu",
+   "region": "Valparaíso",
+   "nombre": "Rodrigo Eduardo Diaz Brito",
+   "cargo": "Alcalde",
+   "bruta": 7493611,
+   "liquida": 5554753,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU032"
+  },
+  {
+   "codigo": "MU085",
+   "comuna": "El Quisco",
+   "region": "Valparaíso",
+   "nombre": "José Jofré Bustos",
+   "cargo": "Alcalde",
+   "bruta": 10968689,
+   "liquida": 8333575,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "3",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU085"
+  },
+  {
+   "codigo": "MU086",
+   "comuna": "El Tabo",
+   "region": "Valparaíso",
+   "nombre": "Alfonso Muñoz Aravena",
+   "cargo": "Alcalde",
+   "bruta": 7459849,
+   "liquida": null,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU086"
+  },
+  {
+   "codigo": "MU102",
+   "comuna": "Hijuelas",
+   "region": "Valparaíso",
+   "nombre": "Veronica Paz Maria Rossat Arriagada",
+   "cargo": "Alcaldesa",
+   "bruta": 10603102,
+   "liquida": 8405669,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU102"
+  },
+  {
+   "codigo": "MU114",
+   "comuna": "Isla de Pascua (Rapa Nui)",
+   "region": "Valparaíso",
+   "nombre": "Elizabeth Joana Arevalo Pakarati",
+   "cargo": "Alcalde",
+   "bruta": 12257439,
+   "liquida": 11572893,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU114"
+  },
+  {
+   "codigo": "MU115",
+   "comuna": "Juan Fernández",
+   "region": "Valparaíso",
+   "nombre": "Pablo Andres Manriquez Angulo",
+   "cargo": "Alcalde",
+   "bruta": 9078469,
+   "liquida": 7414657,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU115"
+  },
+  {
+   "codigo": "MU116",
+   "comuna": "La Calera",
+   "region": "Valparaíso",
+   "nombre": "Johnny Alexis Piraino Meneses",
+   "cargo": "Alcalde",
+   "bruta": 10636864,
+   "liquida": 8150469,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU116"
+  },
+  {
+   "codigo": "MU118",
+   "comuna": "La Cruz",
+   "region": "Valparaíso",
+   "nombre": "Filomena Aida Navia Hevia",
+   "cargo": "Alcaldesa",
+   "bruta": 10670274,
+   "liquida": 7165863,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU118"
+  },
+  {
+   "codigo": "MU123",
+   "comuna": "La Ligua",
+   "region": "Valparaíso",
+   "nombre": "Patricio Daniel Pallares Valenzuela",
+   "cargo": "Alcalde",
+   "bruta": 9864131,
+   "liquida": 7634171,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU123"
+  },
+  {
+   "codigo": "MU139",
+   "comuna": "Limache",
+   "region": "Valparaíso",
+   "nombre": "Fernando Luciano Valenzuela Romero",
+   "cargo": "Alcalde",
+   "bruta": 8501283,
+   "liquida": 6530780,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU139"
+  },
+  {
+   "codigo": "MU143",
+   "comuna": "Llay Llay",
+   "region": "Valparaíso",
+   "nombre": "Edgardo Raul Gonzalez Arancibia",
+   "cargo": "Alcalde",
+   "bruta": 6711426,
+   "liquida": 5314657,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU143"
+  },
+  {
+   "codigo": "MU152",
+   "comuna": "Los Andes",
+   "region": "Valparaíso",
+   "nombre": "Manuel Eduardo Rivera Martinez",
+   "cargo": "Alcalde",
+   "bruta": 7860948,
+   "liquida": null,
+   "periodo": [
+    2026,
+    9
+   ],
+   "grado": "3",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU152"
+  },
+  {
+   "codigo": "MU183",
+   "comuna": "Nogales",
+   "region": "Valparaíso",
+   "nombre": "Leslie Pacheco Ramírez",
+   "cargo": "Alcalde",
+   "bruta": 6647722,
+   "liquida": 7258112,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU183"
+  },
+  {
+   "codigo": "MU190",
+   "comuna": "Olmué",
+   "region": "Valparaíso",
+   "nombre": "Jorge Elias Jil Herrera",
+   "cargo": "Alcalde",
+   "bruta": 6695500,
+   "liquida": 5241062,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU190"
+  },
+  {
+   "codigo": "MU201",
+   "comuna": "Panquehue",
+   "region": "Valparaíso",
+   "nombre": "Gonzalo Enrique Vergara Lizana",
+   "cargo": "Alcalde",
+   "bruta": 10419750,
+   "liquida": 7610417,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU201"
+  },
+  {
+   "codigo": "MU202",
+   "comuna": "Papudo",
+   "region": "Valparaíso",
+   "nombre": "Claudia Adasme Donoso",
+   "cargo": "Alcaldesa",
+   "bruta": 9433824,
+   "liquida": 5326568,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU202"
+  },
+  {
+   "codigo": "MU215",
+   "comuna": "Petorca",
+   "region": "Valparaíso",
+   "nombre": "Gustavo Abel Henriquez Toledo",
+   "cargo": "Alcalde",
+   "bruta": 8312509,
+   "liquida": 6618671,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU215"
+  },
+  {
+   "codigo": "MU229",
+   "comuna": "Puchuncaví",
+   "region": "Valparaíso",
+   "nombre": "Marcos Antonio Morales Ureta",
+   "cargo": "Alcalde",
+   "bruta": 10603102,
+   "liquida": 8118360,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU229"
+  },
+  {
+   "codigo": "MU243",
+   "comuna": "Putaendo",
+   "region": "Valparaíso",
+   "nombre": "Mauricio Antonio Quiroz Chamorro",
+   "cargo": "Alcalde",
+   "bruta": 10636864,
+   "liquida": 7850314,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU243"
+  },
+  {
+   "codigo": "MU253",
+   "comuna": "Quillota",
+   "region": "Valparaíso",
+   "nombre": "Luis Alberto Mella Gajardo",
+   "cargo": "Alcalde",
+   "bruta": 7454211,
+   "liquida": 6411243,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "3",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU253"
+  },
+  {
+   "codigo": "MU254",
+   "comuna": "Quilpué",
+   "region": "Valparaíso",
+   "nombre": "Maria Corti Badia",
+   "cargo": "Alcaldesa",
+   "bruta": 11052459,
+   "liquida": 8422429,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "3",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU254"
+  },
+  {
+   "codigo": "MU258",
+   "comuna": "Quintero",
+   "region": "Valparaíso",
+   "nombre": "Rolando Hernan Silva Fuentes",
+   "cargo": "Alcalde",
+   "bruta": 9781336,
+   "liquida": 7309527,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU258"
+  },
+  {
+   "codigo": "MU269",
+   "comuna": "Rinconada",
+   "region": "Valparaíso",
+   "nombre": "Juan Galdames Carmona",
+   "cargo": "Alcalde",
+   "bruta": 5604431,
+   "liquida": 4901142,
+   "periodo": [
+    2026,
+    10
+   ],
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU269"
+  },
+  {
+   "codigo": "MU280",
+   "comuna": "San Antonio",
+   "region": "Valparaíso",
+   "nombre": "Luis Omar Vera Castro",
+   "cargo": "Alcalde",
+   "bruta": 7459849,
+   "liquida": 6288861,
+   "periodo": [
+    2026,
+    9
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU280"
+  },
+  {
+   "codigo": "MU284",
+   "comuna": "San Esteban",
+   "region": "Valparaíso",
+   "nombre": "Christian Mauricio Ortega Villagras",
+   "cargo": "Alcalde",
+   "bruta": 10619981,
+   "liquida": 7906022,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU284"
+  },
+  {
+   "codigo": "MU286",
+   "comuna": "San Felipe",
+   "region": "Valparaíso",
+   "nombre": "Carmen Gisele Castillo Taucher",
+   "cargo": "Alcaldesa",
+   "bruta": 11015311,
+   "liquida": 8429928,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "3",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU286"
+  },
+  {
+   "codigo": "MU307",
+   "comuna": "Santa María",
+   "region": "Valparaíso",
+   "nombre": "Claudio Patricio Zurita Ibarra",
+   "cargo": "Alcalde",
+   "bruta": 10603102,
+   "liquida": 4595743,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU307"
+  },
+  {
+   "codigo": "MU309",
+   "comuna": "Santo Domingo",
+   "region": "Valparaíso",
+   "nombre": "Fernando Jose Rodriguez Larrain",
+   "cargo": "Alcalde",
+   "bruta": 10603100,
+   "liquida": 7419880,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU309"
+  },
+  {
+   "codigo": "MU332",
+   "comuna": "Valparaíso",
+   "region": "Valparaíso",
+   "nombre": "Camila Tatiana Nieto Hernández",
+   "cargo": "Alcalde",
+   "bruta": 9806632,
+   "liquida": 7630093,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "2",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU332"
+  },
+  {
+   "codigo": "MU338",
+   "comuna": "Villa Alemana",
+   "region": "Valparaíso",
+   "nombre": "Nelson Fernando Estay Molina",
+   "cargo": "Alcalde",
+   "bruta": 7410401,
+   "liquida": 6102893,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "3",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU338"
+  },
+  {
+   "codigo": "MU340",
+   "comuna": "Viña del Mar",
+   "region": "Valparaíso",
+   "nombre": "Macarena Carolina Ripamonti Serrano",
+   "cargo": "Alcaldesa",
+   "bruta": 12538316,
+   "liquida": null,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "1",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU340"
+  },
+  {
+   "codigo": "MU345",
+   "comuna": "Zapallar",
+   "region": "Valparaíso",
+   "nombre": "Gustavo Alessandri Bascuñan",
+   "cargo": "Alcalde",
+   "bruta": 11051013,
+   "liquida": null,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "3",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU345"
+  },
+  {
+   "codigo": "MU015",
+   "comuna": "Bulnes",
+   "region": "Ñuble",
+   "nombre": "Gonzalo Andres Bustamante Troncoso",
+   "cargo": "Alcalde",
+   "bruta": 6830871,
+   "liquida": 5582898,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU015"
+  },
+  {
+   "codigo": "MU042",
+   "comuna": "Chillán",
+   "region": "Ñuble",
+   "nombre": "Camilo Francisco Benavente Jimenez",
+   "cargo": "Alcalde",
+   "bruta": 8942236,
+   "liquida": 6845993,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "2",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU042"
+  },
+  {
+   "codigo": "MU043",
+   "comuna": "Chillán Viejo",
+   "region": "Ñuble",
+   "nombre": "Jorge del Pozo Pastene",
+   "cargo": "Alcalde",
+   "bruta": 6846797,
+   "liquida": 4520846,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU043"
+  },
+  {
+   "codigo": "MU048",
+   "comuna": "Cobquecura",
+   "region": "Ñuble",
+   "nombre": "Jorge Eduardo Romero Villalobos",
+   "cargo": "Alcalde",
+   "bruta": 6158480,
+   "liquida": 4871401,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU048"
+  },
+  {
+   "codigo": "MU052",
+   "comuna": "Coelemu",
+   "region": "Ñuble",
+   "nombre": "Alejandro Rodrigo Pedreros Urrutia",
+   "cargo": "Alcalde",
+   "bruta": 8899875,
+   "liquida": 5189627,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU052"
+  },
+  {
+   "codigo": "MU053",
+   "comuna": "Coihueco",
+   "region": "Ñuble",
+   "nombre": "Wilson Enrique Palma Jelves",
+   "cargo": "Alcalde",
+   "bruta": 8557936,
+   "liquida": 6889110,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU053"
+  },
+  {
+   "codigo": "MU083",
+   "comuna": "El Carmen",
+   "region": "Ñuble",
+   "nombre": "Renan Eduardo Cabezas Arroyo",
+   "cargo": "Alcalde",
+   "bruta": 9696603,
+   "liquida": 7602337,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU083"
+  },
+  {
+   "codigo": "MU182",
+   "comuna": "Ninhue",
+   "region": "Ñuble",
+   "nombre": "Luis Alberto Molina Melo",
+   "cargo": "Alcalde",
+   "bruta": 8605245,
+   "liquida": 6775257,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU182"
+  },
+  {
+   "codigo": "MU208",
+   "comuna": "Pemuco",
+   "region": "Ñuble",
+   "nombre": "Johnnson Neftali Guiñez Nuñez",
+   "cargo": "Alcalde",
+   "bruta": 9760309,
+   "liquida": null,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU208"
+  },
+  {
+   "codigo": "MU220",
+   "comuna": "Pinto",
+   "region": "Ñuble",
+   "nombre": "Jairo Alexis del Pino Lema",
+   "cargo": "Alcalde",
+   "bruta": 8470041,
+   "liquida": 6710749,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU220"
+  },
+  {
+   "codigo": "MU224",
+   "comuna": "Portezuelo",
+   "region": "Ñuble",
+   "nombre": "Juan Carlos Ramirez Sepulveda",
+   "cargo": "Alcalde",
+   "bruta": 8575199,
+   "liquida": 6728655,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU224"
+  },
+  {
+   "codigo": "MU252",
+   "comuna": "Quillón",
+   "region": "Ñuble",
+   "nombre": "Felipe Ignacio Catalan Venegas",
+   "cargo": "Alcalde",
+   "bruta": 9618532,
+   "liquida": 7271636,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU252"
+  },
+  {
+   "codigo": "MU259",
+   "comuna": "Quirihue",
+   "region": "Ñuble",
+   "nombre": "Eduardo Enrique Redlich Mardones",
+   "cargo": "Alcalde",
+   "bruta": 6926427,
+   "liquida": 4404830,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU259"
+  },
+  {
+   "codigo": "MU261",
+   "comuna": "Ránquil",
+   "region": "Ñuble",
+   "nombre": "Nicolas Alfonso Torres Ovalle",
+   "cargo": "Alcalde",
+   "bruta": 6868201,
+   "liquida": 5616065,
+   "periodo": [
+    2026,
+    9
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU261"
+  },
+  {
+   "codigo": "MU282",
+   "comuna": "San Carlos",
+   "region": "Ñuble",
+   "nombre": "Ruben Esteban Mendez Venegas",
+   "cargo": "Alcalde",
+   "bruta": 7755266,
+   "liquida": 6259323,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "4",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU282"
+  },
+  {
+   "codigo": "MU285",
+   "comuna": "San Fabián",
+   "region": "Ñuble",
+   "nombre": "Cristofer Antonio Valdes Gonzalez",
+   "cargo": "Alcalde",
+   "bruta": 8575199,
+   "liquida": 6943832,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "6",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU285"
+  },
+  {
+   "codigo": "MU289",
+   "comuna": "San Ignacio",
+   "region": "Ñuble",
+   "nombre": "Patricio Eduardo Suazo Romero",
+   "cargo": "Alcalde",
+   "bruta": 6240794,
+   "liquida": null,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU289"
+  },
+  {
+   "codigo": "MU295",
+   "comuna": "San Nicolás",
+   "region": "Ñuble",
+   "nombre": "Victor Ramon Toro Leiva",
+   "cargo": "Alcalde",
+   "bruta": 9696605,
+   "liquida": 7586323,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU295"
+  },
+  {
+   "codigo": "MU328",
+   "comuna": "Trehuaco",
+   "region": "Ñuble",
+   "nombre": "Jorge Ivan Morales Sanhueza",
+   "cargo": "Alcalde",
+   "bruta": 6266866,
+   "liquida": null,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU328"
+  },
+  {
+   "codigo": "MU344",
+   "comuna": "Yungay",
+   "region": "Ñuble",
+   "nombre": "Rafael Arcangel Cifuentes Rodriguez",
+   "cargo": "Alcalde",
+   "bruta": 6990131,
+   "liquida": 5401816,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU344"
+  },
+  {
+   "codigo": "MU185",
+   "comuna": "Ñiquén",
+   "region": "Ñuble",
+   "nombre": "Mauricio Andres Catoni Contreras",
+   "cargo": "Alcalde",
+   "bruta": 6966242,
+   "liquida": 5713113,
+   "periodo": [
+    2026,
+    10
+   ],
+   "grado": "5",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU185"
+  }
+ ]
+}
