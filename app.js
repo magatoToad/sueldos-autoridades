@@ -70,9 +70,10 @@
         <p class="actualizado">Datos revisados el <strong>${fecha(j.generado)}</strong> ·
         Fuente: ${enlace(j.fuente, "datos abiertos del Portal de Transparencia")}</p>`,
       resumen: (j) => {
-        const v = j.alcaldes.map((a) => a.bruta).filter(Boolean);
-        const max = j.alcaldes.reduce((a, b) => (b.bruta > (a?.bruta || 0) ? b : a), null);
-        const min = j.alcaldes.reduce((a, b) => (b.bruta && b.bruta < (a?.bruta || Infinity) ? b : a), null);
+        const ok = j.alcaldes.filter((a) => a.bruta && !a.revisar);
+        const v = ok.map((a) => a.bruta);
+        const max = ok.reduce((a, b) => (b.bruta > (a?.bruta || 0) ? b : a), null);
+        const min = ok.reduce((a, b) => (b.bruta < (a?.bruta || Infinity) ? b : a), null);
         return [
           ["Comunas con datos", `${j.alcaldes.length} de ${j.total_comunas}`, "Las demás no publican el dato en el Portal"],
           ["Promedio bruto mensual", CLP.format(promedio(v)), "Entre las comunas con datos"],
@@ -83,13 +84,14 @@
       columnas: [
         { t: "Comuna", campo: "comuna", izq: true, html: (p) => `<strong>${esc(p.comuna)}</strong><span class="sub">${esc(p.region)}</span>` },
         { t: "Alcalde o alcaldesa", campo: "nombre", izq: true, html: (p) => `${esc(p.nombre)}<span class="sub">${esc(p.cargo)}${p.grado ? ` · grado ${esc(p.grado)}` : ""}</span>` },
-        { t: "Bruto mensual", campo: "bruta", html: (p) => `${plata(p.bruta)}<span class="sub">${mes(p.periodo)}</span>` },
+        { t: "Bruto mensual", campo: "bruta", html: (p) => `${plata(p.bruta)}<span class="sub">${mes(p.periodo)}</span>${p.revisar ? `<span class="aviso" title="Monto bajo el mínimo legal de un alcalde: probablemente un pago parcial o un error en lo informado por el municipio">posible pago parcial</span>` : ""}` },
         { t: "Líquido", campo: "liquida", movil: false, html: (p) => plata(p.liquida) },
         { t: "Fuente", izq: true, clase: "enlaces", html: (p) => enlace(p.fuente, "Transparencia del municipio") },
       ],
       notas: `
         <li><strong>Remuneración bruta:</strong> es el total antes de impuestos y cotizaciones, e incluye las asignaciones del cargo. El líquido es lo que efectivamente se recibe.</li>
         <li>Cada fila muestra el mes más reciente que publicó esa municipalidad. Algunas publican con atraso, por eso los meses pueden diferir.</li>
+        <li>Los montos marcados como «posible pago parcial» están bajo el mínimo legal de un alcalde. Suelen ser pagos de una parte del mes o errores en lo que informó el municipio, y no se consideran en el promedio, el máximo ni el mínimo.</li>
         <li>Si una comuna no aparece, es porque su municipalidad no informó la remuneración del alcalde en los datos abiertos del Portal de Transparencia.</li>
         <li>Los datos vienen de lo que cada municipalidad publica por Ley de Transparencia y se actualizan cada mes. Si ves un error, la fuente enlazada es la referencia oficial.</li>`,
     },

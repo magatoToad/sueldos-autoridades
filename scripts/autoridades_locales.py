@@ -103,15 +103,22 @@ def comuna_de(organismo: str) -> str:
 
 
 def es_alcalde(*campos: str) -> bool:
+    # "Alcalde"/"Alcaldesa", pero no "Alcaldía" (personal de la unidad del alcalde)
     for c in campos:
         p = plano(c)
-        if p.startswith("alcald") and not any(x in p for x in EXCLUIR_ALCALDE):
+        if re.match(r"alcalde(sa)?\b", p) and not any(x in p for x in EXCLUIR_ALCALDE):
             return True
     return False
 
 
-def registro_alcalde(f, cargo, nombre, bruta, liquida, per):
+def prioridad(estamento: str) -> int:
+    """Filas cuyo estamento también dice alcalde son más confiables."""
+    return 2 if re.match(r"alcalde(sa)?\b", plano(estamento)) else 1
+
+
+def registro_alcalde(f, cargo, nombre, bruta, liquida, per, prio=1):
     return {
+        "_prio": prio,
         "codigo": f.get("organismo_codigo"),
         "comuna": comuna_de(f.get("organismo_nombre")),
         "region": region(f.get("region")),
@@ -127,7 +134,7 @@ def mejor(actual, nuevo):
     """Se queda con el periodo más reciente; a igual periodo, el mayor monto bruto."""
     if actual is None:
         return nuevo
-    return max(actual, nuevo, key=lambda x: (tuple(x["periodo"]), x["bruta"] or 0))
+    return max(actual, nuevo, key=lambda x: (tuple(x["periodo"]), x.get("_prio", 1), x["bruta"] or 0))
 
 
 def main():
@@ -165,7 +172,7 @@ def main():
         elif plano(org).startswith(("municipalidad", "ilustre municipalidad")) and es_alcalde(est):
             if bruta:
                 cargos_alcalde["otras:" + est] += 1
-                r = registro_alcalde(f, est, nombre, bruta, numero(f.get("renta_liquida")), per)
+                r = registro_alcalde(f, est, nombre, bruta, numero(f.get("renta_liquida")), per, 2)
                 alcaldes[r["codigo"]] = mejor(alcaldes.get(r["codigo"]), r)
     log(f"  {n} filas; {len(consejeros)} consejeros, {len(alcaldes)} alcaldes")
 
@@ -188,7 +195,7 @@ def main():
             continue
         cargos_alcalde["planta:" + cargo + " / " + est] += 1
         nombre = titulo(" ".join(x for x in (f.get("Nombres"), f.get("Paterno"), f.get("Materno")) if x))
-        r = registro_alcalde(f, cargo or est, nombre, bruta, numero(f.get("remuliquida_mensual")), per)
+        r = registro_alcalde(f, cargo or est, nombre, bruta, numero(f.get("remuliquida_mensual")), per, prioridad(est))
         r["grado"] = (f.get("grado_eus") or "").strip() or None
         alcaldes[r["codigo"]] = mejor(alcaldes.get(r["codigo"]), r)
     log(f"  {n:,} filas leídas en {time.time() - t0:.0f} s")
@@ -196,8 +203,22 @@ def main():
     for c, k in cargos_alcalde.most_common(15):
         log(f"  {k:6d}  {c}")
 
-    lista_a = sorted(alcaldes.values(), key=lambda x: (x["region"], x["comuna"]))
-    lista_c = sorted(consejeros.values(), key=lambda x: (x["region"], x["nombre"]))
+    # Solo datos de los últimos 12 meses (evita mostrar autoridades de periodos anteriores)
+    hoy = dt.date.today()
+    limite = (hoy.year - 1, hoy.month)
+    lista_a = sorted((a for a in alcaldes.values() if tuple(a["periodo"]) >= limite),
+                     key=lambda x: (x["region"], x["comuna"]))
+    for a in lista_a:
+        a.pop("_prio", None)
+        # bajo el mínimo legal de un alcalde grado 6: probable pago parcial o error de carga
+        a["revisar"] = a["bruta"] < 3_000_000
+    # Consejeros: solo el mes más reciente informado por cada gobierno regional
+    ultimo = {}
+    for c in consejeros.values():
+        ultimo[c["codigo"]] = max(ultimo.get(c["codigo"], (0, 0)), tuple(c["periodo"]))
+    lista_c = sorted((c for c in consejeros.values()
+                      if tuple(c["periodo"]) == ultimo[c["codigo"]] and tuple(c["periodo"]) >= limite),
+                     key=lambda x: (x["region"], x["nombre"]))
     for x in lista_a + lista_c:
         x["fuente"] = FICHA.format(codigo=x["codigo"])
     log(f"Resultado: {len(lista_a)} alcaldes, {len(lista_c)} consejeros regionales")
