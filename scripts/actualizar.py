@@ -45,6 +45,13 @@ def log(*a):
     print(*a, flush=True)
 
 
+def titulo(t: str) -> str:
+    """'GARCÍA DE LA FUENTE' -> 'García de la Fuente' (los nombres vienen en mayúsculas)."""
+    menores = {"de", "del", "la", "las", "los", "y", "van", "von"}
+    palabras = [w.capitalize() for w in t.lower().split()]
+    return " ".join(w.lower() if i and w.lower() in menores else w for i, w in enumerate(palabras))
+
+
 def local(tag: str) -> str:
     return tag.split("}")[-1]
 
@@ -73,17 +80,25 @@ def diputados() -> list[dict]:
         if d is None:
             continue
         did = texto(d, "Id")
-        nombres = " ".join(x for x in (texto(d, "Nombre"), texto(d, "Nombre2")) if x)
-        apellidos = " ".join(x for x in (texto(d, "ApellidoPaterno"), texto(d, "ApellidoMaterno")) if x)
+        nombres = titulo(" ".join(x for x in (texto(d, "Nombre"), texto(d, "Nombre2")) if x))
+        apellidos = titulo(" ".join(x for x in (texto(d, "ApellidoPaterno"), texto(d, "ApellidoMaterno")) if x))
 
-        partido, inicio_max = None, ""
+        # Militancia vigente hoy (la API pone como término el fin del periodo
+        # legislativo); si ninguna está vigente, la más reciente.
+        hoy = dt.date.today().isoformat()
+        vigente, ultima = None, (None, "")
         mil = hijo(d, "Militancias")
         for m in (mil if mil is not None else []):
-            fin, ini = texto(m, "FechaTermino"), texto(m, "FechaInicio")
+            fin, ini = texto(m, "FechaTermino")[:10], texto(m, "FechaInicio")[:10]
             p = hijo(m, "Partido")
             nombre_p = texto(p, "Nombre") if p is not None else ""
-            if nombre_p and not fin and ini >= inicio_max:
-                partido, inicio_max = nombre_p, ini
+            if not nombre_p:
+                continue
+            if ini <= hoy and (not fin or fin >= hoy):
+                vigente = nombre_p
+            if ini >= ultima[1]:
+                ultima = (nombre_p, ini)
+        partido = vigente or ultima[0]
         salida[did] = {
             "id": f"D{did}",
             "camara": "Cámara de Diputadas y Diputados",
