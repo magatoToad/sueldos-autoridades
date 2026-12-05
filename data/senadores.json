@@ -7,7 +7,7 @@
    "nombre": "Pedro Araya Guerrero",
    "circunscripcion": 3,
    "region": "Antofagasta",
-   "partido": "Partido por la Democracia"
+   "partido": "Partido Por la Democracia"
   },
   {
    "nombre": "Danisa Astudillo Peiretti",
@@ -31,19 +31,19 @@
    "nombre": "Karim Bianchi Retamales",
    "circunscripcion": 15,
    "region": "Magallanes y la Antártica Chilena",
-   "partido": "Independiente"
+   "partido": "Independientes"
   },
   {
    "nombre": "Miguel Ángel Calisto Águila",
    "circunscripcion": 14,
    "region": "Aysén del General Carlos Ibáñez del Campo",
-   "partido": "Independiente"
+   "partido": "Independientes"
   },
   {
    "nombre": "Fabiola Campillai Rojas",
    "circunscripcion": 7,
    "region": "Metropolitana de Santiago",
-   "partido": "Independiente"
+   "partido": "Independientes"
   },
   {
    "nombre": "Karol Cariola Oliva",
@@ -55,13 +55,13 @@
    "nombre": "Rodolfo Carter Fernández",
    "circunscripcion": 11,
    "region": "La Araucanía",
-   "partido": "Independiente"
+   "partido": "Independientes"
   },
   {
    "nombre": "Loreto Carvajal Ambiado",
    "circunscripcion": 16,
    "region": "Ñuble",
-   "partido": "Partido por la Democracia"
+   "partido": "Partido Por la Democracia"
   },
   {
    "nombre": "Juan Luis Castro González",
@@ -73,7 +73,7 @@
    "nombre": "Ricardo Celis Araya",
    "circunscripcion": 11,
    "region": "La Araucanía",
-   "partido": "Partido por la Democracia"
+   "partido": "Partido Por la Democracia"
   },
   {
    "nombre": "Daniella Cicardini Milla",
@@ -85,7 +85,7 @@
    "nombre": "Luciano Cruz-Coke Carvallo",
    "circunscripcion": 7,
    "region": "Metropolitana de Santiago",
-   "partido": "Evópoli"
+   "partido": "Evolución Política"
   },
   {
    "nombre": "Alfonso De Urresti Longton",
@@ -97,7 +97,7 @@
    "nombre": "Rojo Edwards",
    "circunscripcion": 7,
    "region": "Metropolitana de Santiago",
-   "partido": "Independiente"
+   "partido": "Independientes"
   },
   {
    "nombre": "Fidel Espinoza Sandoval",
@@ -151,13 +151,13 @@
    "nombre": "Sebastián Keitel Bianchi",
    "circunscripcion": 10,
    "region": "Biobío",
-   "partido": "Evópoli"
+   "partido": "Evolución Política"
   },
   {
    "nombre": "Alejandro Kusanovic Glusevic",
    "circunscripcion": 15,
    "region": "Magallanes y la Antártica Chilena",
-   "partido": "Independiente"
+   "partido": "Independientes"
   },
   {
    "nombre": "Carlos Ignacio Kuschel Silva",
@@ -169,7 +169,7 @@
    "nombre": "Enrique Lee Flores",
    "circunscripcion": 1,
    "region": "Arica y Parinacota",
-   "partido": "Independiente"
+   "partido": "Independientes"
   },
   {
    "nombre": "Andrés Longton Herrera",
@@ -187,7 +187,7 @@
    "nombre": "Vlado Mirosevic Verdugo",
    "circunscripcion": 1,
    "region": "Arica y Parinacota",
-   "partido": "Partido Liberal"
+   "partido": "Partido Liberal de Chile"
   },
   {
    "nombre": "Iván Moreira Barros",
@@ -211,7 +211,7 @@
    "nombre": "Ximena Ordenes Neira",
    "circunscripcion": 14,
    "region": "Aysén del General Carlos Ibáñez del Campo",
-   "partido": "Independiente"
+   "partido": "Independientes"
   },
   {
    "nombre": "Manuel José Ossandón Irarrázabal",
@@ -253,7 +253,7 @@
    "nombre": "Alejandra Sepúlveda Orbenes",
    "circunscripcion": 8,
    "region": "Libertador General Bernardo O'Higgins",
-   "partido": "Independiente"
+   "partido": "Independientes"
   },
   {
    "nombre": "Arturo Squella Ovalle",
@@ -289,7 +289,7 @@
    "nombre": "Cristian Vial Maceratta",
    "circunscripcion": 9,
    "region": "Maule",
-   "partido": "Independiente"
+   "partido": "Independientes"
   },
   {
    "nombre": "Paulina Vodanovic Rojas",
@@ -301,7 +301,7 @@
    "nombre": "Matías Walker Prieto",
    "circunscripcion": 5,
    "region": "Coquimbo",
-   "partido": "Demócratas"
+   "partido": "Partido Demócratas Chile"
   }
  ]
 }
