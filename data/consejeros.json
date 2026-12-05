@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05T01:28:00+00:00",
+ "generado": "2026-12-05T01:34:28+00:00",
  "fuente": "https://opendata.portaltransparencia.cl/dataset/transparencia-activa-publicada-en-el-portal",
  "consejeros": [
   {
@@ -34,34 +34,6 @@
    "codigo": "AB077",
    "gore": "Gobierno Regional de Antofagasta",
    "region": "Antofagasta",
-   "nombre": "Carolina Moscoso Carrasco",
-   "cargo": "Consejero(a) regional",
-   "bruta": 337145,
-   "liquida": 337145,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB077"
-  },
-  {
-   "codigo": "AB077",
-   "gore": "Gobierno Regional de Antofagasta",
-   "region": "Antofagasta",
-   "nombre": "Dagoberto Pedro Tillería Velásquez",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1483438,
-   "liquida": 1460512,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB077"
-  },
-  {
-   "codigo": "AB077",
-   "gore": "Gobierno Regional de Antofagasta",
-   "region": "Antofagasta",
    "nombre": "Dinka Solange López Durán",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -69,20 +41,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB077"
-  },
-  {
-   "codigo": "AB077",
-   "gore": "Gobierno Regional de Antofagasta",
-   "region": "Antofagasta",
-   "nombre": "Doris Nerta Navarro Figueroa",
-   "cargo": "Consejero(a) regional",
-   "bruta": 876577,
-   "liquida": 876577,
-   "periodo": [
-    2025,
-    1
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB077"
   },
@@ -111,48 +69,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB077"
-  },
-  {
-   "codigo": "AB077",
-   "gore": "Gobierno Regional de Antofagasta",
-   "region": "Antofagasta",
-   "nombre": "Estefanía Kiara Tapia Vilches",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2098227,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB077"
-  },
-  {
-   "codigo": "AB077",
-   "gore": "Gobierno Regional de Antofagasta",
-   "region": "Antofagasta",
-   "nombre": "Fabián Ossandon Briceño",
-   "cargo": "Consejero(a) regional",
-   "bruta": 337145,
-   "liquida": 337145,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB077"
-  },
-  {
-   "codigo": "AB077",
-   "gore": "Gobierno Regional de Antofagasta",
-   "region": "Antofagasta",
-   "nombre": "Francisco Javier Cordero Morales",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1146293,
-   "liquida": 1136853,
-   "periodo": [
-    2025,
-    1
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB077"
   },
@@ -216,20 +132,6 @@
    "codigo": "AB077",
    "gore": "Gobierno Regional de Antofagasta",
    "region": "Antofagasta",
-   "nombre": "Katherine San Martín Sanchez",
-   "cargo": "Consejero(a) regional",
-   "bruta": 337145,
-   "liquida": 337145,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB077"
-  },
-  {
-   "codigo": "AB077",
-   "gore": "Gobierno Regional de Antofagasta",
-   "region": "Antofagasta",
    "nombre": "Luis Alberto Payero Cruz",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -237,48 +139,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB077"
-  },
-  {
-   "codigo": "AB077",
-   "gore": "Gobierno Regional de Antofagasta",
-   "region": "Antofagasta",
-   "nombre": "Marcela Alejandra Carrillo Vargas",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1483438,
-   "liquida": 1460512,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB077"
-  },
-  {
-   "codigo": "AB077",
-   "gore": "Gobierno Regional de Antofagasta",
-   "region": "Antofagasta",
-   "nombre": "Mirtha Jesús Moreno Moreno",
-   "cargo": "Consejero(a) regional",
-   "bruta": 944006,
-   "liquida": 942657,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB077"
-  },
-  {
-   "codigo": "AB077",
-   "gore": "Gobierno Regional de Antofagasta",
-   "region": "Antofagasta",
-   "nombre": "Mónica del Carmen Muñoz Navarro",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1483438,
-   "liquida": 1460512,
-   "periodo": [
-    2025,
-    1
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB077"
   },
@@ -342,20 +202,6 @@
    "codigo": "AB077",
    "gore": "Gobierno Regional de Antofagasta",
    "region": "Antofagasta",
-   "nombre": "Tamara Valezka Aguayo Rivera",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1146293,
-   "liquida": 1136853,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB077"
-  },
-  {
-   "codigo": "AB077",
-   "gore": "Gobierno Regional de Antofagasta",
-   "region": "Antofagasta",
    "nombre": "Víctor Eduardo Guzmán Rojas",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -384,48 +230,6 @@
    "codigo": "AB075",
    "gore": "Gobierno Regional de Arica y Parinacota",
    "region": "Arica y Parinacota",
-   "nombre": "Alejandro Diaz Carvajal",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1595820,
-   "liquida": 1568399,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB075"
-  },
-  {
-   "codigo": "AB075",
-   "gore": "Gobierno Regional de Arica y Parinacota",
-   "region": "Arica y Parinacota",
-   "nombre": "Alejandro Esteban Díaz Carvajal",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2098227,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB075"
-  },
-  {
-   "codigo": "AB075",
-   "gore": "Gobierno Regional de Arica y Parinacota",
-   "region": "Arica y Parinacota",
-   "nombre": "Carlos Andres Opazo Olavarria",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1258675,
-   "liquida": 1244740,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB075"
-  },
-  {
-   "codigo": "AB075",
-   "gore": "Gobierno Regional de Arica y Parinacota",
-   "region": "Arica y Parinacota",
    "nombre": "Carlos Jorge Ojeda Murillo",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -433,62 +237,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB075"
-  },
-  {
-   "codigo": "AB075",
-   "gore": "Gobierno Regional de Arica y Parinacota",
-   "region": "Arica y Parinacota",
-   "nombre": "Carolina Andrea Emparan Ramirez",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1595820,
-   "liquida": 1568399,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB075"
-  },
-  {
-   "codigo": "AB075",
-   "gore": "Gobierno Regional de Arica y Parinacota",
-   "region": "Arica y Parinacota",
-   "nombre": "Carolina Andreac Emparan Ramírez",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2132096,
-   "liquida": 2077461,
-   "periodo": [
-    2024,
-    11
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB075"
-  },
-  {
-   "codigo": "AB075",
-   "gore": "Gobierno Regional de Arica y Parinacota",
-   "region": "Arica y Parinacota",
-   "nombre": "Claudio Patricio Acuña Le Blanc",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1465816,
-   "liquida": 1443162,
-   "periodo": [
-    2024,
-    11
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB075"
-  },
-  {
-   "codigo": "AB075",
-   "gore": "Gobierno Regional de Arica y Parinacota",
-   "region": "Arica y Parinacota",
-   "nombre": "Claudio Patricio Acuña Leblanc",
-   "cargo": "Consejero(a) regional",
-   "bruta": 337145,
-   "liquida": 337145,
-   "periodo": [
-    2025,
-    1
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB075"
   },
@@ -524,20 +272,6 @@
    "codigo": "AB075",
    "gore": "Gobierno Regional de Arica y Parinacota",
    "region": "Arica y Parinacota",
-   "nombre": "David Hector Zapata Valenzuela",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1595820,
-   "liquida": 1568399,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB075"
-  },
-  {
-   "codigo": "AB075",
-   "gore": "Gobierno Regional de Arica y Parinacota",
-   "region": "Arica y Parinacota",
    "nombre": "Denisse Andrea Morales Flores",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -559,48 +293,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB075"
-  },
-  {
-   "codigo": "AB075",
-   "gore": "Gobierno Regional de Arica y Parinacota",
-   "region": "Arica y Parinacota",
-   "nombre": "Enrique Manuel Perez Inquiltupa",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1595820,
-   "liquida": 1568399,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB075"
-  },
-  {
-   "codigo": "AB075",
-   "gore": "Gobierno Regional de Arica y Parinacota",
-   "region": "Arica y Parinacota",
-   "nombre": "Gigliola Maria Carlevariano Weitzel",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1258675,
-   "liquida": 1244740,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB075"
-  },
-  {
-   "codigo": "AB075",
-   "gore": "Gobierno Regional de Arica y Parinacota",
-   "region": "Arica y Parinacota",
-   "nombre": "Gigliola María Carlevarino Weitzel",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1884232,
-   "liquida": 1845201,
-   "periodo": [
-    2024,
-    12
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB075"
   },
@@ -636,20 +328,6 @@
    "codigo": "AB075",
    "gore": "Gobierno Regional de Arica y Parinacota",
    "region": "Arica y Parinacota",
-   "nombre": "Leonardo Enrique Borquez Castillo",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1595820,
-   "liquida": 1568399,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB075"
-  },
-  {
-   "codigo": "AB075",
-   "gore": "Gobierno Regional de Arica y Parinacota",
-   "region": "Arica y Parinacota",
    "nombre": "Linkiu Odila Ly Fumey",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -664,34 +342,6 @@
    "codigo": "AB075",
    "gore": "Gobierno Regional de Arica y Parinacota",
    "region": "Arica y Parinacota",
-   "nombre": "Lorena Andrea Mussa Valenzuela",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1326104,
-   "liquida": 1309472,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB075"
-  },
-  {
-   "codigo": "AB075",
-   "gore": "Gobierno Regional de Arica y Parinacota",
-   "region": "Arica y Parinacota",
-   "nombre": "Lorena Ventura Vasquez",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2177088,
-   "liquida": 2121300,
-   "periodo": [
-    2025,
-    3
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB075"
-  },
-  {
-   "codigo": "AB075",
-   "gore": "Gobierno Regional de Arica y Parinacota",
-   "region": "Arica y Parinacota",
    "nombre": "Lorena del Pilar Ventura Vasquez",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -699,20 +349,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB075"
-  },
-  {
-   "codigo": "AB075",
-   "gore": "Gobierno Regional de Arica y Parinacota",
-   "region": "Arica y Parinacota",
-   "nombre": "Luis Ivan Paredes Fierro",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1595820,
-   "liquida": 1568399,
-   "periodo": [
-    2025,
-    1
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB075"
   },
@@ -776,20 +412,6 @@
    "codigo": "AB075",
    "gore": "Gobierno Regional de Arica y Parinacota",
    "region": "Arica y Parinacota",
-   "nombre": "Romina Cecilia Cifuentes Gonzalez",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2236448,
-   "liquida": 2179139,
-   "periodo": [
-    2026,
-    4
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB075"
-  },
-  {
-   "codigo": "AB075",
-   "gore": "Gobierno Regional de Arica y Parinacota",
-   "region": "Arica y Parinacota",
    "nombre": "Sofia Carolina Clavijo Medalla",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -797,34 +419,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB075"
-  },
-  {
-   "codigo": "AB075",
-   "gore": "Gobierno Regional de Arica y Parinacota",
-   "region": "Arica y Parinacota",
-   "nombre": "Ximena Valcarce Becerra",
-   "cargo": "Consejero(a) regional",
-   "bruta": 337145,
-   "liquida": 337145,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB075"
-  },
-  {
-   "codigo": "AB075",
-   "gore": "Gobierno Regional de Arica y Parinacota",
-   "region": "Arica y Parinacota",
-   "nombre": "Ximena Verónica Valcarce Becerra",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1465816,
-   "liquida": 1443162,
-   "periodo": [
-    2024,
-    11
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB075"
   },
@@ -839,20 +433,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB088"
-  },
-  {
-   "codigo": "AB088",
-   "gore": "Gobierno Regional de Aysén",
-   "region": "Aysén",
-   "nombre": "Andrea Ponce Olivares",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2236448,
-   "liquida": 2179139,
-   "periodo": [
-    2026,
-    3
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB088"
   },
@@ -888,20 +468,6 @@
    "codigo": "AB088",
    "gore": "Gobierno Regional de Aysén",
    "region": "Aysén",
-   "nombre": "Claudio Quinán Gueicha",
-   "cargo": "Consejero(a) regional",
-   "bruta": 3304021,
-   "liquida": 3239289,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB088"
-  },
-  {
-   "codigo": "AB088",
-   "gore": "Gobierno Regional de Aysén",
-   "region": "Aysén",
    "nombre": "Dominique Brautigam Lagomarsino",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -909,34 +475,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB088"
-  },
-  {
-   "codigo": "AB088",
-   "gore": "Gobierno Regional de Aysén",
-   "region": "Aysén",
-   "nombre": "Eligio Montecinos Araya",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1537558,
-   "liquida": 1513796,
-   "periodo": [
-    2026,
-    3
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB088"
-  },
-  {
-   "codigo": "AB088",
-   "gore": "Gobierno Regional de Aysén",
-   "region": "Aysén",
-   "nombre": "Felipe Klein Vidal",
-   "cargo": "Consejero(a) regional",
-   "bruta": 3304021,
-   "liquida": 3239289,
-   "periodo": [
-    2025,
-    1
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB088"
   },
@@ -958,34 +496,6 @@
    "codigo": "AB088",
    "gore": "Gobierno Regional de Aysén",
    "region": "Aysén",
-   "nombre": "Jorge Abello Moll",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1384334,
-   "liquida": 1365299,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB088"
-  },
-  {
-   "codigo": "AB088",
-   "gore": "Gobierno Regional de Aysén",
-   "region": "Aysén",
-   "nombre": "Jorge Sepulveda Haugen",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1384334,
-   "liquida": 1365299,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB088"
-  },
-  {
-   "codigo": "AB088",
-   "gore": "Gobierno Regional de Aysén",
-   "region": "Aysén",
    "nombre": "Julio Rossel Gonzalez",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -993,20 +503,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB088"
-  },
-  {
-   "codigo": "AB088",
-   "gore": "Gobierno Regional de Aysén",
-   "region": "Aysén",
-   "nombre": "Lilian Inostroza Parra",
-   "cargo": "Consejero(a) regional",
-   "bruta": 3304021,
-   "liquida": 3239289,
-   "periodo": [
-    2025,
-    1
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB088"
   },
@@ -1028,34 +524,6 @@
    "codigo": "AB088",
    "gore": "Gobierno Regional de Aysén",
    "region": "Aysén",
-   "nombre": "Manuel Curinao Rebolledo",
-   "cargo": "Consejero(a) regional",
-   "bruta": 3304021,
-   "liquida": 3239289,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB088"
-  },
-  {
-   "codigo": "AB088",
-   "gore": "Gobierno Regional de Aysén",
-   "region": "Aysén",
-   "nombre": "Marco Gillibrand Marin",
-   "cargo": "Consejero(a) regional",
-   "bruta": 323330,
-   "liquida": 323330,
-   "periodo": [
-    2024,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB088"
-  },
-  {
-   "codigo": "AB088",
-   "gore": "Gobierno Regional de Aysén",
-   "region": "Aysén",
    "nombre": "Marisol Martinez Sanchez",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -1063,34 +531,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB088"
-  },
-  {
-   "codigo": "AB088",
-   "gore": "Gobierno Regional de Aysén",
-   "region": "Aysén",
-   "nombre": "Nicolás Crisostomo Muñoz",
-   "cargo": "Consejero(a) regional",
-   "bruta": 3304021,
-   "liquida": 3239289,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB088"
-  },
-  {
-   "codigo": "AB088",
-   "gore": "Gobierno Regional de Aysén",
-   "region": "Aysén",
-   "nombre": "Omar Muñoz Sierra",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1820583,
-   "liquida": 1784171,
-   "periodo": [
-    2025,
-    1
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB088"
   },
@@ -1112,34 +552,6 @@
    "codigo": "AB088",
    "gore": "Gobierno Regional de Aysén",
    "region": "Aysén",
-   "nombre": "Paola Rodriguez Cuevas",
-   "cargo": "Consejero(a) regional",
-   "bruta": 3304021,
-   "liquida": 3239289,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB088"
-  },
-  {
-   "codigo": "AB088",
-   "gore": "Gobierno Regional de Aysén",
-   "region": "Aysén",
-   "nombre": "Paula Acuña Ojeda",
-   "cargo": "Consejero(a) regional",
-   "bruta": 3304021,
-   "liquida": 3239289,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB088"
-  },
-  {
-   "codigo": "AB088",
-   "gore": "Gobierno Regional de Aysén",
-   "region": "Aysén",
    "nombre": "Paulina Hernández Sánchez",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -1147,34 +559,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB088"
-  },
-  {
-   "codigo": "AB088",
-   "gore": "Gobierno Regional de Aysén",
-   "region": "Aysén",
-   "nombre": "Poala Rodriguez Cuevas",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2110944,
-   "liquida": 2056851,
-   "periodo": [
-    2024,
-    7
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB088"
-  },
-  {
-   "codigo": "AB088",
-   "gore": "Gobierno Regional de Aysén",
-   "region": "Aysén",
-   "nombre": "Raúl Rudolphi Altaner",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1384334,
-   "liquida": 1365299,
-   "periodo": [
-    2024,
-    12
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB088"
   },
@@ -1224,34 +608,6 @@
    "codigo": "AB088",
    "gore": "Gobierno Regional de Aysén",
    "region": "Aysén",
-   "nombre": "Sergio Gonzalez Borquez",
-   "cargo": "Consejero(a) regional",
-   "bruta": 323330,
-   "liquida": 323330,
-   "periodo": [
-    2024,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB088"
-  },
-  {
-   "codigo": "AB088",
-   "gore": "Gobierno Regional de Aysén",
-   "region": "Aysén",
-   "nombre": "Victor Escobar Mardones",
-   "cargo": "Consejero(a) regional",
-   "bruta": 3304021,
-   "liquida": 3239289,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB088"
-  },
-  {
-   "codigo": "AB088",
-   "gore": "Gobierno Regional de Aysén",
-   "region": "Aysén",
    "nombre": "Ximena Novoa Perez",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -1261,62 +617,6 @@
     10
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB088"
-  },
-  {
-   "codigo": "AB088",
-   "gore": "Gobierno Regional de Aysén",
-   "region": "Aysén",
-   "nombre": "Érica Sánchez Rosas",
-   "cargo": "Consejero(a) regional",
-   "bruta": 3304021,
-   "liquida": 3239289,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB088"
-  },
-  {
-   "codigo": "AB084",
-   "gore": "Gobierno Regional del Bío Bío",
-   "region": "Biobío",
-   "nombre": "Adriana Delgado Careaga",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1213722,
-   "liquida": 1201585,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB084"
-  },
-  {
-   "codigo": "AB084",
-   "gore": "Gobierno Regional del Bío Bío",
-   "region": "Biobío",
-   "nombre": "Alan Bastias Urrutia",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1576278,
-   "liquida": 1551917,
-   "periodo": [
-    2026,
-    7
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB084"
-  },
-  {
-   "codigo": "AB084",
-   "gore": "Gobierno Regional del Bío Bío",
-   "region": "Biobío",
-   "nombre": "Alicia Yanez Soto",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1465816,
-   "liquida": 1443162,
-   "periodo": [
-    2024,
-    11
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB084"
   },
   {
    "codigo": "AB084",
@@ -1329,20 +629,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB084"
-  },
-  {
-   "codigo": "AB084",
-   "gore": "Gobierno Regional del Bío Bío",
-   "region": "Biobío",
-   "nombre": "Ana Araneda Gomez",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1465816,
-   "liquida": 1443162,
-   "periodo": [
-    2024,
-    11
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB084"
   },
@@ -1392,48 +678,6 @@
    "codigo": "AB084",
    "gore": "Gobierno Regional del Bío Bío",
    "region": "Biobío",
-   "nombre": "Brenda Vigueras Matamala",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1483438,
-   "liquida": 1460512,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB084"
-  },
-  {
-   "codigo": "AB084",
-   "gore": "Gobierno Regional del Bío Bío",
-   "region": "Biobío",
-   "nombre": "Camila Arriagada Gonzalez",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1465816,
-   "liquida": 1443162,
-   "periodo": [
-    2024,
-    11
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB084"
-  },
-  {
-   "codigo": "AB084",
-   "gore": "Gobierno Regional del Bío Bío",
-   "region": "Biobío",
-   "nombre": "Catherine Castillo Sanhueza",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1146293,
-   "liquida": 1136853,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB084"
-  },
-  {
-   "codigo": "AB084",
-   "gore": "Gobierno Regional del Bío Bío",
-   "region": "Biobío",
    "nombre": "Christian Arellano Vera",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -1476,20 +720,6 @@
    "codigo": "AB084",
    "gore": "Gobierno Regional del Bío Bío",
    "region": "Biobío",
-   "nombre": "Cristian Gengnagel Navarro",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1483438,
-   "liquida": 1460512,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB084"
-  },
-  {
-   "codigo": "AB084",
-   "gore": "Gobierno Regional del Bío Bío",
-   "region": "Biobío",
    "nombre": "Cristian Medina Cea",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -1497,48 +727,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB084"
-  },
-  {
-   "codigo": "AB084",
-   "gore": "Gobierno Regional del Bío Bío",
-   "region": "Biobío",
-   "nombre": "Diana Gonzalez Catalan",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1483438,
-   "liquida": 1460512,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB084"
-  },
-  {
-   "codigo": "AB084",
-   "gore": "Gobierno Regional del Bío Bío",
-   "region": "Biobío",
-   "nombre": "Edgard Sandoval Jara",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1483438,
-   "liquida": 1460512,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB084"
-  },
-  {
-   "codigo": "AB084",
-   "gore": "Gobierno Regional del Bío Bío",
-   "region": "Biobío",
-   "nombre": "Eduardo Borgoño Bustos",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1483438,
-   "liquida": 1460512,
-   "periodo": [
-    2025,
-    1
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB084"
   },
@@ -1560,34 +748,6 @@
    "codigo": "AB084",
    "gore": "Gobierno Regional del Bío Bío",
    "region": "Biobío",
-   "nombre": "Eric Pinto Vigueras",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1146293,
-   "liquida": 1136853,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB084"
-  },
-  {
-   "codigo": "AB084",
-   "gore": "Gobierno Regional del Bío Bío",
-   "region": "Biobío",
-   "nombre": "Fernando Gonzalez Sanchez",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1483438,
-   "liquida": 1460512,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB084"
-  },
-  {
-   "codigo": "AB084",
-   "gore": "Gobierno Regional del Bío Bío",
-   "region": "Biobío",
    "nombre": "Francisco Reyes Aguayo",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -1595,34 +755,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB084"
-  },
-  {
-   "codigo": "AB084",
-   "gore": "Gobierno Regional del Bío Bío",
-   "region": "Biobío",
-   "nombre": "Francisco Sandoval Ojeda",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1242472,
-   "liquida": 1228716,
-   "periodo": [
-    2024,
-    10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB084"
-  },
-  {
-   "codigo": "AB084",
-   "gore": "Gobierno Regional del Bío Bío",
-   "region": "Biobío",
-   "nombre": "Gabriel Torres Hermosilla",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1465816,
-   "liquida": 1443162,
-   "periodo": [
-    2024,
-    11
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB084"
   },
@@ -1644,34 +776,6 @@
    "codigo": "AB084",
    "gore": "Gobierno Regional del Bío Bío",
    "region": "Biobío",
-   "nombre": "Ivania Rojas Castillo",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1465816,
-   "liquida": 1443162,
-   "periodo": [
-    2024,
-    11
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB084"
-  },
-  {
-   "codigo": "AB084",
-   "gore": "Gobierno Regional del Bío Bío",
-   "region": "Biobío",
-   "nombre": "Jacqueline Burgos Rios",
-   "cargo": "Consejero(a) regional",
-   "bruta": 944006,
-   "liquida": 942657,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB084"
-  },
-  {
-   "codigo": "AB084",
-   "gore": "Gobierno Regional del Bío Bío",
-   "region": "Biobío",
    "nombre": "Jaime Peñailillo Garrido",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -1679,34 +783,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB084"
-  },
-  {
-   "codigo": "AB084",
-   "gore": "Gobierno Regional del Bío Bío",
-   "region": "Biobío",
-   "nombre": "Javiera Vargas Muñoz",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1483438,
-   "liquida": 1460512,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB084"
-  },
-  {
-   "codigo": "AB084",
-   "gore": "Gobierno Regional del Bío Bío",
-   "region": "Biobío",
-   "nombre": "Josselin Hurtado Jeldres",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1146293,
-   "liquida": 1136853,
-   "periodo": [
-    2025,
-    1
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB084"
   },
@@ -1742,20 +818,6 @@
    "codigo": "AB084",
    "gore": "Gobierno Regional del Bío Bío",
    "region": "Biobío",
-   "nombre": "Karen Mella Neira",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1146293,
-   "liquida": 1136853,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB084"
-  },
-  {
-   "codigo": "AB084",
-   "gore": "Gobierno Regional del Bío Bío",
-   "region": "Biobío",
    "nombre": "Larry Sandoval Lara",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -1777,20 +839,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB084"
-  },
-  {
-   "codigo": "AB084",
-   "gore": "Gobierno Regional del Bío Bío",
-   "region": "Biobío",
-   "nombre": "Luis Oñate Moscoso",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1146293,
-   "liquida": 1136853,
-   "periodo": [
-    2025,
-    1
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB084"
   },
@@ -1854,20 +902,6 @@
    "codigo": "AB084",
    "gore": "Gobierno Regional del Bío Bío",
    "region": "Biobío",
-   "nombre": "Patricio Lara Chandia",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1146293,
-   "liquida": 1136853,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB084"
-  },
-  {
-   "codigo": "AB084",
-   "gore": "Gobierno Regional del Bío Bío",
-   "region": "Biobío",
    "nombre": "Pedro Seguel Monsalve",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -1896,48 +930,6 @@
    "codigo": "AB084",
    "gore": "Gobierno Regional del Bío Bío",
    "region": "Biobío",
-   "nombre": "Pedro Venegas Guerra",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1483438,
-   "liquida": 1460512,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB084"
-  },
-  {
-   "codigo": "AB084",
-   "gore": "Gobierno Regional del Bío Bío",
-   "region": "Biobío",
-   "nombre": "Perla Araya Castillo",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1483438,
-   "liquida": 1460512,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB084"
-  },
-  {
-   "codigo": "AB084",
-   "gore": "Gobierno Regional del Bío Bío",
-   "region": "Biobío",
-   "nombre": "Piero Blas Muñoz",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1465816,
-   "liquida": 1443162,
-   "periodo": [
-    2024,
-    11
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB084"
-  },
-  {
-   "codigo": "AB084",
-   "gore": "Gobierno Regional del Bío Bío",
-   "region": "Biobío",
    "nombre": "Roberts Cordova Bustos",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -1952,20 +944,6 @@
    "codigo": "AB084",
    "gore": "Gobierno Regional del Bío Bío",
    "region": "Biobío",
-   "nombre": "Soledad Ramirez Gutierrez",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1146293,
-   "liquida": 1136853,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB084"
-  },
-  {
-   "codigo": "AB084",
-   "gore": "Gobierno Regional del Bío Bío",
-   "region": "Biobío",
    "nombre": "Tamara Concha Cabrera",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -1973,20 +951,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB084"
-  },
-  {
-   "codigo": "AB084",
-   "gore": "Gobierno Regional del Bío Bío",
-   "region": "Biobío",
-   "nombre": "Victor Canteros Torres",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1483438,
-   "liquida": 1460512,
-   "periodo": [
-    2025,
-    1
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB084"
   },
@@ -2078,48 +1042,6 @@
    "codigo": "AB079",
    "gore": "Gobierno Regional de Coquimbo  GORECOQUIMBO",
    "region": "Coquimbo",
-   "nombre": "Cristian Rondanelli Orrego",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2088227,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB079"
-  },
-  {
-   "codigo": "AB079",
-   "gore": "Gobierno Regional de Coquimbo  GORECOQUIMBO",
-   "region": "Coquimbo",
-   "nombre": "Darwin Ibacache Olivares",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1791774,
-   "liquida": 1745939,
-   "periodo": [
-    2024,
-    9
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB079"
-  },
-  {
-   "codigo": "AB079",
-   "gore": "Gobierno Regional de Coquimbo  GORECOQUIMBO",
-   "region": "Coquimbo",
-   "nombre": "David Muñoz Muñoz",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2088227,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB079"
-  },
-  {
-   "codigo": "AB079",
-   "gore": "Gobierno Regional de Coquimbo  GORECOQUIMBO",
-   "region": "Coquimbo",
    "nombre": "Denis Cortés Vargas",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -2141,76 +1063,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB079"
-  },
-  {
-   "codigo": "AB079",
-   "gore": "Gobierno Regional de Coquimbo  GORECOQUIMBO",
-   "region": "Coquimbo",
-   "nombre": "Francisco Martínez Rivera",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1798956,
-   "liquida": 1752977,
-   "periodo": [
-    2024,
-    11
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB079"
-  },
-  {
-   "codigo": "AB079",
-   "gore": "Gobierno Regional de Coquimbo  GORECOQUIMBO",
-   "region": "Coquimbo",
-   "nombre": "Franco Rojas Muñoz",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2098227,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB079"
-  },
-  {
-   "codigo": "AB079",
-   "gore": "Gobierno Regional de Coquimbo  GORECOQUIMBO",
-   "region": "Coquimbo",
-   "nombre": "Hanna Jarufe Haune",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2088227,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB079"
-  },
-  {
-   "codigo": "AB079",
-   "gore": "Gobierno Regional de Coquimbo  GORECOQUIMBO",
-   "region": "Coquimbo",
-   "nombre": "Javier Vega Ortiz",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2088227,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB079"
-  },
-  {
-   "codigo": "AB079",
-   "gore": "Gobierno Regional de Coquimbo  GORECOQUIMBO",
-   "region": "Coquimbo",
-   "nombre": "Joel Avilez Leiva",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2098227,
-   "periodo": [
-    2024,
-    12
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB079"
   },
@@ -2246,20 +1098,6 @@
    "codigo": "AB079",
    "gore": "Gobierno Regional de Coquimbo  GORECOQUIMBO",
    "region": "Coquimbo",
-   "nombre": "Leopoldo Bustos Cortés",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2098227,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB079"
-  },
-  {
-   "codigo": "AB079",
-   "gore": "Gobierno Regional de Coquimbo  GORECOQUIMBO",
-   "region": "Coquimbo",
    "nombre": "Lombardo Toledo Escorza",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -2267,20 +1105,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB079"
-  },
-  {
-   "codigo": "AB079",
-   "gore": "Gobierno Regional de Coquimbo  GORECOQUIMBO",
-   "region": "Coquimbo",
-   "nombre": "Marcelo Castagneto Arancibia",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2088227,
-   "periodo": [
-    2024,
-    12
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB079"
   },
@@ -2302,20 +1126,6 @@
    "codigo": "AB079",
    "gore": "Gobierno Regional de Coquimbo  GORECOQUIMBO",
    "region": "Coquimbo",
-   "nombre": "Matías Guzmán Galleguillos",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1798956,
-   "liquida": 1461989,
-   "periodo": [
-    2024,
-    11
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB079"
-  },
-  {
-   "codigo": "AB079",
-   "gore": "Gobierno Regional de Coquimbo  GORECOQUIMBO",
-   "region": "Coquimbo",
    "nombre": "Max Aguirre Rojas",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -2323,20 +1133,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB079"
-  },
-  {
-   "codigo": "AB079",
-   "gore": "Gobierno Regional de Coquimbo  GORECOQUIMBO",
-   "region": "Coquimbo",
-   "nombre": "Mildred Cortés Vásquez",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2098227,
-   "periodo": [
-    2024,
-    12
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB079"
   },
@@ -2372,20 +1168,6 @@
    "codigo": "AB079",
    "gore": "Gobierno Regional de Coquimbo  GORECOQUIMBO",
    "region": "Coquimbo",
-   "nombre": "Tatiana Castillo González",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1798956,
-   "liquida": 1752977,
-   "periodo": [
-    2024,
-    11
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB079"
-  },
-  {
-   "codigo": "AB079",
-   "gore": "Gobierno Regional de Coquimbo  GORECOQUIMBO",
-   "region": "Coquimbo",
    "nombre": "Tatiana Cortés Segovia",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -2407,34 +1189,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB079"
-  },
-  {
-   "codigo": "AB079",
-   "gore": "Gobierno Regional de Coquimbo  GORECOQUIMBO",
-   "region": "Coquimbo",
-   "nombre": "Viviana Torres Olivares",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2098227,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB079"
-  },
-  {
-   "codigo": "AB079",
-   "gore": "Gobierno Regional de Coquimbo  GORECOQUIMBO",
-   "region": "Coquimbo",
-   "nombre": "Wladimir Pleticosic Orellana",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1798956,
-   "liquida": 1538962,
-   "periodo": [
-    2024,
-    11
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB079"
   },
@@ -2470,20 +1224,6 @@
    "codigo": "AB085",
    "gore": "Gobierno Regional de La Araucanía",
    "region": "La Araucanía",
-   "nombre": "Alejandro Hernández Aedo",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1078864,
-   "liquida": 1072121,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
-  },
-  {
-   "codigo": "AB085",
-   "gore": "Gobierno Regional de La Araucanía",
-   "region": "La Araucanía",
    "nombre": "Ana María Soto Cea",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -2491,20 +1231,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
-  },
-  {
-   "codigo": "AB085",
-   "gore": "Gobierno Regional de La Araucanía",
-   "region": "La Araucanía",
-   "nombre": "Ana María Soto Soto",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2157728,
-   "liquida": 2075465,
-   "periodo": [
-    2025,
-    1
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
   },
@@ -2526,48 +1252,6 @@
    "codigo": "AB085",
    "gore": "Gobierno Regional de La Araucanía",
    "region": "La Araucanía",
-   "nombre": "Cristian Herrera Gonzalez",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2201120,
-   "liquida": 2144716,
-   "periodo": [
-    2025,
-    6
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
-  },
-  {
-   "codigo": "AB085",
-   "gore": "Gobierno Regional de La Araucanía",
-   "region": "La Araucanía",
-   "nombre": "Cristian Herrera Herrera",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2157728,
-   "liquida": 2075465,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
-  },
-  {
-   "codigo": "AB085",
-   "gore": "Gobierno Regional de La Araucanía",
-   "region": "La Araucanía",
-   "nombre": "Cristian Niera Martínez",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2132096,
-   "liquida": 2077461,
-   "periodo": [
-    2024,
-    11
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
-  },
-  {
-   "codigo": "AB085",
-   "gore": "Gobierno Regional de La Araucanía",
-   "region": "La Araucanía",
    "nombre": "Cristian Rodrigo Pacheco Aguilera",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -2575,20 +1259,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
-  },
-  {
-   "codigo": "AB085",
-   "gore": "Gobierno Regional de La Araucanía",
-   "region": "La Araucanía",
-   "nombre": "Cristian Rodrigo Pacheco Pacheco",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2157728,
-   "liquida": 2075465,
-   "periodo": [
-    2025,
-    1
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
   },
@@ -2610,20 +1280,6 @@
    "codigo": "AB085",
    "gore": "Gobierno Regional de La Araucanía",
    "region": "La Araucanía",
-   "nombre": "Eduardo Hernández Schmidt",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2201120,
-   "liquida": 2135916,
-   "periodo": [
-    2025,
-    6
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
-  },
-  {
-   "codigo": "AB085",
-   "gore": "Gobierno Regional de La Araucanía",
-   "region": "La Araucanía",
    "nombre": "Essio Edgardo Guidotti Vallejos",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -2631,90 +1287,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
-  },
-  {
-   "codigo": "AB085",
-   "gore": "Gobierno Regional de La Araucanía",
-   "region": "La Araucanía",
-   "nombre": "Essio Guidotti Guidotti",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2157728,
-   "liquida": 2075465,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
-  },
-  {
-   "codigo": "AB085",
-   "gore": "Gobierno Regional de La Araucanía",
-   "region": "La Araucanía",
-   "nombre": "Essio Guidotti Vallejos",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2201120,
-   "liquida": 2144716,
-   "periodo": [
-    2025,
-    6
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
-  },
-  {
-   "codigo": "AB085",
-   "gore": "Gobierno Regional de La Araucanía",
-   "region": "La Araucanía",
-   "nombre": "Federico Figueroa Figueroa",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1078864,
-   "liquida": 1041035,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
-  },
-  {
-   "codigo": "AB085",
-   "gore": "Gobierno Regional de La Araucanía",
-   "region": "La Araucanía",
-   "nombre": "Federico Figueroa Lizama",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 1970556,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
-  },
-  {
-   "codigo": "AB085",
-   "gore": "Gobierno Regional de La Araucanía",
-   "region": "La Araucanía",
-   "nombre": "Felipe Martínez Reyes",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2132096,
-   "liquida": 2077461,
-   "periodo": [
-    2024,
-    11
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
-  },
-  {
-   "codigo": "AB085",
-   "gore": "Gobierno Regional de La Araucanía",
-   "region": "La Araucanía",
-   "nombre": "Genoveva Sepulveda Venegas",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2132096,
-   "liquida": 2059861,
-   "periodo": [
-    2024,
-    11
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
   },
@@ -2736,34 +1308,6 @@
    "codigo": "AB085",
    "gore": "Gobierno Regional de La Araucanía",
    "region": "La Araucanía",
-   "nombre": "Gilda Mendoza Mendoza",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2157728,
-   "liquida": 2040265,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
-  },
-  {
-   "codigo": "AB085",
-   "gore": "Gobierno Regional de La Araucanía",
-   "region": "La Araucanía",
-   "nombre": "Gilda Mendoza Vasquez",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2201120,
-   "liquida": 2109516,
-   "periodo": [
-    2025,
-    6
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
-  },
-  {
-   "codigo": "AB085",
-   "gore": "Gobierno Regional de La Araucanía",
-   "region": "La Araucanía",
    "nombre": "Hans Ariel Van Der Molen Mora",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -2771,48 +1315,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
-  },
-  {
-   "codigo": "AB085",
-   "gore": "Gobierno Regional de La Araucanía",
-   "region": "La Araucanía",
-   "nombre": "Hans Ariel Van Der Molen Van Der Molen",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1618296,
-   "liquida": 1589976,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
-  },
-  {
-   "codigo": "AB085",
-   "gore": "Gobierno Regional de La Araucanía",
-   "region": "La Araucanía",
-   "nombre": "Hugo Monsalves Castillo",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1742553,
-   "liquida": 1709995,
-   "periodo": [
-    2025,
-    6
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
-  },
-  {
-   "codigo": "AB085",
-   "gore": "Gobierno Regional de La Araucanía",
-   "region": "La Araucanía",
-   "nombre": "Hugo Monsalves Monsalves",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2157728,
-   "liquida": 2075465,
-   "periodo": [
-    2025,
-    1
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
   },
@@ -2834,34 +1336,6 @@
    "codigo": "AB085",
    "gore": "Gobierno Regional de La Araucanía",
    "region": "La Araucanía",
-   "nombre": "Jorge Luchsinger Mackay",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2132096,
-   "liquida": 2051061,
-   "periodo": [
-    2024,
-    11
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
-  },
-  {
-   "codigo": "AB085",
-   "gore": "Gobierno Regional de La Araucanía",
-   "region": "La Araucanía",
-   "nombre": "Jorge Toro Vergara",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1078864,
-   "liquida": 1072121,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
-  },
-  {
-   "codigo": "AB085",
-   "gore": "Gobierno Regional de La Araucanía",
-   "region": "La Araucanía",
    "nombre": "José Fernando Lizama Díaz",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -2869,90 +1343,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
-  },
-  {
-   "codigo": "AB085",
-   "gore": "Gobierno Regional de La Araucanía",
-   "region": "La Araucanía",
-   "nombre": "José Lizama Díaz",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2201120,
-   "liquida": 2144716,
-   "periodo": [
-    2025,
-    6
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
-  },
-  {
-   "codigo": "AB085",
-   "gore": "Gobierno Regional de La Araucanía",
-   "region": "La Araucanía",
-   "nombre": "José Lizama Lizama",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1888012,
-   "liquida": 1848903,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
-  },
-  {
-   "codigo": "AB085",
-   "gore": "Gobierno Regional de La Araucanía",
-   "region": "La Araucanía",
-   "nombre": "José Zamora Siva",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2027827,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
-  },
-  {
-   "codigo": "AB085",
-   "gore": "Gobierno Regional de La Araucanía",
-   "region": "La Araucanía",
-   "nombre": "José Zamora Zamora",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1078864,
-   "liquida": 1032235,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
-  },
-  {
-   "codigo": "AB085",
-   "gore": "Gobierno Regional de La Araucanía",
-   "region": "La Araucanía",
-   "nombre": "Julio Marileo Calfuqueo",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2201120,
-   "liquida": 2144716,
-   "periodo": [
-    2025,
-    6
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
-  },
-  {
-   "codigo": "AB085",
-   "gore": "Gobierno Regional de La Araucanía",
-   "region": "La Araucanía",
-   "nombre": "Julio Marileo Marileo",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1888012,
-   "liquida": 1848903,
-   "periodo": [
-    2025,
-    1
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
   },
@@ -2974,90 +1364,6 @@
    "codigo": "AB085",
    "gore": "Gobierno Regional de La Araucanía",
    "region": "La Araucanía",
-   "nombre": "Leonardo Astete Astete",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1078864,
-   "liquida": 1058635,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
-  },
-  {
-   "codigo": "AB085",
-   "gore": "Gobierno Regional de La Araucanía",
-   "region": "La Araucanía",
-   "nombre": "Leonardo Astete Melivilu",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 1988156,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
-  },
-  {
-   "codigo": "AB085",
-   "gore": "Gobierno Regional de La Araucanía",
-   "region": "La Araucanía",
-   "nombre": "Loreto Campana Campana",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1078864,
-   "liquida": 1072121,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
-  },
-  {
-   "codigo": "AB085",
-   "gore": "Gobierno Regional de La Araucanía",
-   "region": "La Araucanía",
-   "nombre": "Loreto Campana Morales",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2098227,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
-  },
-  {
-   "codigo": "AB085",
-   "gore": "Gobierno Regional de La Araucanía",
-   "region": "La Araucanía",
-   "nombre": "Manuel Aravena Saavedra",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2132096,
-   "liquida": 2077461,
-   "periodo": [
-    2024,
-    11
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
-  },
-  {
-   "codigo": "AB085",
-   "gore": "Gobierno Regional de La Araucanía",
-   "region": "La Araucanía",
-   "nombre": "Marcelo Carrasco Carrasco",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2132096,
-   "liquida": 1822119,
-   "periodo": [
-    2024,
-    11
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
-  },
-  {
-   "codigo": "AB085",
-   "gore": "Gobierno Regional de La Araucanía",
-   "region": "La Araucanía",
    "nombre": "Margot Marisol Wickel Navarrete",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -3065,62 +1371,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
-  },
-  {
-   "codigo": "AB085",
-   "gore": "Gobierno Regional de La Araucanía",
-   "region": "La Araucanía",
-   "nombre": "Marisol Wickel Navarrete",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2201120,
-   "liquida": 2144716,
-   "periodo": [
-    2025,
-    6
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
-  },
-  {
-   "codigo": "AB085",
-   "gore": "Gobierno Regional de La Araucanía",
-   "region": "La Araucanía",
-   "nombre": "Marisol Wickel Wickel",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1888012,
-   "liquida": 1848903,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
-  },
-  {
-   "codigo": "AB085",
-   "gore": "Gobierno Regional de La Araucanía",
-   "region": "La Araucanía",
-   "nombre": "Marita Elizabeth Gutiérrez Gutiérrez",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2157728,
-   "liquida": 2049065,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
-  },
-  {
-   "codigo": "AB085",
-   "gore": "Gobierno Regional de La Araucanía",
-   "region": "La Araucanía",
-   "nombre": "Marita Elizabeth Gutiérrez Saavedra",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2201120,
-   "liquida": 2118316,
-   "periodo": [
-    2025,
-    6
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
   },
@@ -3142,34 +1392,6 @@
    "codigo": "AB085",
    "gore": "Gobierno Regional de La Araucanía",
    "region": "La Araucanía",
-   "nombre": "Mauricio Devaud Devaud",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1888012,
-   "liquida": 1848903,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
-  },
-  {
-   "codigo": "AB085",
-   "gore": "Gobierno Regional de La Araucanía",
-   "region": "La Araucanía",
-   "nombre": "Mauricio Devaud Morales",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2201120,
-   "liquida": 2144716,
-   "periodo": [
-    2025,
-    6
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
-  },
-  {
-   "codigo": "AB085",
-   "gore": "Gobierno Regional de La Araucanía",
-   "region": "La Araucanía",
    "nombre": "Mauricio Eduardo Devaud Morales",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -3177,48 +1399,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
-  },
-  {
-   "codigo": "AB085",
-   "gore": "Gobierno Regional de La Araucanía",
-   "region": "La Araucanía",
-   "nombre": "Miguel Jaramillo Jaramillo",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1078864,
-   "liquida": 1058635,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
-  },
-  {
-   "codigo": "AB085",
-   "gore": "Gobierno Regional de La Araucanía",
-   "region": "La Araucanía",
-   "nombre": "Miguel Jaramillo Salazar",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2098227,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
-  },
-  {
-   "codigo": "AB085",
-   "gore": "Gobierno Regional de La Araucanía",
-   "region": "La Araucanía",
-   "nombre": "Miguel Ángel Contreras Contreras",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2157728,
-   "liquida": 2040265,
-   "periodo": [
-    2025,
-    1
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
   },
@@ -3254,48 +1434,6 @@
    "codigo": "AB085",
    "gore": "Gobierno Regional de La Araucanía",
    "region": "La Araucanía",
-   "nombre": "Mónica Rodríguez Rodríguez",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2201120,
-   "liquida": 2135916,
-   "periodo": [
-    2025,
-    6
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
-  },
-  {
-   "codigo": "AB085",
-   "gore": "Gobierno Regional de La Araucanía",
-   "region": "La Araucanía",
-   "nombre": "Nicolas Donzé Cabezas",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2201120,
-   "liquida": 2144716,
-   "periodo": [
-    2025,
-    6
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
-  },
-  {
-   "codigo": "AB085",
-   "gore": "Gobierno Regional de La Araucanía",
-   "region": "La Araucanía",
-   "nombre": "Nicolas Donzé Donzé",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1888012,
-   "liquida": 1848903,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
-  },
-  {
-   "codigo": "AB085",
-   "gore": "Gobierno Regional de La Araucanía",
-   "region": "La Araucanía",
    "nombre": "Nicolás Alberto Donzé Cabezas",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -3324,104 +1462,6 @@
    "codigo": "AB085",
    "gore": "Gobierno Regional de La Araucanía",
    "region": "La Araucanía",
-   "nombre": "Patricia Paillanao Millapán",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1650840,
-   "liquida": 1621950,
-   "periodo": [
-    2025,
-    6
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
-  },
-  {
-   "codigo": "AB085",
-   "gore": "Gobierno Regional de La Araucanía",
-   "region": "La Araucanía",
-   "nombre": "Patricia Paillanao Paillanao",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1888012,
-   "liquida": 1848903,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
-  },
-  {
-   "codigo": "AB085",
-   "gore": "Gobierno Regional de La Araucanía",
-   "region": "La Araucanía",
-   "nombre": "Rene Fernandez Huerta",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2098227,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
-  },
-  {
-   "codigo": "AB085",
-   "gore": "Gobierno Regional de La Araucanía",
-   "region": "La Araucanía",
-   "nombre": "René Fernandez Fernandez",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1078864,
-   "liquida": 1072121,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
-  },
-  {
-   "codigo": "AB085",
-   "gore": "Gobierno Regional de La Araucanía",
-   "region": "La Araucanía",
-   "nombre": "Ricardo Herrera Floody",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2132096,
-   "liquida": 2059891,
-   "periodo": [
-    2024,
-    11
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
-  },
-  {
-   "codigo": "AB085",
-   "gore": "Gobierno Regional de La Araucanía",
-   "region": "La Araucanía",
-   "nombre": "Roberto Paredes Paredes",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1888012,
-   "liquida": 1848903,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
-  },
-  {
-   "codigo": "AB085",
-   "gore": "Gobierno Regional de La Araucanía",
-   "region": "La Araucanía",
-   "nombre": "Roberto Paredes Sandoval",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2201120,
-   "liquida": 2144716,
-   "periodo": [
-    2025,
-    6
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
-  },
-  {
-   "codigo": "AB085",
-   "gore": "Gobierno Regional de La Araucanía",
-   "region": "La Araucanía",
    "nombre": "Roberto Ricardo Paredes Sandoval",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -3436,62 +1476,6 @@
    "codigo": "AB085",
    "gore": "Gobierno Regional de La Araucanía",
    "region": "La Araucanía",
-   "nombre": "Rodrigo Filgueira Briones",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2098227,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
-  },
-  {
-   "codigo": "AB085",
-   "gore": "Gobierno Regional de La Araucanía",
-   "region": "La Araucanía",
-   "nombre": "Rodrigo Filgueira Filgueira",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1078864,
-   "liquida": 1072121,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
-  },
-  {
-   "codigo": "AB085",
-   "gore": "Gobierno Regional de La Araucanía",
-   "region": "La Araucanía",
-   "nombre": "Rosa Oyarzún Guíñez",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2098227,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
-  },
-  {
-   "codigo": "AB085",
-   "gore": "Gobierno Regional de La Araucanía",
-   "region": "La Araucanía",
-   "nombre": "Rosa Oyarzún Oyarzún",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1078864,
-   "liquida": 1072121,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
-  },
-  {
-   "codigo": "AB085",
-   "gore": "Gobierno Regional de La Araucanía",
-   "region": "La Araucanía",
    "nombre": "Sara Amelia Suazo Suazo",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -3499,48 +1483,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
-  },
-  {
-   "codigo": "AB085",
-   "gore": "Gobierno Regional de La Araucanía",
-   "region": "La Araucanía",
-   "nombre": "Sara Emilia Suazo Suazo",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2201120,
-   "liquida": 2144716,
-   "periodo": [
-    2025,
-    6
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
-  },
-  {
-   "codigo": "AB085",
-   "gore": "Gobierno Regional de La Araucanía",
-   "region": "La Araucanía",
-   "nombre": "Victor Yañez Arancibia",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2201120,
-   "liquida": 2144716,
-   "periodo": [
-    2025,
-    6
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
-  },
-  {
-   "codigo": "AB085",
-   "gore": "Gobierno Regional de La Araucanía",
-   "region": "La Araucanía",
-   "nombre": "Victor Yañez Yañez",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1888012,
-   "liquida": 1848903,
-   "periodo": [
-    2025,
-    1
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
   },
@@ -3639,20 +1581,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB087"
-  },
-  {
-   "codigo": "AB087",
-   "gore": "Gobierno Regional de Los Lagos",
-   "region": "Los Lagos",
-   "nombre": "Francisco Javier Cárcamo Hernández",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2236448,
-   "liquida": 2169139,
-   "periodo": [
-    2026,
-    3
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB087"
   },
@@ -3856,20 +1784,6 @@
    "codigo": "AB086",
    "gore": "Gobierno Regional de Los Ríos",
    "region": "Los Ríos",
-   "nombre": "Ane Loreto Contreras Alvarez",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2580787,
-   "liquida": 2179139,
-   "periodo": [
-    2026,
-    3
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB086"
-  },
-  {
-   "codigo": "AB086",
-   "gore": "Gobierno Regional de Los Ríos",
-   "region": "Los Ríos",
    "nombre": "Ariel Mauricio Muñoz Morales",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -3898,34 +1812,6 @@
    "codigo": "AB086",
    "gore": "Gobierno Regional de Los Ríos",
    "region": "Los Ríos",
-   "nombre": "Carla Daniela Martinez Ruiz",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2098227,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB086"
-  },
-  {
-   "codigo": "AB086",
-   "gore": "Gobierno Regional de Los Ríos",
-   "region": "Los Ríos",
-   "nombre": "Carlos Duhalde Salinas",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2098227,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB086"
-  },
-  {
-   "codigo": "AB086",
-   "gore": "Gobierno Regional de Los Ríos",
-   "region": "Los Ríos",
    "nombre": "Carolina Valeska Fabres Ulloa",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -3933,48 +1819,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB086"
-  },
-  {
-   "codigo": "AB086",
-   "gore": "Gobierno Regional de Los Ríos",
-   "region": "Los Ríos",
-   "nombre": "Carolina Zúñiga Brito",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2098227,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB086"
-  },
-  {
-   "codigo": "AB086",
-   "gore": "Gobierno Regional de Los Ríos",
-   "region": "Los Ríos",
-   "nombre": "Daniella Andrea Milanca Carvajal",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2098227,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB086"
-  },
-  {
-   "codigo": "AB086",
-   "gore": "Gobierno Regional de Los Ríos",
-   "region": "Los Ríos",
-   "nombre": "Enrique Larre Peralta",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2098227,
-   "periodo": [
-    2024,
-    12
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB086"
   },
@@ -4024,20 +1868,6 @@
    "codigo": "AB086",
    "gore": "Gobierno Regional de Los Ríos",
    "region": "Los Ríos",
-   "nombre": "Juan Taladriz Eguiluz",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2580787,
-   "liquida": 2035112,
-   "periodo": [
-    2026,
-    3
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB086"
-  },
-  {
-   "codigo": "AB086",
-   "gore": "Gobierno Regional de Los Ríos",
-   "region": "Los Ríos",
    "nombre": "Mario Andres Schmeisser Muñoz",
    "cargo": "Consejero(a) regional",
    "bruta": 1226567,
@@ -4066,20 +1896,6 @@
    "codigo": "AB086",
    "gore": "Gobierno Regional de Los Ríos",
    "region": "Los Ríos",
-   "nombre": "Matias Jose Fernandez Hartwig",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2129952,
-   "liquida": 2075372,
-   "periodo": [
-    2024,
-    9
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB086"
-  },
-  {
-   "codigo": "AB086",
-   "gore": "Gobierno Regional de Los Ríos",
-   "region": "Los Ríos",
    "nombre": "Mirtala Catalina Hott Solis",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -4087,20 +1903,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB086"
-  },
-  {
-   "codigo": "AB086",
-   "gore": "Gobierno Regional de Los Ríos",
-   "region": "Los Ríos",
-   "nombre": "Patricio Fuentes Paredes",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2129952,
-   "liquida": 2075372,
-   "periodo": [
-    2024,
-    9
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB086"
   },
@@ -4150,20 +1952,6 @@
    "codigo": "AB086",
    "gore": "Gobierno Regional de Los Ríos",
    "region": "Los Ríos",
-   "nombre": "Sergio David Miranda Carvajal",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2098227,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB086"
-  },
-  {
-   "codigo": "AB086",
-   "gore": "Gobierno Regional de Los Ríos",
-   "region": "Los Ríos",
    "nombre": "Sergio Italo Martinez Carvallo",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -4187,62 +1975,6 @@
     10
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB086"
-  },
-  {
-   "codigo": "AB086",
-   "gore": "Gobierno Regional de Los Ríos",
-   "region": "Los Ríos",
-   "nombre": "Waldo Flores Vera",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2129952,
-   "liquida": 2075372,
-   "periodo": [
-    2024,
-    9
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB086"
-  },
-  {
-   "codigo": "AB086",
-   "gore": "Gobierno Regional de Los Ríos",
-   "region": "Los Ríos",
-   "nombre": "Ximena Castillo Becerra",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2098227,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB086"
-  },
-  {
-   "codigo": "AB089",
-   "gore": "Gobierno Regional de Magallanes y de la Antártica Chilena",
-   "region": "Magallanes",
-   "nombre": "Alejandro Gabriel Riquelme Ducci",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1243723,
-   "liquida": 1224953,
-   "periodo": [
-    2024,
-    11
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB089"
-  },
-  {
-   "codigo": "AB089",
-   "gore": "Gobierno Regional de Magallanes y de la Antártica Chilena",
-   "region": "Magallanes",
-   "nombre": "Andres Francisco Lopez España",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2093227,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB089"
   },
   {
    "codigo": "AB089",
@@ -4276,20 +2008,6 @@
    "codigo": "AB089",
    "gore": "Gobierno Regional de Magallanes y de la Antártica Chilena",
    "region": "Magallanes",
-   "nombre": "Antonio Pascual Rispoli Giner",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2093227,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB089"
-  },
-  {
-   "codigo": "AB089",
-   "gore": "Gobierno Regional de Magallanes y de la Antártica Chilena",
-   "region": "Magallanes",
    "nombre": "Arturo Armando Diaz Valderrama",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -4297,20 +2015,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB089"
-  },
-  {
-   "codigo": "AB089",
-   "gore": "Gobierno Regional de Magallanes y de la Antártica Chilena",
-   "region": "Magallanes",
-   "nombre": "Fernanda Andrea Guelnao Parada",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2093227,
-   "periodo": [
-    2024,
-    12
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB089"
   },
@@ -4346,48 +2050,6 @@
    "codigo": "AB089",
    "gore": "Gobierno Regional de Magallanes y de la Antártica Chilena",
    "region": "Magallanes",
-   "nombre": "Juan Felipe Vukusich Covasic",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2085824,
-   "liquida": 2027375,
-   "periodo": [
-    2024,
-    4
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB089"
-  },
-  {
-   "codigo": "AB089",
-   "gore": "Gobierno Regional de Magallanes y de la Antártica Chilena",
-   "region": "Magallanes",
-   "nombre": "Magdiel Alván Guerrero Hernández",
-   "cargo": "Consejero(a) regional",
-   "bruta": 874822,
-   "liquida": 869822,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB089"
-  },
-  {
-   "codigo": "AB089",
-   "gore": "Gobierno Regional de Magallanes y de la Antártica Chilena",
-   "region": "Magallanes",
-   "nombre": "Manuel Oscar Gallardo Obando",
-   "cargo": "Consejero(a) regional",
-   "bruta": 672940,
-   "liquida": 667940,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB089"
-  },
-  {
-   "codigo": "AB089",
-   "gore": "Gobierno Regional de Magallanes y de la Antártica Chilena",
-   "region": "Magallanes",
    "nombre": "Max Salas Illanes",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -4402,20 +2064,6 @@
    "codigo": "AB089",
    "gore": "Gobierno Regional de Magallanes y de la Antártica Chilena",
    "region": "Magallanes",
-   "nombre": "Miguel Angel Sierpe Gallardo",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2093227,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB089"
-  },
-  {
-   "codigo": "AB089",
-   "gore": "Gobierno Regional de Magallanes y de la Antártica Chilena",
-   "region": "Magallanes",
    "nombre": "Nano Hernán Soto Muñoz",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -4423,34 +2071,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB089"
-  },
-  {
-   "codigo": "AB089",
-   "gore": "Gobierno Regional de Magallanes y de la Antártica Chilena",
-   "region": "Magallanes",
-   "nombre": "Pablo Nicolas Cifuentes Vladilo",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2093227,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB089"
-  },
-  {
-   "codigo": "AB089",
-   "gore": "Gobierno Regional de Magallanes y de la Antártica Chilena",
-   "region": "Magallanes",
-   "nombre": "Patricio Gamín Bustamante",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2093227,
-   "periodo": [
-    2024,
-    12
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB089"
   },
@@ -4486,20 +2106,6 @@
    "codigo": "AB089",
    "gore": "Gobierno Regional de Magallanes y de la Antártica Chilena",
    "region": "Magallanes",
-   "nombre": "Rodolfo Alejandro Moncada Salazar",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2093227,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB089"
-  },
-  {
-   "codigo": "AB089",
-   "gore": "Gobierno Regional de Magallanes y de la Antártica Chilena",
-   "region": "Magallanes",
    "nombre": "Rodolfo Esteban Arecheta Baleta",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -4521,20 +2127,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB089"
-  },
-  {
-   "codigo": "AB089",
-   "gore": "Gobierno Regional de Magallanes y de la Antártica Chilena",
-   "region": "Magallanes",
-   "nombre": "Roxana Gallardo Concha",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2093227,
-   "periodo": [
-    2024,
-    12
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB089"
   },
@@ -4598,62 +2190,6 @@
    "codigo": "AB083",
    "gore": "Gobierno Regional del Maule",
    "region": "Maule",
-   "nombre": "Alejandra Perez Muñoz",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1366785,
-   "liquida": 1348525,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB083"
-  },
-  {
-   "codigo": "AB083",
-   "gore": "Gobierno Regional del Maule",
-   "region": "Maule",
-   "nombre": "Caceres Alamiro Garrido",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2094176,
-   "liquida": 2040513,
-   "periodo": [
-    2024,
-    5
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB083"
-  },
-  {
-   "codigo": "AB083",
-   "gore": "Gobierno Regional del Maule",
-   "region": "Maule",
-   "nombre": "Campos Evelyn Villar",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2094176,
-   "liquida": 2040513,
-   "periodo": [
-    2024,
-    5
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB083"
-  },
-  {
-   "codigo": "AB083",
-   "gore": "Gobierno Regional del Maule",
-   "region": "Maule",
-   "nombre": "Castro Ivonne Oses",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1217240,
-   "liquida": 1203890,
-   "periodo": [
-    2024,
-    5
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB083"
-  },
-  {
-   "codigo": "AB083",
-   "gore": "Gobierno Regional del Maule",
-   "region": "Maule",
    "nombre": "Cecilia Parham Mucargquer",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -4668,34 +2204,6 @@
    "codigo": "AB083",
    "gore": "Gobierno Regional del Maule",
    "region": "Maule",
-   "nombre": "Cesar Muñoz Vergara",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1596044,
-   "liquida": 1231469,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB083"
-  },
-  {
-   "codigo": "AB083",
-   "gore": "Gobierno Regional del Maule",
-   "region": "Maule",
-   "nombre": "Danie L Bustos Leal",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2132096,
-   "liquida": 2077461,
-   "periodo": [
-    2024,
-    11
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB083"
-  },
-  {
-   "codigo": "AB083",
-   "gore": "Gobierno Regional del Maule",
-   "region": "Maule",
    "nombre": "Dominique Schlack Silva",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -4703,34 +2211,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB083"
-  },
-  {
-   "codigo": "AB083",
-   "gore": "Gobierno Regional del Maule",
-   "region": "Maule",
-   "nombre": "Edgardo Bravo Rebolledo",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1625193,
-   "liquida": 1596597,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB083"
-  },
-  {
-   "codigo": "AB083",
-   "gore": "Gobierno Regional del Maule",
-   "region": "Maule",
-   "nombre": "Evelyn Villar Campos",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1820583,
-   "liquida": 1447026,
-   "periodo": [
-    2025,
-    1
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB083"
   },
@@ -4766,20 +2246,6 @@
    "codigo": "AB083",
    "gore": "Gobierno Regional del Maule",
    "region": "Maule",
-   "nombre": "Gabriel Rojas Rojas",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2132096,
-   "liquida": 2077461,
-   "periodo": [
-    2024,
-    11
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB083"
-  },
-  {
-   "codigo": "AB083",
-   "gore": "Gobierno Regional del Maule",
-   "region": "Maule",
    "nombre": "Gaby Fuentes Yañez",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -4787,48 +2253,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB083"
-  },
-  {
-   "codigo": "AB083",
-   "gore": "Gobierno Regional del Maule",
-   "region": "Maule",
-   "nombre": "Gatica Rodrigo Hermosilla",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2094176,
-   "liquida": 2040513,
-   "periodo": [
-    2024,
-    5
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB083"
-  },
-  {
-   "codigo": "AB083",
-   "gore": "Gobierno Regional del Maule",
-   "region": "Maule",
-   "nombre": "Gomez Matias Abaca",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2094176,
-   "liquida": 2040513,
-   "periodo": [
-    2024,
-    5
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB083"
-  },
-  {
-   "codigo": "AB083",
-   "gore": "Gobierno Regional del Maule",
-   "region": "Maule",
-   "nombre": "Gonzalez Patricio Lineros",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2094176,
-   "liquida": 2040513,
-   "periodo": [
-    2024,
-    5
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB083"
   },
@@ -4850,20 +2274,6 @@
    "codigo": "AB083",
    "gore": "Gobierno Regional del Maule",
    "region": "Maule",
-   "nombre": "Guajardo Igor Villarreal",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2094176,
-   "liquida": 2040513,
-   "periodo": [
-    2024,
-    5
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB083"
-  },
-  {
-   "codigo": "AB083",
-   "gore": "Gobierno Regional del Maule",
-   "region": "Maule",
    "nombre": "Igor Villarreal Guajardo",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -4871,20 +2281,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB083"
-  },
-  {
-   "codigo": "AB083",
-   "gore": "Gobierno Regional del Maule",
-   "region": "Maule",
-   "nombre": "Isabel Garces Ureta",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1596044,
-   "liquida": 1231469,
-   "periodo": [
-    2025,
-    1
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB083"
   },
@@ -4906,20 +2302,6 @@
    "codigo": "AB083",
    "gore": "Gobierno Regional del Maule",
    "region": "Maule",
-   "nombre": "Jimenez Pablo del Rio",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2094176,
-   "liquida": 2040513,
-   "periodo": [
-    2024,
-    5
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB083"
-  },
-  {
-   "codigo": "AB083",
-   "gore": "Gobierno Regional del Maule",
-   "region": "Maule",
    "nombre": "Juan Muñoz Saavedra",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -4927,76 +2309,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB083"
-  },
-  {
-   "codigo": "AB083",
-   "gore": "Gobierno Regional del Maule",
-   "region": "Maule",
-   "nombre": "Karen Roco Aceituno",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1366784,
-   "liquida": 1348524,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB083"
-  },
-  {
-   "codigo": "AB083",
-   "gore": "Gobierno Regional del Maule",
-   "region": "Maule",
-   "nombre": "Leal Danie L Bustos",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2094176,
-   "liquida": 2040513,
-   "periodo": [
-    2024,
-    5
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB083"
-  },
-  {
-   "codigo": "AB083",
-   "gore": "Gobierno Regional del Maule",
-   "region": "Maule",
-   "nombre": "Lopez Roman Pavez",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2094176,
-   "liquida": 1977688,
-   "periodo": [
-    2024,
-    5
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB083"
-  },
-  {
-   "codigo": "AB083",
-   "gore": "Gobierno Regional del Maule",
-   "region": "Maule",
-   "nombre": "Maria Arrellano Bustamante",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1366785,
-   "liquida": 1348525,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB083"
-  },
-  {
-   "codigo": "AB083",
-   "gore": "Gobierno Regional del Maule",
-   "region": "Maule",
-   "nombre": "Matias Abaca Gomez",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1596044,
-   "liquida": 1231469,
-   "periodo": [
-    2025,
-    1
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB083"
   },
@@ -5018,48 +2330,6 @@
    "codigo": "AB083",
    "gore": "Gobierno Regional del Maule",
    "region": "Maule",
-   "nombre": "Mucargquer Cecilia Parham",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2094176,
-   "liquida": 2040513,
-   "periodo": [
-    2024,
-    5
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB083"
-  },
-  {
-   "codigo": "AB083",
-   "gore": "Gobierno Regional del Maule",
-   "region": "Maule",
-   "nombre": "Ovalle Mirtha Segura",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2094176,
-   "liquida": 2040513,
-   "periodo": [
-    2024,
-    5
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB083"
-  },
-  {
-   "codigo": "AB083",
-   "gore": "Gobierno Regional del Maule",
-   "region": "Maule",
-   "nombre": "Oyarce Paola Guajardo",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2094176,
-   "liquida": 2040513,
-   "periodo": [
-    2024,
-    5
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB083"
-  },
-  {
-   "codigo": "AB083",
-   "gore": "Gobierno Regional del Maule",
-   "region": "Maule",
    "nombre": "Pablo Gutierrez Pareja",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -5067,20 +2337,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB083"
-  },
-  {
-   "codigo": "AB083",
-   "gore": "Gobierno Regional del Maule",
-   "region": "Maule",
-   "nombre": "Pablo del Rio Jimenez",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2132096,
-   "liquida": 1633721,
-   "periodo": [
-    2024,
-    11
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB083"
   },
@@ -5102,34 +2358,6 @@
    "codigo": "AB083",
    "gore": "Gobierno Regional del Maule",
    "region": "Maule",
-   "nombre": "Pareja Pablo Gutierrez",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2094176,
-   "liquida": 1977688,
-   "periodo": [
-    2024,
-    5
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB083"
-  },
-  {
-   "codigo": "AB083",
-   "gore": "Gobierno Regional del Maule",
-   "region": "Maule",
-   "nombre": "Parra Roberto Garcia",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2094176,
-   "liquida": 2040513,
-   "periodo": [
-    2024,
-    5
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB083"
-  },
-  {
-   "codigo": "AB083",
-   "gore": "Gobierno Regional del Maule",
-   "region": "Maule",
    "nombre": "Patricio Dominguez Ibarra",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -5137,20 +2365,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB083"
-  },
-  {
-   "codigo": "AB083",
-   "gore": "Gobierno Regional del Maule",
-   "region": "Maule",
-   "nombre": "Patricio Lineros Gonzalez",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2132096,
-   "liquida": 2077461,
-   "periodo": [
-    2024,
-    11
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB083"
   },
@@ -5186,48 +2400,6 @@
    "codigo": "AB083",
    "gore": "Gobierno Regional del Maule",
    "region": "Maule",
-   "nombre": "Rodrigo Hermosilla Gatica",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2132096,
-   "liquida": 2077461,
-   "periodo": [
-    2024,
-    11
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB083"
-  },
-  {
-   "codigo": "AB083",
-   "gore": "Gobierno Regional del Maule",
-   "region": "Maule",
-   "nombre": "Rodrigo Sepulveda Espinoza",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1625193,
-   "liquida": 1596597,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB083"
-  },
-  {
-   "codigo": "AB083",
-   "gore": "Gobierno Regional del Maule",
-   "region": "Maule",
-   "nombre": "Rojas Gabriel Rojas",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2094176,
-   "liquida": 2040513,
-   "periodo": [
-    2024,
-    5
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB083"
-  },
-  {
-   "codigo": "AB083",
-   "gore": "Gobierno Regional del Maule",
-   "region": "Maule",
    "nombre": "Roman Pavez Lopez",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -5249,20 +2421,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB083"
-  },
-  {
-   "codigo": "AB083",
-   "gore": "Gobierno Regional del Maule",
-   "region": "Maule",
-   "nombre": "Saavedra Juan Muñoz",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2094176,
-   "liquida": 1606401,
-   "periodo": [
-    2024,
-    5
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB083"
   },
@@ -5295,62 +2453,6 @@
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB083"
   },
   {
-   "codigo": "AB083",
-   "gore": "Gobierno Regional del Maule",
-   "region": "Maule",
-   "nombre": "Ureta Isabel Garces",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2094176,
-   "liquida": 2040513,
-   "periodo": [
-    2024,
-    5
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB083"
-  },
-  {
-   "codigo": "AB083",
-   "gore": "Gobierno Regional del Maule",
-   "region": "Maule",
-   "nombre": "Vergara Cesar Muñoz",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2094176,
-   "liquida": 2040513,
-   "periodo": [
-    2024,
-    5
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB083"
-  },
-  {
-   "codigo": "AB083",
-   "gore": "Gobierno Regional del Maule",
-   "region": "Maule",
-   "nombre": "Viviana Landaeta Parra",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1366784,
-   "liquida": 1348524,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB083"
-  },
-  {
-   "codigo": "AB083",
-   "gore": "Gobierno Regional del Maule",
-   "region": "Maule",
-   "nombre": "Yañez Gaby Fuentes",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2094176,
-   "liquida": 2040513,
-   "periodo": [
-    2024,
-    5
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB083"
-  },
-  {
    "codigo": "AB081",
    "gore": "Gobierno Regional Metropolitano de Santiago",
    "region": "Metropolitana de Santiago",
@@ -5361,48 +2463,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB081"
-  },
-  {
-   "codigo": "AB081",
-   "gore": "Gobierno Regional Metropolitano de Santiago",
-   "region": "Metropolitana de Santiago",
-   "nombre": "Antonia Ignacia Alavrez Sandoval",
-   "cargo": "Consejero(a) regional",
-   "bruta": 719243,
-   "liquida": 719243,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB081"
-  },
-  {
-   "codigo": "AB081",
-   "gore": "Gobierno Regional Metropolitano de Santiago",
-   "region": "Metropolitana de Santiago",
-   "nombre": "Antonia Álvarez Sandoval",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2098227,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB081"
-  },
-  {
-   "codigo": "AB081",
-   "gore": "Gobierno Regional Metropolitano de Santiago",
-   "region": "Metropolitana de Santiago",
-   "nombre": "Beatriz Albornoz Soto",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2098227,
-   "periodo": [
-    2024,
-    12
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB081"
   },
@@ -5424,34 +2484,6 @@
    "codigo": "AB081",
    "gore": "Gobierno Regional Metropolitano de Santiago",
    "region": "Metropolitana de Santiago",
-   "nombre": "Camila Navarro Vargas",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2132096,
-   "liquida": 2077461,
-   "periodo": [
-    2024,
-    11
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB081"
-  },
-  {
-   "codigo": "AB081",
-   "gore": "Gobierno Regional Metropolitano de Santiago",
-   "region": "Metropolitana de Santiago",
-   "nombre": "Camilo Antileo Espina",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2132096,
-   "liquida": 2077461,
-   "periodo": [
-    2024,
-    11
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB081"
-  },
-  {
-   "codigo": "AB081",
-   "gore": "Gobierno Regional Metropolitano de Santiago",
-   "region": "Metropolitana de Santiago",
    "nombre": "Carlos José Tellería Gutiérrez",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -5459,20 +2491,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB081"
-  },
-  {
-   "codigo": "AB081",
-   "gore": "Gobierno Regional Metropolitano de Santiago",
-   "region": "Metropolitana de Santiago",
-   "nombre": "Carolina Oteiza Fuenzalida",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2098227,
-   "periodo": [
-    2024,
-    12
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB081"
   },
@@ -5494,62 +2512,6 @@
    "codigo": "AB081",
    "gore": "Gobierno Regional Metropolitano de Santiago",
    "region": "Metropolitana de Santiago",
-   "nombre": "Claudia Acevedo Cornejo",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1166429,
-   "liquida": 1156111,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB081"
-  },
-  {
-   "codigo": "AB081",
-   "gore": "Gobierno Regional Metropolitano de Santiago",
-   "region": "Metropolitana de Santiago",
-   "nombre": "Claudia Hasbun Faila",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2132096,
-   "liquida": 2077461,
-   "periodo": [
-    2024,
-    11
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB081"
-  },
-  {
-   "codigo": "AB081",
-   "gore": "Gobierno Regional Metropolitano de Santiago",
-   "region": "Metropolitana de Santiago",
-   "nombre": "Claudia Margarita Acevedo Cornejo",
-   "cargo": "Consejero(a) regional",
-   "bruta": 719243,
-   "liquida": 719243,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB081"
-  },
-  {
-   "codigo": "AB081",
-   "gore": "Gobierno Regional Metropolitano de Santiago",
-   "region": "Metropolitana de Santiago",
-   "nombre": "Claudina Núñez Jiménez",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2098227,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB081"
-  },
-  {
-   "codigo": "AB081",
-   "gore": "Gobierno Regional Metropolitano de Santiago",
-   "region": "Metropolitana de Santiago",
    "nombre": "Claudina del Carmen Núñez Jiménez",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -5557,34 +2519,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB081"
-  },
-  {
-   "codigo": "AB081",
-   "gore": "Gobierno Regional Metropolitano de Santiago",
-   "region": "Metropolitana de Santiago",
-   "nombre": "Claudio Bustamante Gaete",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2098227,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB081"
-  },
-  {
-   "codigo": "AB081",
-   "gore": "Gobierno Regional Metropolitano de Santiago",
-   "region": "Metropolitana de Santiago",
-   "nombre": "Claudio Fernando Bustamante Gaete",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1055713,
-   "liquida": 713426,
-   "periodo": [
-    2025,
-    1
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB081"
   },
@@ -5606,20 +2540,6 @@
    "codigo": "AB081",
    "gore": "Gobierno Regional Metropolitano de Santiago",
    "region": "Metropolitana de Santiago",
-   "nombre": "Cristina Soto Messina",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2098227,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB081"
-  },
-  {
-   "codigo": "AB081",
-   "gore": "Gobierno Regional Metropolitano de Santiago",
-   "region": "Metropolitana de Santiago",
    "nombre": "Danae Natalia Prado Carmona",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -5634,34 +2554,6 @@
    "codigo": "AB081",
    "gore": "Gobierno Regional Metropolitano de Santiago",
    "region": "Metropolitana de Santiago",
-   "nombre": "Danae Prado Carmona",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2098227,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB081"
-  },
-  {
-   "codigo": "AB081",
-   "gore": "Gobierno Regional Metropolitano de Santiago",
-   "region": "Metropolitana de Santiago",
-   "nombre": "Dióscoro Rojas Campos",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2098227,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB081"
-  },
-  {
-   "codigo": "AB081",
-   "gore": "Gobierno Regional Metropolitano de Santiago",
-   "region": "Metropolitana de Santiago",
    "nombre": "Edith Myriam Aedo Meza",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -5669,20 +2561,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB081"
-  },
-  {
-   "codigo": "AB081",
-   "gore": "Gobierno Regional Metropolitano de Santiago",
-   "region": "Metropolitana de Santiago",
-   "nombre": "Edson Dettoni Andrade",
-   "cargo": "Consejero(a) regional",
-   "bruta": 719243,
-   "liquida": 719243,
-   "periodo": [
-    2025,
-    1
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB081"
   },
@@ -5732,20 +2610,6 @@
    "codigo": "AB081",
    "gore": "Gobierno Regional Metropolitano de Santiago",
    "region": "Metropolitana de Santiago",
-   "nombre": "Felipe Berrios Ubilla",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2132096,
-   "liquida": 2077461,
-   "periodo": [
-    2024,
-    11
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB081"
-  },
-  {
-   "codigo": "AB081",
-   "gore": "Gobierno Regional Metropolitano de Santiago",
-   "region": "Metropolitana de Santiago",
    "nombre": "Gabriela Inés Gallardo Fuentes",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -5753,34 +2617,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB081"
-  },
-  {
-   "codigo": "AB081",
-   "gore": "Gobierno Regional Metropolitano de Santiago",
-   "region": "Metropolitana de Santiago",
-   "nombre": "Gaston Libuy Loyola",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1055713,
-   "liquida": 713426,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB081"
-  },
-  {
-   "codigo": "AB081",
-   "gore": "Gobierno Regional Metropolitano de Santiago",
-   "region": "Metropolitana de Santiago",
-   "nombre": "Gloria Vera Rubio",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1055713,
-   "liquida": 713426,
-   "periodo": [
-    2025,
-    1
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB081"
   },
@@ -5830,90 +2666,6 @@
    "codigo": "AB081",
    "gore": "Gobierno Regional Metropolitano de Santiago",
    "region": "Metropolitana de Santiago",
-   "nombre": "Jazmin Aguilar Ortiz",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2132096,
-   "liquida": 2077461,
-   "periodo": [
-    2024,
-    11
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB081"
-  },
-  {
-   "codigo": "AB081",
-   "gore": "Gobierno Regional Metropolitano de Santiago",
-   "region": "Metropolitana de Santiago",
-   "nombre": "John General Alvarez",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1055713,
-   "liquida": 713426,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB081"
-  },
-  {
-   "codigo": "AB081",
-   "gore": "Gobierno Regional Metropolitano de Santiago",
-   "region": "Metropolitana de Santiago",
-   "nombre": "Jose Agustin Olavarria Rodriguez",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1055713,
-   "liquida": 713426,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB081"
-  },
-  {
-   "codigo": "AB081",
-   "gore": "Gobierno Regional Metropolitano de Santiago",
-   "region": "Metropolitana de Santiago",
-   "nombre": "Jose Emilio Edwards Gandarillas",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1055713,
-   "liquida": 713426,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB081"
-  },
-  {
-   "codigo": "AB081",
-   "gore": "Gobierno Regional Metropolitano de Santiago",
-   "region": "Metropolitana de Santiago",
-   "nombre": "José Edwards Gandarillas",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2098227,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB081"
-  },
-  {
-   "codigo": "AB081",
-   "gore": "Gobierno Regional Metropolitano de Santiago",
-   "region": "Metropolitana de Santiago",
-   "nombre": "José Olavarría Rodríguez",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1884232,
-   "liquida": 1845201,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB081"
-  },
-  {
-   "codigo": "AB081",
-   "gore": "Gobierno Regional Metropolitano de Santiago",
-   "region": "Metropolitana de Santiago",
    "nombre": "José Pablo Soto Madrid",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -5942,48 +2694,6 @@
    "codigo": "AB081",
    "gore": "Gobierno Regional Metropolitano de Santiago",
    "region": "Metropolitana de Santiago",
-   "nombre": "Karina Andrea Ramos Zapata",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1055713,
-   "liquida": 713426,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB081"
-  },
-  {
-   "codigo": "AB081",
-   "gore": "Gobierno Regional Metropolitano de Santiago",
-   "region": "Metropolitana de Santiago",
-   "nombre": "Karina Ramos Zapata",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2098227,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB081"
-  },
-  {
-   "codigo": "AB081",
-   "gore": "Gobierno Regional Metropolitano de Santiago",
-   "region": "Metropolitana de Santiago",
-   "nombre": "Leonardo Jofré Ríos",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2132096,
-   "liquida": 2077461,
-   "periodo": [
-    2024,
-    11
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB081"
-  },
-  {
-   "codigo": "AB081",
-   "gore": "Gobierno Regional Metropolitano de Santiago",
-   "region": "Metropolitana de Santiago",
    "nombre": "Leslie Susana Venegas Venegas",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -5998,48 +2708,6 @@
    "codigo": "AB081",
    "gore": "Gobierno Regional Metropolitano de Santiago",
    "region": "Metropolitana de Santiago",
-   "nombre": "Manuel Jose Monckeberg Diaz",
-   "cargo": "Consejero(a) regional",
-   "bruta": 785997,
-   "liquida": 449527,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB081"
-  },
-  {
-   "codigo": "AB081",
-   "gore": "Gobierno Regional Metropolitano de Santiago",
-   "region": "Metropolitana de Santiago",
-   "nombre": "Manuel Monckeberg Díaz",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2098227,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB081"
-  },
-  {
-   "codigo": "AB081",
-   "gore": "Gobierno Regional Metropolitano de Santiago",
-   "region": "Metropolitana de Santiago",
-   "nombre": "Marcela Zbinden Pereira",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2132096,
-   "liquida": 2077461,
-   "periodo": [
-    2024,
-    11
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB081"
-  },
-  {
-   "codigo": "AB081",
-   "gore": "Gobierno Regional Metropolitano de Santiago",
-   "region": "Metropolitana de Santiago",
    "nombre": "Marcelo Antonio Zunino Poblete",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -6047,20 +2715,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB081"
-  },
-  {
-   "codigo": "AB081",
-   "gore": "Gobierno Regional Metropolitano de Santiago",
-   "region": "Metropolitana de Santiago",
-   "nombre": "Marcelo Zunino Poblete",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2098227,
-   "periodo": [
-    2024,
-    12
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB081"
   },
@@ -6110,76 +2764,6 @@
    "codigo": "AB081",
    "gore": "Gobierno Regional Metropolitano de Santiago",
    "region": "Metropolitana de Santiago",
-   "nombre": "María Olea Rodríguez",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2132096,
-   "liquida": 2077461,
-   "periodo": [
-    2024,
-    11
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB081"
-  },
-  {
-   "codigo": "AB081",
-   "gore": "Gobierno Regional Metropolitano de Santiago",
-   "region": "Metropolitana de Santiago",
-   "nombre": "María Ponti Rissetti",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2098227,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB081"
-  },
-  {
-   "codigo": "AB081",
-   "gore": "Gobierno Regional Metropolitano de Santiago",
-   "region": "Metropolitana de Santiago",
-   "nombre": "María Puelma Alfaro",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2098227,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB081"
-  },
-  {
-   "codigo": "AB081",
-   "gore": "Gobierno Regional Metropolitano de Santiago",
-   "region": "Metropolitana de Santiago",
-   "nombre": "Mauricio Moran Avendaño",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2132096,
-   "liquida": 2077461,
-   "periodo": [
-    2024,
-    11
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB081"
-  },
-  {
-   "codigo": "AB081",
-   "gore": "Gobierno Regional Metropolitano de Santiago",
-   "region": "Metropolitana de Santiago",
-   "nombre": "Nadia Ávalos Olmo",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2132096,
-   "liquida": 2077461,
-   "periodo": [
-    2024,
-    11
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB081"
-  },
-  {
-   "codigo": "AB081",
-   "gore": "Gobierno Regional Metropolitano de Santiago",
-   "region": "Metropolitana de Santiago",
    "nombre": "Nebbia Paulina del Carmen Otárola León",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -6222,62 +2806,6 @@
    "codigo": "AB081",
    "gore": "Gobierno Regional Metropolitano de Santiago",
    "region": "Metropolitana de Santiago",
-   "nombre": "Noemí Martínez Díaz",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2132096,
-   "liquida": 2077461,
-   "periodo": [
-    2024,
-    11
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB081"
-  },
-  {
-   "codigo": "AB081",
-   "gore": "Gobierno Regional Metropolitano de Santiago",
-   "region": "Metropolitana de Santiago",
-   "nombre": "Paola Chávez Madrid",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2132096,
-   "liquida": 2077461,
-   "periodo": [
-    2024,
-    11
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB081"
-  },
-  {
-   "codigo": "AB081",
-   "gore": "Gobierno Regional Metropolitano de Santiago",
-   "region": "Metropolitana de Santiago",
-   "nombre": "Paz Gajardo Daneri",
-   "cargo": "Consejero(a) regional",
-   "bruta": 719243,
-   "liquida": 719243,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB081"
-  },
-  {
-   "codigo": "AB081",
-   "gore": "Gobierno Regional Metropolitano de Santiago",
-   "region": "Metropolitana de Santiago",
-   "nombre": "Pedro Bolados Correa",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2132096,
-   "liquida": 2077461,
-   "periodo": [
-    2024,
-    11
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB081"
-  },
-  {
-   "codigo": "AB081",
-   "gore": "Gobierno Regional Metropolitano de Santiago",
-   "region": "Metropolitana de Santiago",
    "nombre": "Pedro Pablo Herreros Bejares",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -6299,20 +2827,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB081"
-  },
-  {
-   "codigo": "AB081",
-   "gore": "Gobierno Regional Metropolitano de Santiago",
-   "region": "Metropolitana de Santiago",
-   "nombre": "Romina Montenegro Díaz",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2132096,
-   "liquida": 2077461,
-   "periodo": [
-    2024,
-    11
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB081"
   },
@@ -6348,48 +2862,6 @@
    "codigo": "AB081",
    "gore": "Gobierno Regional Metropolitano de Santiago",
    "region": "Metropolitana de Santiago",
-   "nombre": "Sergio Cordova Cordova",
-   "cargo": "Consejero(a) regional",
-   "bruta": 449527,
-   "liquida": 449527,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB081"
-  },
-  {
-   "codigo": "AB081",
-   "gore": "Gobierno Regional Metropolitano de Santiago",
-   "region": "Metropolitana de Santiago",
-   "nombre": "Sofia Valenzuela Delpiano",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2132096,
-   "liquida": 2077461,
-   "periodo": [
-    2024,
-    11
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB081"
-  },
-  {
-   "codigo": "AB081",
-   "gore": "Gobierno Regional Metropolitano de Santiago",
-   "region": "Metropolitana de Santiago",
-   "nombre": "Sofía Muñoz Garay",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2132096,
-   "liquida": 2077461,
-   "periodo": [
-    2024,
-    11
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB081"
-  },
-  {
-   "codigo": "AB081",
-   "gore": "Gobierno Regional Metropolitano de Santiago",
-   "region": "Metropolitana de Santiago",
    "nombre": "Sonja del Río Becker",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -6411,20 +2883,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB081"
-  },
-  {
-   "codigo": "AB081",
-   "gore": "Gobierno Regional Metropolitano de Santiago",
-   "region": "Metropolitana de Santiago",
-   "nombre": "Valeria Ortega Contreras",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2098227,
-   "periodo": [
-    2024,
-    12
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB081"
   },
@@ -6460,20 +2918,6 @@
    "codigo": "AB081",
    "gore": "Gobierno Regional Metropolitano de Santiago",
    "region": "Metropolitana de Santiago",
-   "nombre": "Ximena Peralta Fierro",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2098227,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB081"
-  },
-  {
-   "codigo": "AB081",
-   "gore": "Gobierno Regional Metropolitano de Santiago",
-   "region": "Metropolitana de Santiago",
    "nombre": "Álvaro Bellolio Avaria",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -6483,20 +2927,6 @@
     10
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB081"
-  },
-  {
-   "codigo": "AB082",
-   "gore": "Gobierno Regional de OHiggins",
-   "region": "OHiggins",
-   "nombre": "Alex Ramirez Ortiz",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2058976,
-   "liquida": 2006777,
-   "periodo": [
-    2024,
-    2
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB082"
   },
   {
    "codigo": "AB082",
@@ -6516,20 +2946,6 @@
    "codigo": "AB082",
    "gore": "Gobierno Regional de OHiggins",
    "region": "OHiggins",
-   "nombre": "Ana Luz González Palma",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2129952,
-   "liquida": 1575022,
-   "periodo": [
-    2024,
-    11
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB082"
-  },
-  {
-   "codigo": "AB082",
-   "gore": "Gobierno Regional de OHiggins",
-   "region": "OHiggins",
    "nombre": "Claudio Alberto Schmincke Martínez",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -6537,20 +2953,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB082"
-  },
-  {
-   "codigo": "AB082",
-   "gore": "Gobierno Regional de OHiggins",
-   "region": "OHiggins",
-   "nombre": "Cristina Marchant Salinas",
-   "cargo": "Consejero(a) regional",
-   "bruta": 876577,
-   "liquida": 539432,
-   "periodo": [
-    2025,
-    1
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB082"
   },
@@ -6586,62 +2988,6 @@
    "codigo": "AB082",
    "gore": "Gobierno Regional de OHiggins",
    "region": "OHiggins",
-   "nombre": "Eugenio Bauer Jouanne",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2058976,
-   "liquida": 2006777,
-   "periodo": [
-    2024,
-    2
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB082"
-  },
-  {
-   "codigo": "AB082",
-   "gore": "Gobierno Regional de OHiggins",
-   "region": "OHiggins",
-   "nombre": "Eugenio Francisco Bauer Jouanne",
-   "cargo": "Consejero(a) regional",
-   "bruta": 606861,
-   "liquida": 304077,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB082"
-  },
-  {
-   "codigo": "AB082",
-   "gore": "Gobierno Regional de OHiggins",
-   "region": "OHiggins",
-   "nombre": "Evelyn Margarita Echage Pavez",
-   "cargo": "Consejero(a) regional",
-   "bruta": 539432,
-   "liquida": 573793,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB082"
-  },
-  {
-   "codigo": "AB082",
-   "gore": "Gobierno Regional de OHiggins",
-   "region": "OHiggins",
-   "nombre": "Gerardo Contreras Jorquera",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2058976,
-   "liquida": 2006777,
-   "periodo": [
-    2024,
-    2
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB082"
-  },
-  {
-   "codigo": "AB082",
-   "gore": "Gobierno Regional de OHiggins",
-   "region": "OHiggins",
    "nombre": "Gerardo Esteban Contreras Jorquera",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -6670,20 +3016,6 @@
    "codigo": "AB082",
    "gore": "Gobierno Regional de OHiggins",
    "region": "OHiggins",
-   "nombre": "Germán Arenas Sáez",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2058976,
-   "liquida": 2006777,
-   "periodo": [
-    2024,
-    2
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB082"
-  },
-  {
-   "codigo": "AB082",
-   "gore": "Gobierno Regional de OHiggins",
-   "region": "OHiggins",
    "nombre": "Jacqueline Andrea Jorquera Reinoso",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -6698,20 +3030,6 @@
    "codigo": "AB082",
    "gore": "Gobierno Regional de OHiggins",
    "region": "OHiggins",
-   "nombre": "Jacqueline Jorquera Reinoso",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2058976,
-   "liquida": 2006777,
-   "periodo": [
-    2024,
-    2
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB082"
-  },
-  {
-   "codigo": "AB082",
-   "gore": "Gobierno Regional de OHiggins",
-   "region": "OHiggins",
    "nombre": "Jorge Fabian Vargas González",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -6719,20 +3037,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB082"
-  },
-  {
-   "codigo": "AB082",
-   "gore": "Gobierno Regional de OHiggins",
-   "region": "OHiggins",
-   "nombre": "Jorge Vargas González",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2058976,
-   "liquida": 2006777,
-   "periodo": [
-    2024,
-    2
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB082"
   },
@@ -6768,48 +3072,6 @@
    "codigo": "AB082",
    "gore": "Gobierno Regional de OHiggins",
    "region": "OHiggins",
-   "nombre": "Lenin Arroyo Vega",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2129952,
-   "liquida": 1476127,
-   "periodo": [
-    2024,
-    11
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB082"
-  },
-  {
-   "codigo": "AB082",
-   "gore": "Gobierno Regional de OHiggins",
-   "region": "OHiggins",
-   "nombre": "Liva Emilene Rojas Maldonado",
-   "cargo": "Consejero(a) regional",
-   "bruta": 539432,
-   "liquida": 573793,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB082"
-  },
-  {
-   "codigo": "AB082",
-   "gore": "Gobierno Regional de OHiggins",
-   "region": "OHiggins",
-   "nombre": "Liva Rojas Maldonado",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2058976,
-   "liquida": 2006777,
-   "periodo": [
-    2024,
-    2
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB082"
-  },
-  {
-   "codigo": "AB082",
-   "gore": "Gobierno Regional de OHiggins",
-   "region": "OHiggins",
    "nombre": "Lucía Angélica Muñoz Sandoval",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -6817,34 +3079,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB082"
-  },
-  {
-   "codigo": "AB082",
-   "gore": "Gobierno Regional de OHiggins",
-   "region": "OHiggins",
-   "nombre": "Luis Gonzalo Silva Sánchez",
-   "cargo": "Consejero(a) regional",
-   "bruta": 269716,
-   "liquida": 304077,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB082"
-  },
-  {
-   "codigo": "AB082",
-   "gore": "Gobierno Regional de OHiggins",
-   "region": "OHiggins",
-   "nombre": "Luis Silva Sánchez",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2058976,
-   "liquida": 2006777,
-   "periodo": [
-    2024,
-    2
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB082"
   },
@@ -6866,20 +3100,6 @@
    "codigo": "AB082",
    "gore": "Gobierno Regional de OHiggins",
    "region": "OHiggins",
-   "nombre": "Mario Gálvez Palma",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2129952,
-   "liquida": 1575022,
-   "periodo": [
-    2024,
-    11
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB082"
-  },
-  {
-   "codigo": "AB082",
-   "gore": "Gobierno Regional de OHiggins",
-   "region": "OHiggins",
    "nombre": "María Margarita Henríquez González",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -6887,20 +3107,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB082"
-  },
-  {
-   "codigo": "AB082",
-   "gore": "Gobierno Regional de OHiggins",
-   "region": "OHiggins",
-   "nombre": "Mauricio Donoso Pavez",
-   "cargo": "Consejero(a) regional",
-   "bruta": 539432,
-   "liquida": 539432,
-   "periodo": [
-    2025,
-    1
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB082"
   },
@@ -6922,20 +3128,6 @@
    "codigo": "AB082",
    "gore": "Gobierno Regional de OHiggins",
    "region": "OHiggins",
-   "nombre": "Mauricio Valderrama Alvarez",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2058976,
-   "liquida": 2006777,
-   "periodo": [
-    2024,
-    2
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB082"
-  },
-  {
-   "codigo": "AB082",
-   "gore": "Gobierno Regional de OHiggins",
-   "region": "OHiggins",
    "nombre": "Miguel Ángel Riveros Landaeta",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -6950,48 +3142,6 @@
    "codigo": "AB082",
    "gore": "Gobierno Regional de OHiggins",
    "region": "OHiggins",
-   "nombre": "Natalia Tobar Morales",
-   "cargo": "Consejero(a) regional",
-   "bruta": 876577,
-   "liquida": 539432,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB082"
-  },
-  {
-   "codigo": "AB082",
-   "gore": "Gobierno Regional de OHiggins",
-   "region": "OHiggins",
-   "nombre": "Paula Andrea Muñoz Carrasco",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2129952,
-   "liquida": 931459,
-   "periodo": [
-    2024,
-    11
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB082"
-  },
-  {
-   "codigo": "AB082",
-   "gore": "Gobierno Regional de OHiggins",
-   "region": "OHiggins",
-   "nombre": "Paula Muñoz Carrasco",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2058976,
-   "liquida": 2006777,
-   "periodo": [
-    2024,
-    2
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB082"
-  },
-  {
-   "codigo": "AB082",
-   "gore": "Gobierno Regional de OHiggins",
-   "region": "OHiggins",
    "nombre": "Pedro Alejandro Hernández Garrido",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -6999,20 +3149,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB082"
-  },
-  {
-   "codigo": "AB082",
-   "gore": "Gobierno Regional de OHiggins",
-   "region": "OHiggins",
-   "nombre": "Pedro Garrido Hernandez",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2058976,
-   "liquida": 2006777,
-   "periodo": [
-    2024,
-    2
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB082"
   },
@@ -7073,48 +3209,6 @@
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB082"
   },
   {
-   "codigo": "AB082",
-   "gore": "Gobierno Regional de OHiggins",
-   "region": "OHiggins",
-   "nombre": "Sebastián Maturana Silva",
-   "cargo": "Consejero(a) regional",
-   "bruta": 539432,
-   "liquida": 573793,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB082"
-  },
-  {
-   "codigo": "AB082",
-   "gore": "Gobierno Regional de OHiggins",
-   "region": "OHiggins",
-   "nombre": "Tamara Monroy Villar",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2129952,
-   "liquida": 1575022,
-   "periodo": [
-    2024,
-    11
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB082"
-  },
-  {
-   "codigo": "AB076",
-   "gore": "Gobierno Regional de Tarapacá",
-   "region": "Tarapacá",
-   "nombre": "Abraham Elias Diaz Mamani",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1465816,
-   "liquida": 1443162,
-   "periodo": [
-    2024,
-    11
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB076"
-  },
-  {
    "codigo": "AB076",
    "gore": "Gobierno Regional de Tarapacá",
    "region": "Tarapacá",
@@ -7132,90 +3226,6 @@
    "codigo": "AB076",
    "gore": "Gobierno Regional de Tarapacá",
    "region": "Tarapacá",
-   "nombre": "Camila Andrea Navarro Pino",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1465816,
-   "liquida": 1443162,
-   "periodo": [
-    2024,
-    11
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB076"
-  },
-  {
-   "codigo": "AB076",
-   "gore": "Gobierno Regional de Tarapacá",
-   "region": "Tarapacá",
-   "nombre": "Carlos Daniel Mancilla Riveros",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2103610,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB076"
-  },
-  {
-   "codigo": "AB076",
-   "gore": "Gobierno Regional de Tarapacá",
-   "region": "Tarapacá",
-   "nombre": "Carlos Victoriano Paillalef Anticoy",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2103610,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB076"
-  },
-  {
-   "codigo": "AB076",
-   "gore": "Gobierno Regional de Tarapacá",
-   "region": "Tarapacá",
-   "nombre": "Claudia del Carmen Hernandez Perez",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2103610,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB076"
-  },
-  {
-   "codigo": "AB076",
-   "gore": "Gobierno Regional de Tarapacá",
-   "region": "Tarapacá",
-   "nombre": "Daniela Cecilia Solari Vega",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2103610,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB076"
-  },
-  {
-   "codigo": "AB076",
-   "gore": "Gobierno Regional de Tarapacá",
-   "region": "Tarapacá",
-   "nombre": "Eduardo Mamani Mamani",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2201120,
-   "liquida": 2150219,
-   "periodo": [
-    2025,
-    6
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB076"
-  },
-  {
-   "codigo": "AB076",
-   "gore": "Gobierno Regional de Tarapacá",
-   "region": "Tarapacá",
    "nombre": "Francisco Lincheo Torrejon",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -7223,48 +3233,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB076"
-  },
-  {
-   "codigo": "AB076",
-   "gore": "Gobierno Regional de Tarapacá",
-   "region": "Tarapacá",
-   "nombre": "Freddy Marccos Araneda Barahona",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2132096,
-   "liquida": 2082791,
-   "periodo": [
-    2024,
-    11
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB076"
-  },
-  {
-   "codigo": "AB076",
-   "gore": "Gobierno Regional de Tarapacá",
-   "region": "Tarapacá",
-   "nombre": "Freddy Marcos Araneda Barahona",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2103610,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB076"
-  },
-  {
-   "codigo": "AB076",
-   "gore": "Gobierno Regional de Tarapacá",
-   "region": "Tarapacá",
-   "nombre": "German Antonio Quiroz Cancino",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1465816,
-   "liquida": 1443162,
-   "periodo": [
-    2024,
-    11
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB076"
   },
@@ -7293,20 +3261,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB076"
-  },
-  {
-   "codigo": "AB076",
-   "gore": "Gobierno Regional de Tarapacá",
-   "region": "Tarapacá",
-   "nombre": "Ivan Eduardo Perez Valencia",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1465816,
-   "liquida": 1172719,
-   "periodo": [
-    2024,
-    11
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB076"
   },
@@ -7370,20 +3324,6 @@
    "codigo": "AB076",
    "gore": "Gobierno Regional de Tarapacá",
    "region": "Tarapacá",
-   "nombre": "Luis Alejandro Castillo Esteban",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2103610,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB076"
-  },
-  {
-   "codigo": "AB076",
-   "gore": "Gobierno Regional de Tarapacá",
-   "region": "Tarapacá",
    "nombre": "Luis Domingo Milla Ramirez",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -7391,20 +3331,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB076"
-  },
-  {
-   "codigo": "AB076",
-   "gore": "Gobierno Regional de Tarapacá",
-   "region": "Tarapacá",
-   "nombre": "Luis Rodolfo Carvajal Veliz",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2103610,
-   "periodo": [
-    2024,
-    12
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB076"
   },
@@ -7468,34 +3394,6 @@
    "codigo": "AB076",
    "gore": "Gobierno Regional de Tarapacá",
    "region": "Tarapacá",
-   "nombre": "Pedro Armando Cisternas Flores",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2103610,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB076"
-  },
-  {
-   "codigo": "AB076",
-   "gore": "Gobierno Regional de Tarapacá",
-   "region": "Tarapacá",
-   "nombre": "Rosita Nerilda Torres Chavez",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2103610,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB076"
-  },
-  {
-   "codigo": "AB076",
-   "gore": "Gobierno Regional de Tarapacá",
-   "region": "Tarapacá",
    "nombre": "Sergio Raul Martiniano Asserella Alvarado",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -7505,132 +3403,6 @@
     10
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB076"
-  },
-  {
-   "codigo": "AB076",
-   "gore": "Gobierno Regional de Tarapacá",
-   "region": "Tarapacá",
-   "nombre": "Solange del Carmen Jimenez Dinamarca",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1465816,
-   "liquida": 1443162,
-   "periodo": [
-    2024,
-    11
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB076"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
-   "nombre": "Abarca Christian Macaya",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2098227,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
-   "nombre": "Arratia Paola Zamorano",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2098227,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
-   "nombre": "Benjamin Figueroa Figueroa",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1258225,
-   "liquida": 1244308,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
-   "nombre": "Bernal Carlos Vegas",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2098227,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
-   "nombre": "Caballero Romy Farías",
-   "cargo": "Consejero(a) regional",
-   "bruta": 897253,
-   "liquida": 897253,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
-   "nombre": "Campaña Marcos Tricallotis",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2098227,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
-   "nombre": "Carlos Vegas Bernal",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1595370,
-   "liquida": 1230822,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
-   "nombre": "Castro Jorge Mora",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 1545305,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
   },
   {
    "codigo": "AB080",
@@ -7643,34 +3415,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
-   "nombre": "Chahuan Roberto Chahuan",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2098227,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
-   "nombre": "Christian Macaya Abarca",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1595370,
-   "liquida": 1230822,
-   "periodo": [
-    2025,
-    1
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
   },
@@ -7692,20 +3436,6 @@
    "codigo": "AB080",
    "gore": "Gobierno Regional de Valparaíso",
    "region": "Valparaíso",
-   "nombre": "Cristian Mella Andaur",
-   "cargo": "Consejero(a) regional",
-   "bruta": 337145,
-   "liquida": 337145,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
    "nombre": "Cristian Pinilla Ibacache",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -7720,34 +3450,6 @@
    "codigo": "AB080",
    "gore": "Gobierno Regional de Valparaíso",
    "region": "Valparaíso",
-   "nombre": "Danitza Catricheo Muñoz",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1595370,
-   "liquida": 1230822,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
-   "nombre": "Darricades Patricio Espinoza",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2952944,
-   "liquida": null,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
    "nombre": "Edith Quiroz Ortiz",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -7755,34 +3457,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
-   "nombre": "Eduardo Leon Lazcano",
-   "cargo": "Consejero(a) regional",
-   "bruta": 337145,
-   "liquida": 337145,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
-   "nombre": "Elizabeth Arevalo Pakarati",
-   "cargo": "Consejero(a) regional",
-   "bruta": 323330,
-   "liquida": 323330,
-   "periodo": [
-    2024,
-    1
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
   },
@@ -7846,34 +3520,6 @@
    "codigo": "AB080",
    "gore": "Gobierno Regional de Valparaíso",
    "region": "Valparaíso",
-   "nombre": "Figueroa Benjamin Figueroa",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1704781,
-   "liquida": 1672929,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
-   "nombre": "Figueroa Ivan Reyes",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2098227,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
    "nombre": "Francisco Haoa Hotus",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -7881,20 +3527,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
-   "nombre": "Gabriel Thoresem Williams",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1258225,
-   "liquida": 1244308,
-   "periodo": [
-    2025,
-    1
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
   },
@@ -7930,104 +3562,6 @@
    "codigo": "AB080",
    "gore": "Gobierno Regional de Valparaíso",
    "region": "Valparaíso",
-   "nombre": "Henríquez Manuel Guerrero",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1704781,
-   "liquida": 1672929,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
-   "nombre": "Herrera Maria Rodriguez",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2098227,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
-   "nombre": "Hugo Diaz Tapia",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1595370,
-   "liquida": 1230822,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
-   "nombre": "Ivan Reyes Figueroa",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1595370,
-   "liquida": 1230822,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
-   "nombre": "Ivan Soto Munizaga",
-   "cargo": "Consejero(a) regional",
-   "bruta": 337145,
-   "liquida": 337145,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
-   "nombre": "Jara Valeska Jorquera",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2098227,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
-   "nombre": "Javier Alamos Manriquez",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1258225,
-   "liquida": 1244308,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
    "nombre": "Javier Venegas Muñoz",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -8035,104 +3569,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
-   "nombre": "Jimmy Gonzalez Olivares",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1258225,
-   "liquida": 1244308,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
-   "nombre": "Jofré Luis García",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1704781,
-   "liquida": 1672929,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
-   "nombre": "John Byrne Pope",
-   "cargo": "Consejero(a) regional",
-   "bruta": 337145,
-   "liquida": 337145,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
-   "nombre": "Jorge Mora Castro",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2043997,
-   "liquida": 676790,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
-   "nombre": "Jose Aliaga Cruz",
-   "cargo": "Consejero(a) regional",
-   "bruta": 323330,
-   "liquida": 323330,
-   "periodo": [
-    2024,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
-   "nombre": "Jose Lana Quiñones",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1595370,
-   "liquida": 1230822,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
-   "nombre": "Jose Lanas Quiñones",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2132096,
-   "liquida": 2077461,
-   "periodo": [
-    2024,
-    11
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
   },
@@ -8168,104 +3604,6 @@
    "codigo": "AB080",
    "gore": "Gobierno Regional de Valparaíso",
    "region": "Valparaíso",
-   "nombre": "Laura Acosta Vergara",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1595370,
-   "liquida": 1230822,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
-   "nombre": "Luis García Jofré",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1258225,
-   "liquida": 1244308,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
-   "nombre": "Manriquez Javier Alamos",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1704781,
-   "liquida": 1672929,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
-   "nombre": "Manriquez María Tassara",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1704781,
-   "liquida": 1672929,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
-   "nombre": "Manuel Guerrero Henríquez",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1258225,
-   "liquida": 1244308,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
-   "nombre": "Manuel Millones Chirino",
-   "cargo": "Consejero(a) regional",
-   "bruta": 337145,
-   "liquida": 337145,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
-   "nombre": "Manuel Murillo Calderon",
-   "cargo": "Consejero(a) regional",
-   "bruta": 337145,
-   "liquida": 337145,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
    "nombre": "Marcela Varas Fuentes",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -8280,34 +3618,6 @@
    "codigo": "AB080",
    "gore": "Gobierno Regional de Valparaíso",
    "region": "Valparaíso",
-   "nombre": "Marcos Tricallotis Campaña",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1595370,
-   "liquida": 1230822,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
-   "nombre": "Maria Herrera Silva",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1258225,
-   "liquida": 1244308,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
    "nombre": "Maria Rodriguez Herrera",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -8315,20 +3625,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
-   "nombre": "Maria Victoria Rodriguez Herrera",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2132096,
-   "liquida": 2077461,
-   "periodo": [
-    2024,
-    11
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
   },
@@ -8364,20 +3660,6 @@
    "codigo": "AB080",
    "gore": "Gobierno Regional de Valparaíso",
    "region": "Valparaíso",
-   "nombre": "María Tassara Manriquez",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1258225,
-   "liquida": 1244308,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
    "nombre": "Mauricio López Castillo",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -8392,62 +3674,6 @@
    "codigo": "AB080",
    "gore": "Gobierno Regional de Valparaíso",
    "region": "Valparaíso",
-   "nombre": "Montenegro Paula Rosso",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1704781,
-   "liquida": 1672929,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
-   "nombre": "Muñoz Danitza Catricheo",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2098227,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
-   "nombre": "Nataly Campusano Diaz",
-   "cargo": "Consejero(a) regional",
-   "bruta": 337145,
-   "liquida": 337145,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
-   "nombre": "Olivares Jimmy Gonzalez",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2098227,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
    "nombre": "Omar Valdivia Alvarez",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -8455,20 +3681,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
-   "nombre": "Ortiz Edith Quiroz",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2098227,
-   "periodo": [
-    2024,
-    12
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
   },
@@ -8504,20 +3716,6 @@
    "codigo": "AB080",
    "gore": "Gobierno Regional de Valparaíso",
    "region": "Valparaíso",
-   "nombre": "Patricio Espinoza Darricades",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1595370,
-   "liquida": 1230822,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
    "nombre": "Paula Rosso Montenegro",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -8539,90 +3737,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
-   "nombre": "Pedro Fati Tepano",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1595370,
-   "liquida": 1230822,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
-   "nombre": "Percy Marín Vera",
-   "cargo": "Consejero(a) regional",
-   "bruta": 337145,
-   "liquida": 337145,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
-   "nombre": "Pont Sabrina Tuki",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2098227,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
-   "nombre": "Pope John Byrne",
-   "cargo": "Consejero(a) regional",
-   "bruta": 222314,
-   "liquida": 213422,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
-   "nombre": "Quiñones Jose Lana",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2098227,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
-   "nombre": "Roberto Chahuan Chahuan",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1595370,
-   "liquida": 1230822,
-   "periodo": [
-    2025,
-    1
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
   },
@@ -8658,34 +3772,6 @@
    "codigo": "AB080",
    "gore": "Gobierno Regional de Valparaíso",
    "region": "Valparaíso",
-   "nombre": "Rossi Tania Valenzuela",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2098227,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
-   "nombre": "Roy Crichton Orellana",
-   "cargo": "Consejero(a) regional",
-   "bruta": 337145,
-   "liquida": 337145,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
    "nombre": "Sabrina Tuki Pont",
    "cargo": "Consejero(a) regional",
    "bruta": 2308832,
@@ -8693,62 +3779,6 @@
    "periodo": [
     2026,
     10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
-   "nombre": "Sebastian Balbontin Bustamante",
-   "cargo": "Consejero(a) regional",
-   "bruta": 323330,
-   "liquida": 323330,
-   "periodo": [
-    2024,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
-   "nombre": "Sebastian Farfan Salinas",
-   "cargo": "Consejero(a) regional",
-   "bruta": 337145,
-   "liquida": 337145,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
-   "nombre": "Severina de Gracia de Sanchez",
-   "cargo": "Consejero(a) regional",
-   "bruta": 323330,
-   "liquida": 323330,
-   "periodo": [
-    2024,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
-   "nombre": "Silva Maria Herrera",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1704781,
-   "liquida": 1672929,
-   "periodo": [
-    2024,
-    12
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
   },
@@ -8767,272 +3797,6 @@
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
   },
   {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
-   "nombre": "Tapia Hugo Diaz",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2098227,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
-   "nombre": "Tepano Pedro Fati",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2375722,
-   "liquida": null,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
-   "nombre": "Valeska Jorquera Jara",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1595370,
-   "liquida": 1230822,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
-   "nombre": "Vergara Laura Acosta",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2153408,
-   "liquida": 2098227,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB080",
-   "gore": "Gobierno Regional de Valparaíso",
-   "region": "Valparaíso",
-   "nombre": "Williams Gabriel Thoresem",
-   "cargo": "Consejero(a) regional",
-   "bruta": 1704781,
-   "liquida": 1672929,
-   "periodo": [
-    2024,
-    12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB080"
-  },
-  {
-   "codigo": "AB098",
-   "gore": "Gobierno Regional de Ñuble",
-   "region": "Ñuble",
-   "nombre": "Alberto Jarpa Leiva",
-   "cargo": "Consejero(a) regional",
-   "bruta": 561886,
-   "liquida": null,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB098"
-  },
-  {
-   "codigo": "AB098",
-   "gore": "Gobierno Regional de Ñuble",
-   "region": "Ñuble",
-   "nombre": "Antonio Prado Betanzo",
-   "cargo": "Consejero(a) regional",
-   "bruta": 561886,
-   "liquida": null,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB098"
-  },
-  {
-   "codigo": "AB098",
-   "gore": "Gobierno Regional de Ñuble",
-   "region": "Ñuble",
-   "nombre": "Arnoldo Jimenez Venegas",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2308832,
-   "liquida": 2249668,
-   "periodo": [
-    2026,
-    10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB098"
-  },
-  {
-   "codigo": "AB098",
-   "gore": "Gobierno Regional de Ñuble",
-   "region": "Ñuble",
-   "nombre": "Bárbara Hennig Godoy",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2308832,
-   "liquida": 2249668,
-   "periodo": [
-    2026,
-    10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB098"
-  },
-  {
-   "codigo": "AB098",
-   "gore": "Gobierno Regional de Ñuble",
-   "region": "Ñuble",
-   "nombre": "Carlos Chandía Bravo",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2308832,
-   "liquida": 2249668,
-   "periodo": [
-    2026,
-    10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB098"
-  },
-  {
-   "codigo": "AB098",
-   "gore": "Gobierno Regional de Ñuble",
-   "region": "Ñuble",
-   "nombre": "Carlos Garrido Carcamo",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2308832,
-   "liquida": 2249668,
-   "periodo": [
-    2026,
-    10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB098"
-  },
-  {
-   "codigo": "AB098",
-   "gore": "Gobierno Regional de Ñuble",
-   "region": "Ñuble",
-   "nombre": "Carolina Gomez Caceres",
-   "cargo": "Consejero(a) regional",
-   "bruta": 561886,
-   "liquida": null,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB098"
-  },
-  {
-   "codigo": "AB098",
-   "gore": "Gobierno Regional de Ñuble",
-   "region": "Ñuble",
-   "nombre": "Christofer Casanova González",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2308832,
-   "liquida": 2249668,
-   "periodo": [
-    2026,
-    10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB098"
-  },
-  {
-   "codigo": "AB098",
-   "gore": "Gobierno Regional de Ñuble",
-   "region": "Ñuble",
-   "nombre": "Cristian Quilodran Parra",
-   "cargo": "Consejero(a) regional",
-   "bruta": 561886,
-   "liquida": null,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB098"
-  },
-  {
-   "codigo": "AB098",
-   "gore": "Gobierno Regional de Ñuble",
-   "region": "Ñuble",
-   "nombre": "Dalibor Franulic Muñoz",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2308832,
-   "liquida": 2249668,
-   "periodo": [
-    2026,
-    10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB098"
-  },
-  {
-   "codigo": "AB098",
-   "gore": "Gobierno Regional de Ñuble",
-   "region": "Ñuble",
-   "nombre": "Daniela Guzmán Yévenes",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2308832,
-   "liquida": 2249668,
-   "periodo": [
-    2026,
-    10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB098"
-  },
-  {
-   "codigo": "AB098",
-   "gore": "Gobierno Regional de Ñuble",
-   "region": "Ñuble",
-   "nombre": "Geraldine Aravena Godoy",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2308832,
-   "liquida": 2249668,
-   "periodo": [
-    2026,
-    10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB098"
-  },
-  {
-   "codigo": "AB098",
-   "gore": "Gobierno Regional de Ñuble",
-   "region": "Ñuble",
-   "nombre": "Iter Stuardo Malverde",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2308832,
-   "liquida": 2219968,
-   "periodo": [
-    2026,
-    10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB098"
-  },
-  {
-   "codigo": "AB098",
-   "gore": "Gobierno Regional de Ñuble",
-   "region": "Ñuble",
-   "nombre": "Javier Avila Parada",
-   "cargo": "Consejero(a) regional",
-   "bruta": 337145,
-   "liquida": null,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB098"
-  },
-  {
    "codigo": "AB098",
    "gore": "Gobierno Regional de Ñuble",
    "region": "Ñuble",
@@ -9043,202 +3807,6 @@
    "periodo": [
     2026,
     12
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB098"
-  },
-  {
-   "codigo": "AB098",
-   "gore": "Gobierno Regional de Ñuble",
-   "region": "Ñuble",
-   "nombre": "John Polanco Espinoza",
-   "cargo": "Consejero(a) regional",
-   "bruta": 561886,
-   "liquida": null,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB098"
-  },
-  {
-   "codigo": "AB098",
-   "gore": "Gobierno Regional de Ñuble",
-   "region": "Ñuble",
-   "nombre": "Juan Riquelme Venegas",
-   "cargo": "Consejero(a) regional",
-   "bruta": 561886,
-   "liquida": null,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB098"
-  },
-  {
-   "codigo": "AB098",
-   "gore": "Gobierno Regional de Ñuble",
-   "region": "Ñuble",
-   "nombre": "Laura Pozo Monar",
-   "cargo": "Consejero(a) regional",
-   "bruta": 561886,
-   "liquida": null,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB098"
-  },
-  {
-   "codigo": "AB098",
-   "gore": "Gobierno Regional de Ñuble",
-   "region": "Ñuble",
-   "nombre": "Lorena Jardua Campos",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2308832,
-   "liquida": 2249668,
-   "periodo": [
-    2026,
-    10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB098"
-  },
-  {
-   "codigo": "AB098",
-   "gore": "Gobierno Regional de Ñuble",
-   "region": "Ñuble",
-   "nombre": "Lorena Vera Arriagada",
-   "cargo": "Consejero(a) regional",
-   "bruta": 561886,
-   "liquida": null,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB098"
-  },
-  {
-   "codigo": "AB098",
-   "gore": "Gobierno Regional de Ñuble",
-   "region": "Ñuble",
-   "nombre": "Marcelo Cifuentes Cifuentes",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2308832,
-   "liquida": 2249668,
-   "periodo": [
-    2026,
-    10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB098"
-  },
-  {
-   "codigo": "AB098",
-   "gore": "Gobierno Regional de Ñuble",
-   "region": "Ñuble",
-   "nombre": "Mario Urra Zambrano",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2308832,
-   "liquida": 2249668,
-   "periodo": [
-    2026,
-    10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB098"
-  },
-  {
-   "codigo": "AB098",
-   "gore": "Gobierno Regional de Ñuble",
-   "region": "Ñuble",
-   "nombre": "María Acuña Olivera",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2308832,
-   "liquida": 2249668,
-   "periodo": [
-    2026,
-    10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB098"
-  },
-  {
-   "codigo": "AB098",
-   "gore": "Gobierno Regional de Ñuble",
-   "region": "Ñuble",
-   "nombre": "Pablo Jiménez Acuña",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2308832,
-   "liquida": 2249668,
-   "periodo": [
-    2026,
-    10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB098"
-  },
-  {
-   "codigo": "AB098",
-   "gore": "Gobierno Regional de Ñuble",
-   "region": "Ñuble",
-   "nombre": "Patricia Vera Lillo",
-   "cargo": "Consejero(a) regional",
-   "bruta": 561886,
-   "liquida": null,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB098"
-  },
-  {
-   "codigo": "AB098",
-   "gore": "Gobierno Regional de Ñuble",
-   "region": "Ñuble",
-   "nombre": "Rodrigo Dinamarca Muñoz",
-   "cargo": "Consejero(a) regional",
-   "bruta": 561886,
-   "liquida": null,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB098"
-  },
-  {
-   "codigo": "AB098",
-   "gore": "Gobierno Regional de Ñuble",
-   "region": "Ñuble",
-   "nombre": "Sergio Inostroza Espinoza",
-   "cargo": "Consejero(a) regional",
-   "bruta": 561886,
-   "liquida": null,
-   "periodo": [
-    2025,
-    1
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB098"
-  },
-  {
-   "codigo": "AB098",
-   "gore": "Gobierno Regional de Ñuble",
-   "region": "Ñuble",
-   "nombre": "Sergio Ruiz Aedo",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2308832,
-   "liquida": 2249668,
-   "periodo": [
-    2026,
-    10
-   ],
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB098"
-  },
-  {
-   "codigo": "AB098",
-   "gore": "Gobierno Regional de Ñuble",
-   "region": "Ñuble",
-   "nombre": "Wilson Ponce Hernández",
-   "cargo": "Consejero(a) regional",
-   "bruta": 2308832,
-   "liquida": 2029263,
-   "periodo": [
-    2026,
-    10
    ],
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB098"
   }

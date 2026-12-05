@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05T01:28:00+00:00",
+ "generado": "2026-12-05T01:34:28+00:00",
  "fuente": "https://opendata.portaltransparencia.cl/dataset/transparencia-activa-publicada-en-el-portal",
  "total_comunas": 345,
  "alcaldes": [
@@ -16,6 +16,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU166"
   },
   {
@@ -31,6 +32,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU171"
   },
   {
@@ -46,6 +48,7 @@
     9
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU189"
   },
   {
@@ -61,6 +64,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU310"
   },
   {
@@ -76,6 +80,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU314"
   },
   {
@@ -91,22 +96,8 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU322"
-  },
-  {
-   "codigo": "MU012",
-   "comuna": "Arica",
-   "region": "Arica y Parinacota",
-   "nombre": "Orlando Severo Vargas Pizarro",
-   "cargo": "Alcalde",
-   "bruta": 9968406,
-   "liquida": 8144506,
-   "periodo": [
-    2025,
-    7
-   ],
-   "grado": "3",
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU012"
   },
   {
    "codigo": "MU024",
@@ -121,6 +112,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU024"
   },
   {
@@ -135,6 +127,7 @@
     2026,
     10
    ],
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU098"
   },
   {
@@ -150,6 +143,7 @@
     10
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU244"
   },
   {
@@ -165,6 +159,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU004"
   },
   {
@@ -180,6 +175,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU021"
   },
   {
@@ -195,6 +191,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU038"
   },
   {
@@ -210,6 +207,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU080"
   },
   {
@@ -225,6 +223,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU092"
   },
   {
@@ -240,6 +239,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU108"
   },
   {
@@ -255,6 +255,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU318"
   },
   {
@@ -269,6 +270,7 @@
     2026,
     10
    ],
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU331"
   },
   {
@@ -284,6 +286,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU013"
   },
   {
@@ -299,6 +302,7 @@
     10
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU041"
   },
   {
@@ -314,6 +318,7 @@
     10
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU047"
   },
   {
@@ -329,6 +334,7 @@
     10
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU050"
   },
   {
@@ -344,6 +350,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU070"
   },
   {
@@ -359,6 +366,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU101"
   },
   {
@@ -374,6 +382,7 @@
     10
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU129"
   },
   {
@@ -389,6 +398,7 @@
     10
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU187"
   },
   {
@@ -404,6 +414,7 @@
     10
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU273"
   },
   {
@@ -419,6 +430,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU326"
   },
   {
@@ -434,6 +446,7 @@
     9
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU003"
   },
   {
@@ -449,6 +462,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU010"
   },
   {
@@ -464,6 +478,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU011"
   },
   {
@@ -479,6 +494,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU027"
   },
   {
@@ -494,6 +510,7 @@
     10
    ],
    "grado": "3",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU040"
   },
   {
@@ -509,6 +526,7 @@
     9
    ],
    "grado": "1",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU061"
   },
   {
@@ -524,6 +542,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU068"
   },
   {
@@ -539,6 +558,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU075"
   },
   {
@@ -554,6 +574,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU090"
   },
   {
@@ -569,6 +590,7 @@
     10
    ],
    "grado": "3",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU105"
   },
   {
@@ -584,6 +606,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU106"
   },
   {
@@ -599,6 +622,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU131"
   },
   {
@@ -614,6 +638,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU137"
   },
   {
@@ -629,6 +654,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU151"
   },
   {
@@ -644,6 +670,7 @@
     10
    ],
    "grado": "2",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU153"
   },
   {
@@ -659,6 +686,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU177"
   },
   {
@@ -674,6 +702,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU178"
   },
   {
@@ -689,6 +718,7 @@
     10
    ],
    "grado": "6 E.M.R.",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU249"
   },
   {
@@ -704,6 +734,7 @@
     10
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU251"
   },
   {
@@ -719,6 +750,7 @@
     10
    ],
    "grado": "3",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU299"
   },
   {
@@ -733,6 +765,7 @@
     2026,
     10
    ],
+   "revisar": true,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU302"
   },
   {
@@ -748,6 +781,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU306"
   },
   {
@@ -763,6 +797,7 @@
     10
    ],
    "grado": "2",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU313"
   },
   {
@@ -778,6 +813,7 @@
     10
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU321"
   },
   {
@@ -793,6 +829,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU324"
   },
   {
@@ -808,6 +845,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU329"
   },
   {
@@ -823,6 +861,7 @@
     10
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU343"
   },
   {
@@ -838,6 +877,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU007"
   },
   {
@@ -852,6 +892,7 @@
     2026,
     10
    ],
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU026"
   },
   {
@@ -867,6 +908,7 @@
     10
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU060"
   },
   {
@@ -882,6 +924,7 @@
     10
    ],
    "grado": "2",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU067"
   },
   {
@@ -897,6 +940,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU110"
   },
   {
@@ -912,6 +956,7 @@
     10
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU122"
   },
   {
@@ -926,6 +971,7 @@
     2026,
     10
    ],
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU126"
   },
   {
@@ -940,6 +986,7 @@
     2026,
     10
    ],
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU157"
   },
   {
@@ -955,6 +1002,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU175"
   },
   {
@@ -970,6 +1018,7 @@
     10
    ],
    "grado": "3",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU192"
   },
   {
@@ -985,6 +1034,7 @@
     10
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU195"
   },
   {
@@ -1000,6 +1050,7 @@
     10
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU238"
   },
   {
@@ -1015,6 +1066,7 @@
     10
    ],
    "grado": "06",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU272"
   },
   {
@@ -1030,6 +1082,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU279"
   },
   {
@@ -1045,6 +1098,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU335"
   },
   {
@@ -1060,6 +1114,7 @@
     10
    ],
    "grado": "3",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU008"
   },
   {
@@ -1075,6 +1130,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU045"
   },
   {
@@ -1090,6 +1146,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU058"
   },
   {
@@ -1105,6 +1162,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU071"
   },
   {
@@ -1120,6 +1178,7 @@
     10
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU072"
   },
   {
@@ -1135,6 +1194,7 @@
     3
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU076"
   },
   {
@@ -1150,6 +1210,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU088"
   },
   {
@@ -1165,6 +1226,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU091"
   },
   {
@@ -1180,6 +1242,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU097"
   },
   {
@@ -1195,6 +1258,7 @@
     10
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU099"
   },
   {
@@ -1210,6 +1274,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU136"
   },
   {
@@ -1225,6 +1290,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU148"
   },
   {
@@ -1240,6 +1306,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU150"
   },
   {
@@ -1255,6 +1322,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU156"
   },
   {
@@ -1270,6 +1338,7 @@
     10
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU159"
   },
   {
@@ -1285,6 +1354,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU172"
   },
   {
@@ -1300,6 +1370,7 @@
     10
    ],
    "grado": "3",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU194"
   },
   {
@@ -1315,6 +1386,7 @@
     9
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU214"
   },
   {
@@ -1330,6 +1402,7 @@
     10
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU222"
   },
   {
@@ -1345,6 +1418,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU230"
   },
   {
@@ -1360,6 +1434,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU264"
   },
   {
@@ -1375,6 +1450,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU277"
   },
   {
@@ -1390,6 +1466,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU317"
   },
   {
@@ -1405,6 +1482,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU323"
   },
   {
@@ -1420,6 +1498,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU327"
   },
   {
@@ -1435,6 +1514,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU334"
   },
   {
@@ -1450,6 +1530,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU336"
   },
   {
@@ -1465,6 +1546,7 @@
     10
    ],
    "grado": "3",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU339"
   },
   {
@@ -1480,6 +1562,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU020"
   },
   {
@@ -1495,6 +1578,7 @@
     6
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU031"
   },
   {
@@ -1510,6 +1594,7 @@
     9
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU036"
   },
   {
@@ -1525,6 +1610,7 @@
     10
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU049"
   },
   {
@@ -1540,6 +1626,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU074"
   },
   {
@@ -1555,6 +1642,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU079"
   },
   {
@@ -1570,6 +1658,7 @@
     10
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU093"
   },
   {
@@ -1585,6 +1674,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU094"
   },
   {
@@ -1600,6 +1690,7 @@
     10
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU095"
   },
   {
@@ -1615,6 +1706,7 @@
     10
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU103"
   },
   {
@@ -1630,6 +1722,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU142"
   },
   {
@@ -1645,6 +1738,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU155"
   },
   {
@@ -1660,6 +1754,7 @@
     10
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU170"
   },
   {
@@ -1675,6 +1770,7 @@
     10
    ],
    "grado": "2",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU191"
   },
   {
@@ -1690,6 +1786,7 @@
     10
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU198"
   },
   {
@@ -1705,6 +1802,7 @@
     10
    ],
    "grado": "2",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU233"
   },
   {
@@ -1720,6 +1818,7 @@
     10
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU235"
   },
   {
@@ -1735,6 +1834,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU236"
   },
   {
@@ -1750,6 +1850,7 @@
     9
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU240"
   },
   {
@@ -1765,6 +1866,7 @@
     10
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU242"
   },
   {
@@ -1780,6 +1882,7 @@
     10
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU245"
   },
   {
@@ -1795,6 +1898,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU246"
   },
   {
@@ -1810,6 +1914,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU247"
   },
   {
@@ -1825,6 +1930,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU248"
   },
   {
@@ -1840,6 +1946,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU255"
   },
   {
@@ -1855,6 +1962,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU274"
   },
   {
@@ -1870,6 +1978,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU293"
   },
   {
@@ -1885,6 +1994,7 @@
     10
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU296"
   },
   {
@@ -1900,6 +2010,7 @@
     10
    ],
    "grado": "4º",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU069"
   },
   {
@@ -1915,6 +2026,7 @@
     10
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU096"
   },
   {
@@ -1930,6 +2042,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU127"
   },
   {
@@ -1945,6 +2058,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU128"
   },
   {
@@ -1960,6 +2074,7 @@
     9
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU133"
   },
   {
@@ -1975,6 +2090,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU154"
   },
   {
@@ -1990,6 +2106,7 @@
     9
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU168"
   },
   {
@@ -2005,6 +2122,7 @@
     10
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU162"
   },
   {
@@ -2020,6 +2138,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU196"
   },
   {
@@ -2034,6 +2153,7 @@
     2026,
     10
    ],
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU200"
   },
   {
@@ -2049,6 +2169,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU270"
   },
   {
@@ -2064,6 +2185,7 @@
     9
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU017"
   },
   {
@@ -2079,6 +2201,7 @@
     10
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU130"
   },
   {
@@ -2094,6 +2217,7 @@
     10
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU225"
   },
   {
@@ -2109,6 +2233,7 @@
     9
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU227"
   },
   {
@@ -2124,6 +2249,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU234"
   },
   {
@@ -2139,6 +2265,7 @@
     10
    ],
    "grado": "3",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU239"
   },
   {
@@ -2154,6 +2281,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU275"
   },
   {
@@ -2169,6 +2297,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU288"
   },
   {
@@ -2184,6 +2313,7 @@
     9
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU320"
   },
   {
@@ -2199,6 +2329,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU325"
   },
   {
@@ -2214,6 +2345,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU033"
   },
   {
@@ -2229,6 +2361,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU037"
   },
   {
@@ -2244,6 +2377,7 @@
     10
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU055"
   },
   {
@@ -2259,6 +2393,7 @@
     10
    ],
    "grado": "3",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU064"
   },
   {
@@ -2274,6 +2409,7 @@
     10
    ],
    "grado": "3",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU078"
   },
   {
@@ -2289,6 +2425,7 @@
     10
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU087"
   },
   {
@@ -2304,6 +2441,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU138"
   },
   {
@@ -2319,6 +2457,7 @@
     10
    ],
    "grado": "3",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU140"
   },
   {
@@ -2334,6 +2473,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU149"
   },
   {
@@ -2349,6 +2489,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU169"
   },
   {
@@ -2364,6 +2505,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU174"
   },
   {
@@ -2379,6 +2521,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU204"
   },
   {
@@ -2393,6 +2536,7 @@
     2026,
     9
    ],
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU206"
   },
   {
@@ -2408,6 +2552,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU207"
   },
   {
@@ -2423,6 +2568,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU209"
   },
   {
@@ -2438,6 +2584,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU262"
   },
   {
@@ -2453,6 +2600,7 @@
     10
    ],
    "grado": "E06",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU268"
   },
   {
@@ -2468,6 +2616,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU276"
   },
   {
@@ -2483,6 +2632,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU271"
   },
   {
@@ -2498,6 +2648,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU278"
   },
   {
@@ -2513,6 +2664,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU283"
   },
   {
@@ -2528,6 +2680,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU290"
   },
   {
@@ -2543,6 +2696,7 @@
     10
    ],
    "grado": "2",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU312"
   },
   {
@@ -2558,6 +2712,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU316"
   },
   {
@@ -2573,6 +2728,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU333"
   },
   {
@@ -2588,6 +2744,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU337"
   },
   {
@@ -2602,6 +2759,7 @@
     2026,
     10
    ],
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU342"
   },
   {
@@ -2617,6 +2775,7 @@
     10
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU002"
   },
   {
@@ -2632,6 +2791,7 @@
     10
    ],
    "grado": "3",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU014"
   },
   {
@@ -2647,6 +2807,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU022"
   },
   {
@@ -2662,6 +2823,7 @@
     10
    ],
    "grado": "2",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU034"
   },
   {
@@ -2677,6 +2839,7 @@
     10
    ],
    "grado": "2",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU035"
   },
   {
@@ -2692,6 +2855,7 @@
     10
    ],
    "grado": "2",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU057"
   },
   {
@@ -2707,6 +2871,7 @@
     10
    ],
    "grado": "2",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU062"
   },
   {
@@ -2722,6 +2887,7 @@
     10
    ],
    "grado": "2",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU082"
   },
   {
@@ -2737,6 +2903,7 @@
     7
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU084"
   },
   {
@@ -2752,6 +2919,7 @@
     10
    ],
    "grado": "2",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU089"
   },
   {
@@ -2767,6 +2935,7 @@
     10
    ],
    "grado": "2",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU109"
   },
   {
@@ -2781,6 +2950,7 @@
     2026,
     10
    ],
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU111"
   },
   {
@@ -2795,6 +2965,7 @@
     2026,
     10
    ],
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU113"
   },
   {
@@ -2810,6 +2981,7 @@
     10
    ],
    "grado": "2",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU117"
   },
   {
@@ -2825,6 +2997,7 @@
     10
    ],
    "grado": "1",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU120"
   },
   {
@@ -2840,6 +3013,7 @@
     10
    ],
    "grado": "2",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU121"
   },
   {
@@ -2855,6 +3029,7 @@
     10
    ],
    "grado": "2",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU124"
   },
   {
@@ -2870,6 +3045,7 @@
     10
    ],
    "grado": "3",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU125"
   },
   {
@@ -2884,6 +3060,7 @@
     2026,
     10
    ],
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU132"
   },
   {
@@ -2899,6 +3076,7 @@
     10
    ],
    "grado": "1",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU144"
   },
   {
@@ -2914,6 +3092,7 @@
     10
    ],
    "grado": "2",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU145"
   },
   {
@@ -2928,6 +3107,7 @@
     2026,
     10
    ],
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU146"
   },
   {
@@ -2943,6 +3123,7 @@
     10
    ],
    "grado": "1",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU163"
   },
   {
@@ -2958,6 +3139,7 @@
     10
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU167"
   },
   {
@@ -2972,6 +3154,7 @@
     2026,
     10
    ],
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU173"
   },
   {
@@ -2987,22 +3170,8 @@
     10
    ],
    "grado": "3",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU193"
-  },
-  {
-   "codigo": "MU197",
-   "comuna": "Paine",
-   "region": "Metropolitana de Santiago",
-   "nombre": "Rodrigo Contreras Gutierrez",
-   "cargo": "Alcalde",
-   "bruta": 7753589,
-   "liquida": 6204342,
-   "periodo": [
-    2026,
-    10
-   ],
-   "grado": "3",
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU197"
   },
   {
    "codigo": "MU205",
@@ -3017,6 +3186,7 @@
     10
    ],
    "grado": "2",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU205"
   },
   {
@@ -3032,6 +3202,7 @@
     10
    ],
    "grado": "3",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU211"
   },
   {
@@ -3047,6 +3218,7 @@
     10
    ],
    "grado": "1",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU212"
   },
   {
@@ -3062,6 +3234,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU221"
   },
   {
@@ -3077,22 +3250,8 @@
     10
    ],
    "grado": "2",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU231"
-  },
-  {
-   "codigo": "MU232",
-   "comuna": "Puente Alto",
-   "region": "Metropolitana de Santiago",
-   "nombre": "Matias Jair Toledo Herrera",
-   "cargo": "Alcalde",
-   "bruta": 8759999,
-   "liquida": 6590461,
-   "periodo": [
-    2025,
-    3
-   ],
-   "grado": "GRADO 1",
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU232"
   },
   {
    "codigo": "MU250",
@@ -3107,6 +3266,7 @@
     10
    ],
    "grado": "2",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU250"
   },
   {
@@ -3122,6 +3282,7 @@
     10
    ],
    "grado": "2",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU257"
   },
   {
@@ -3137,6 +3298,7 @@
     10
    ],
    "grado": "2",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU265"
   },
   {
@@ -3152,6 +3314,7 @@
     10
    ],
    "grado": "2",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU281"
   },
   {
@@ -3167,6 +3330,7 @@
     10
    ],
    "grado": "2",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU291"
   },
   {
@@ -3182,6 +3346,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU292"
   },
   {
@@ -3197,6 +3362,7 @@
     10
    ],
    "grado": "2",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU294"
   },
   {
@@ -3212,6 +3378,7 @@
     10
    ],
    "grado": "06",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU297"
   },
   {
@@ -3227,6 +3394,7 @@
     10
    ],
    "grado": "2",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU301"
   },
   {
@@ -3242,6 +3410,7 @@
     10
    ],
    "grado": "1",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU308"
   },
   {
@@ -3257,6 +3426,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU311"
   },
   {
@@ -3272,6 +3442,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU319"
   },
   {
@@ -3287,6 +3458,7 @@
     10
    ],
    "grado": "1",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU341"
   },
   {
@@ -3302,6 +3474,7 @@
     10
    ],
    "grado": "2",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU186"
   },
   {
@@ -3317,6 +3490,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU044"
   },
   {
@@ -3332,6 +3506,7 @@
     10
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU039"
   },
   {
@@ -3347,6 +3522,7 @@
     10
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU051"
   },
   {
@@ -3362,6 +3538,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU054"
   },
   {
@@ -3377,6 +3554,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU059"
   },
   {
@@ -3392,6 +3570,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU081"
   },
   {
@@ -3407,6 +3586,7 @@
     10
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU100"
   },
   {
@@ -3422,6 +3602,7 @@
     10
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU119"
   },
   {
@@ -3437,6 +3618,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU134"
   },
   {
@@ -3452,6 +3634,7 @@
     10
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU141"
   },
   {
@@ -3467,6 +3650,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU147"
   },
   {
@@ -3482,6 +3666,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU160"
   },
   {
@@ -3497,6 +3682,7 @@
     9
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU164"
   },
   {
@@ -3512,6 +3698,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU165"
   },
   {
@@ -3526,6 +3713,7 @@
     2026,
     9
    ],
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU176"
   },
   {
@@ -3541,6 +3729,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU179"
   },
   {
@@ -3556,6 +3745,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU180"
   },
   {
@@ -3571,6 +3761,7 @@
     10
    ],
    "grado": "05",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU188"
   },
   {
@@ -3586,6 +3777,7 @@
     10
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU199"
   },
   {
@@ -3601,6 +3793,7 @@
     10
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU203"
   },
   {
@@ -3616,6 +3809,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU213"
   },
   {
@@ -3631,6 +3825,7 @@
     10
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU216"
   },
   {
@@ -3645,6 +3840,7 @@
     2026,
     10
    ],
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU218"
   },
   {
@@ -3659,6 +3855,7 @@
     2026,
     10
    ],
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU219"
   },
   {
@@ -3674,6 +3871,7 @@
     10
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU223"
   },
   {
@@ -3689,6 +3887,7 @@
     10
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU237"
   },
   {
@@ -3704,6 +3903,7 @@
     10
    ],
    "grado": "2",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU260"
   },
   {
@@ -3718,6 +3918,7 @@
     2026,
     10
    ],
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU266"
   },
   {
@@ -3733,6 +3934,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU267"
   },
   {
@@ -3748,6 +3950,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU287"
   },
   {
@@ -3763,6 +3966,7 @@
     10
    ],
    "grado": "04",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU303"
   },
   {
@@ -3778,6 +3982,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU305"
   },
   {
@@ -3793,6 +3998,7 @@
     10
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU025"
   },
   {
@@ -3808,6 +4014,7 @@
     10
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU056"
   },
   {
@@ -3823,6 +4030,7 @@
     10
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU107"
   },
   {
@@ -3837,6 +4045,7 @@
     2026,
     10
    ],
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU112"
   },
   {
@@ -3852,6 +4061,7 @@
     10
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU217"
   },
   {
@@ -3867,6 +4077,7 @@
     10
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU226"
   },
   {
@@ -3882,6 +4093,7 @@
     10
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU001"
   },
   {
@@ -3897,6 +4109,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU016"
   },
   {
@@ -3912,6 +4125,7 @@
     10
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU023"
   },
   {
@@ -3927,6 +4141,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU029"
   },
   {
@@ -3942,6 +4157,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU030"
   },
   {
@@ -3957,6 +4173,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU032"
   },
   {
@@ -3972,6 +4189,7 @@
     10
    ],
    "grado": "3",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU085"
   },
   {
@@ -3987,6 +4205,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU086"
   },
   {
@@ -4002,6 +4221,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU102"
   },
   {
@@ -4017,6 +4237,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU114"
   },
   {
@@ -4032,6 +4253,7 @@
     10
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU115"
   },
   {
@@ -4047,6 +4269,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU116"
   },
   {
@@ -4062,6 +4285,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU118"
   },
   {
@@ -4077,6 +4301,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU123"
   },
   {
@@ -4092,6 +4317,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU139"
   },
   {
@@ -4107,6 +4333,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU143"
   },
   {
@@ -4122,6 +4349,7 @@
     9
    ],
    "grado": "3",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU152"
   },
   {
@@ -4137,6 +4365,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU183"
   },
   {
@@ -4152,6 +4381,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU190"
   },
   {
@@ -4167,6 +4397,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU201"
   },
   {
@@ -4182,6 +4413,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU202"
   },
   {
@@ -4197,6 +4429,7 @@
     10
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU215"
   },
   {
@@ -4212,6 +4445,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU229"
   },
   {
@@ -4227,6 +4461,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU243"
   },
   {
@@ -4242,6 +4477,7 @@
     10
    ],
    "grado": "3",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU253"
   },
   {
@@ -4257,6 +4493,7 @@
     10
    ],
    "grado": "3",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU254"
   },
   {
@@ -4272,6 +4509,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU258"
   },
   {
@@ -4286,6 +4524,7 @@
     2026,
     10
    ],
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU269"
   },
   {
@@ -4301,6 +4540,7 @@
     9
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU280"
   },
   {
@@ -4316,6 +4556,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU284"
   },
   {
@@ -4331,6 +4572,7 @@
     10
    ],
    "grado": "3",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU286"
   },
   {
@@ -4346,6 +4588,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU307"
   },
   {
@@ -4361,6 +4604,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU309"
   },
   {
@@ -4376,6 +4620,7 @@
     10
    ],
    "grado": "2",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU332"
   },
   {
@@ -4391,6 +4636,7 @@
     10
    ],
    "grado": "3",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU338"
   },
   {
@@ -4406,6 +4652,7 @@
     10
    ],
    "grado": "1",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU340"
   },
   {
@@ -4421,6 +4668,7 @@
     10
    ],
    "grado": "3",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU345"
   },
   {
@@ -4436,6 +4684,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU015"
   },
   {
@@ -4451,6 +4700,7 @@
     10
    ],
    "grado": "2",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU042"
   },
   {
@@ -4466,6 +4716,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU043"
   },
   {
@@ -4481,6 +4732,7 @@
     10
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU048"
   },
   {
@@ -4496,6 +4748,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU052"
   },
   {
@@ -4511,6 +4764,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU053"
   },
   {
@@ -4526,6 +4780,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU083"
   },
   {
@@ -4541,6 +4796,7 @@
     10
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU182"
   },
   {
@@ -4556,6 +4812,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU208"
   },
   {
@@ -4571,6 +4828,7 @@
     10
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU220"
   },
   {
@@ -4586,6 +4844,7 @@
     10
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU224"
   },
   {
@@ -4601,6 +4860,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU252"
   },
   {
@@ -4616,6 +4876,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU259"
   },
   {
@@ -4631,6 +4892,7 @@
     9
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU261"
   },
   {
@@ -4646,6 +4908,7 @@
     10
    ],
    "grado": "4",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU282"
   },
   {
@@ -4661,6 +4924,7 @@
     10
    ],
    "grado": "6",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU285"
   },
   {
@@ -4676,6 +4940,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU289"
   },
   {
@@ -4691,6 +4956,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU295"
   },
   {
@@ -4706,6 +4972,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU328"
   },
   {
@@ -4721,6 +4988,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU344"
   },
   {
@@ -4736,6 +5004,7 @@
     10
    ],
    "grado": "5",
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU185"
   }
  ]
