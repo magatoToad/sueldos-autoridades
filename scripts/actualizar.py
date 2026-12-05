@@ -60,6 +60,8 @@ def get(url, **kw):
     for intento in range(4):
         try:
             r = s.get(url, timeout=60, **kw)
+            if r.status_code in (401, 403, 404):
+                raise RuntimeError(f"{r.status_code} en {url[:90]} (el sitio rechazó la consulta)")
             r.raise_for_status()
             return r
         except requests.RequestException as e:
@@ -117,11 +119,20 @@ def senado_todo(ruta: str, ano: int, mes: int) -> list[dict]:
 
 def senado() -> tuple[list[dict], dict]:
     ad, md = senado_ultimo_periodo("dietas")
-    ag, mg = senado_ultimo_periodo("gastos-operacionales-senadores")
-    log(f"Senado: dietas {md}/{ad}, gastos operacionales {mg}/{ag}")
-
+    log(f"Senado: dietas {md}/{ad}")
     dietas = senado_todo("diet", ad, md)
-    gastos = senado_todo("expenses/senator-Operational-expenses", ag, mg)
+    log(f"Senado: {len(dietas)} dietas descargadas")
+
+    # Los gastos operacionales son opcionales: si el Senado no los entrega,
+    # se publican igual las dietas.
+    gastos, ag, mg = [], None, None
+    try:
+        ag, mg = senado_ultimo_periodo("gastos-operacionales-senadores")
+        gastos = senado_todo("expenses/senator-Operational-expenses", ag, mg)
+        log(f"Senado: gastos operacionales {mg}/{ag} ({len(gastos)} filas)")
+    except Exception as e:  # noqa: BLE001
+        log(f"AVISO Senado: no se pudieron obtener los gastos operacionales ({e})")
+        ag = mg = None
 
     por_id: dict[int, dict] = {}
     for d in dietas:
@@ -134,7 +145,7 @@ def senado() -> tuple[list[dict], dict]:
             "partido": None,
             "dieta_bruta": d["dieta"],
             "dieta_liquida": d["saldo"],
-            "gastos_operacionales": 0,
+            "gastos_operacionales": 0 if mg else None,
             "gastos_detalle": {},
             "personal_apoyo": None,
             "personal_apoyo_n": None,
@@ -150,7 +161,7 @@ def senado() -> tuple[list[dict], dict]:
         if not concepto.startswith(TRASPASO):
             p["gastos_operacionales"] += valor
 
-    periodos = {"dieta": [ad, md], "gastos": [ag, mg]}
+    periodos = {"dieta": [ad, md], "gastos": [ag, mg] if mg else None}
     return list(por_id.values()), periodos
 
 
@@ -348,10 +359,16 @@ def main():
         raise RuntimeError(f"Senado: solo {len(senadores)} senadores")
     dieta = max(p["dieta_bruta"] for p in senadores)
 
-    diputados, periodo_camara = camara(dieta)
-    con_gastos = sum(1 for d in diputados if d["gastos_operacionales"] is not None)
-    if con_gastos < 100:
-        raise RuntimeError(f"Cámara: solo {con_gastos} diputados con gastos operacionales")
+    # Si la Cámara falla, se publica igual lo del Senado.
+    diputados, periodo_camara = [], None
+    try:
+        diputados, periodo_camara = camara(dieta)
+        con_gastos = sum(1 for d in diputados if d["gastos_operacionales"] is not None)
+        if con_gastos < 100:
+            raise RuntimeError(f"solo {con_gastos} diputados con gastos operacionales")
+    except Exception as e:  # noqa: BLE001
+        log(f"AVISO Cámara: no se publican datos de diputados ({e})")
+        diputados, periodo_camara = [], None
 
     ahora = dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat()
     datos = {
