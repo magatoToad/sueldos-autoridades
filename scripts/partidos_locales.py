@@ -108,32 +108,47 @@ def consultar(r: str, cols: list[tuple[str, dict]], desde: list[dict]) -> list[d
     return [dict(zip(nombres, f)) for f in filas]
 
 
+def suma(src, prop):
+    return {"Aggregation": {"Expression": col(src, prop), "Function": 0}}
+
+
 def electos(cargo: str) -> list[dict]:
-    desde = [
-        {"Name": "c", "Entity": "DimCandidato", "Type": 0},
-        {"Name": "f", "Entity": "FT_electos", "Type": 0},
-        {"Name": "m", "Entity": "DimComuna", "Type": 0},
-        {"Name": "p", "Entity": "DimPartido", "Type": 0},
-        {"Name": "k", "Entity": "DimPacto", "Type": 0},
-    ]
-    cols = [
+    r = REPORTES[cargo]
+    # 1) quiénes resultaron electos y en qué comuna (tabla de electos)
+    a = consultar(r, [
         ("id", col("c", "can_id")),
         ("nombre", col("c", "can_nombre_completo")),
-        ("comuna", minimo("m", "comuna_nombre")),
-        ("region", minimo("m", "region_nombre")),
-        ("partido", minimo("p", "partido_nombre")),
-        ("pacto", minimo("k", "pacto_lista_nombre")),
-        ("votos", {"Aggregation": {"Expression": col("f", "votos_total"), "Function": 0}}),
-    ]
-    if cargo == "concejales":
-        desde.append({"Name": "s", "Entity": "DimSubpacto", "Type": 0})
-        cols.insert(6, ("subpacto", minimo("s", "subpacto_nombre")))
-    filas = consultar(REPORTES[cargo], cols, desde)
-    salida = []
-    for f in filas:
-        if not f.get("nombre") or not f.get("comuna"):
+        ("comuna", col("m", "comuna_nombre")),
+        ("region", col("m", "region_nombre")),
+        ("votos", suma("f", "votos_total")),
+    ], [{"Name": "c", "Entity": "DimCandidato", "Type": 0},
+        {"Name": "f", "Entity": "FT_electos", "Type": 0},
+        {"Name": "m", "Entity": "DimComuna", "Type": 0}])
+    # 2) partido y pacto de cada candidatura (tabla de votos)
+    cols = [("id", col("c", "can_id")),
+            ("partido", col("p", "partido_nombre")),
+            ("pacto", col("k", "pacto_lista_nombre")),
+            ("votos", suma("v", "votos_total"))]
+    desde = [{"Name": "c", "Entity": "DimCandidato", "Type": 0},
+             {"Name": "v", "Entity": "FT_votos_todos", "Type": 0},
+             {"Name": "p", "Entity": "DimPartido", "Type": 0},
+             {"Name": "k", "Entity": "DimPacto", "Type": 0}]
+    b = consultar(r, cols, desde)
+    por_id = {}
+    for f in b:
+        por_id.setdefault(f["id"], []).append(f)
+    multiples = sum(1 for v in por_id.values() if len(v) > 1)
+    log(f"  candidaturas con partido: {len(por_id)}; con más de un partido: {multiples}")
+    if multiples > len(por_id) * 0.02:
+        raise RuntimeError("el partido no queda ligado a cada candidatura; revisar la consulta")
+    salida, vistos = [], set()
+    for f in a:
+        if not f.get("nombre") or not f.get("comuna") or f["id"] in vistos:
             continue
-        salida.append({k: f.get(k) for k in ("nombre", "comuna", "region", "partido", "pacto", "subpacto") if f.get(k)})
+        vistos.add(f["id"])
+        p = (por_id.get(f["id"]) or [{}])[0]
+        salida.append({"nombre": f["nombre"], "comuna": f["comuna"], "region": f.get("region"),
+                       "partido": p.get("partido"), "pacto": p.get("pacto")})
     return salida
 
 
