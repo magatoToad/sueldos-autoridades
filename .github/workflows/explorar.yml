@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - scripts/explorar.py
+      - scripts/partidos_locales.py
       - .github/workflows/explorar.yml
   workflow_dispatch:
 
@@ -20,12 +21,12 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install -r scripts/requirements.txt
-      - run: python scripts/explorar.py
+      - run: python scripts/partidos_locales.py 2>&1 | tee data/_explorar/partidos.log; true
       - name: Guardar
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898183+github-actions[bot]@users.noreply.github.com"
-          git add data/_explorar
+          git add data/_explorar data/partidos_locales.json || git add data/_explorar
           git commit -m "Exploración de fuentes" || exit 0
           git pull --rebase --quiet
           git push
