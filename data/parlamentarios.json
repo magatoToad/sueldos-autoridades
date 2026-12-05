@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05T00:51:09+00:00",
+ "generado": "2026-12-05T00:52:31+00:00",
  "dieta": {
   "monto": 8239091,
   "vigente_desde": "2026-03-11",
@@ -709,9 +709,9 @@
   {
    "id": "D843",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "RENÉ MANUEL GARCÍA GARCÍA",
-   "apellidos": "GARCÍA GARCÍA",
-   "partido": "Independiente",
+   "nombre": "René Manuel García García",
+   "apellidos": "García García",
+   "partido": "Renovación Nacional",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -723,7 +723,7 @@
    "camara": "Cámara de Diputadas y Diputados",
    "nombre": "Germán Verdugo Soto",
    "apellidos": "Verdugo Soto",
-   "partido": "Independiente",
+   "partido": "Partido Nacional Libertario",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -733,9 +733,9 @@
   {
    "id": "D1009",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "JORGE ALESSANDRI VERGARA",
-   "apellidos": "ALESSANDRI VERGARA",
-   "partido": "Independiente",
+   "nombre": "Jorge Alessandri Vergara",
+   "apellidos": "Alessandri Vergara",
+   "partido": "Unión Demócrata Independiente",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -745,9 +745,9 @@
   {
    "id": "D1012",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "BORIS BARRERA MORENO",
-   "apellidos": "BARRERA MORENO",
-   "partido": "Independiente",
+   "nombre": "Boris Barrera Moreno",
+   "apellidos": "Barrera Moreno",
+   "partido": "Partido Comunista",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -757,9 +757,9 @@
   {
    "id": "D1015",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "JORGE BRITO HASBÚN",
-   "apellidos": "BRITO HASBÚN",
-   "partido": "Independiente",
+   "nombre": "Jorge Brito Hasbún",
+   "apellidos": "Brito Hasbún",
+   "partido": "Frente Amplio",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -769,9 +769,9 @@
   {
    "id": "D1017",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "ÁLVARO CARTER FERNÁNDEZ",
-   "apellidos": "CARTER FERNÁNDEZ",
-   "partido": "Independiente",
+   "nombre": "Álvaro Carter Fernández",
+   "apellidos": "Carter Fernández",
+   "partido": "Partido Republicano",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -781,9 +781,9 @@
   {
    "id": "D1025",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "CATALINA DEL REAL MIHOVILOVIC",
-   "apellidos": "DEL REAL MIHOVILOVIC",
-   "partido": "Independiente",
+   "nombre": "Catalina Del Real Mihovilovic",
+   "apellidos": "Del Real Mihovilovic",
+   "partido": "Partido Republicano",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -793,9 +793,9 @@
   {
    "id": "D1038",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "MARCOS ILABACA CERDA",
-   "apellidos": "ILABACA CERDA",
-   "partido": "Independiente",
+   "nombre": "Marcos Ilabaca Cerda",
+   "apellidos": "Ilabaca Cerda",
+   "partido": "Partido Socialista",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -805,9 +805,9 @@
   {
    "id": "D1044",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "RAÚL LEIVA CARVAJAL",
-   "apellidos": "LEIVA CARVAJAL",
-   "partido": "Independiente",
+   "nombre": "Raúl Leiva Carvajal",
+   "apellidos": "Leiva Carvajal",
+   "partido": "Partido Socialista",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -817,9 +817,9 @@
   {
    "id": "D1056",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "EMILIA NUYADO ANCAPICHÚN",
-   "apellidos": "NUYADO ANCAPICHÚN",
-   "partido": "Independiente",
+   "nombre": "Emilia Nuyado Ancapichún",
+   "apellidos": "Nuyado Ancapichún",
+   "partido": "Partido Socialista",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -829,9 +829,9 @@
   {
    "id": "D1065",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "GUILLERMO RAMÍREZ DIEZ",
-   "apellidos": "RAMÍREZ DIEZ",
-   "partido": "Independiente",
+   "nombre": "Guillermo Ramírez Diez",
+   "apellidos": "Ramírez Diez",
+   "partido": "Unión Demócrata Independiente",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -841,9 +841,9 @@
   {
    "id": "D1073",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "JUAN SANTANA CASTILLO",
-   "apellidos": "SANTANA CASTILLO",
-   "partido": "Independiente",
+   "nombre": "Juan Santana Castillo",
+   "apellidos": "Santana Castillo",
+   "partido": "Partido Socialista",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -853,9 +853,9 @@
   {
    "id": "D1074",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "MARISELA SANTIBÁÑEZ NOVOA",
-   "apellidos": "SANTIBÁÑEZ NOVOA",
-   "partido": "Independiente",
+   "nombre": "Marisela Santibáñez Novoa",
+   "apellidos": "Santibáñez Novoa",
+   "partido": "Independientes",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -865,9 +865,9 @@
   {
    "id": "D1075",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "DIEGO SCHALPER SEPÚLVEDA",
-   "apellidos": "SCHALPER SEPÚLVEDA",
-   "partido": "Independiente",
+   "nombre": "Diego Schalper Sepúlveda",
+   "apellidos": "Schalper Sepúlveda",
+   "partido": "Renovación Nacional",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -877,9 +877,9 @@
   {
    "id": "D1086",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "GONZALO WINTER ETCHEBERRY",
-   "apellidos": "WINTER ETCHEBERRY",
-   "partido": "Independiente",
+   "nombre": "Gonzalo Winter Etcheberry",
+   "apellidos": "Winter Etcheberry",
+   "partido": "Frente Amplio",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -889,9 +889,9 @@
   {
    "id": "D1099",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "JAIME RAFAEL RICARDO ARAYA GUERRERO",
-   "apellidos": "ARAYA GUERRERO",
-   "partido": "Independiente",
+   "nombre": "Jaime Rafael Ricardo Araya Guerrero",
+   "apellidos": "Araya Guerrero",
+   "partido": "Independientes",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -901,9 +901,9 @@
   {
    "id": "D1102",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "ROBERTO ARROYO MUÑOZ",
-   "apellidos": "ARROYO MUÑOZ",
-   "partido": "Independiente",
+   "nombre": "Roberto Arroyo Muñoz",
+   "apellidos": "Arroyo Muñoz",
+   "partido": "Independientes",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -913,9 +913,9 @@
   {
    "id": "D1104",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "CHIARA BARCHIESI CHÁVEZ",
-   "apellidos": "BARCHIESI CHÁVEZ",
-   "partido": "Independiente",
+   "nombre": "Chiara Barchiesi Chávez",
+   "apellidos": "Barchiesi Chávez",
+   "partido": "Partido Republicano",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -925,9 +925,9 @@
   {
    "id": "D1105",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "HECTOR ALEJANDRO BARRÍA ÁNGULO",
-   "apellidos": "BARRÍA ÁNGULO",
-   "partido": "Independiente",
+   "nombre": "Hector Alejandro Barría Ángulo",
+   "apellidos": "Barría Ángulo",
+   "partido": "Partido Demócrata Cristiano",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -937,9 +937,9 @@
   {
    "id": "D1110",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "CARLOS BIANCHI CHELECH",
-   "apellidos": "BIANCHI CHELECH",
-   "partido": "Independiente",
+   "nombre": "Carlos Bianchi Chelech",
+   "apellidos": "Bianchi Chelech",
+   "partido": "Independientes",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -949,9 +949,9 @@
   {
    "id": "D1116",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "FELIPE CAMAÑO CÁRDENAS",
-   "apellidos": "CAMAÑO CÁRDENAS",
-   "partido": "Independiente",
+   "nombre": "Felipe Camaño Cárdenas",
+   "apellidos": "Camaño Cárdenas",
+   "partido": "Independientes",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -961,9 +961,9 @@
   {
    "id": "D1119",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "SARA CONCHA SMITH",
-   "apellidos": "CONCHA SMITH",
-   "partido": "Independiente",
+   "nombre": "Sara Concha Smith",
+   "apellidos": "Concha Smith",
+   "partido": "Partido Cristiano de Chile",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -973,9 +973,9 @@
   {
    "id": "D1122",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "LUIS ALBERTO CUELLO PEÑA Y LILLO",
-   "apellidos": "CUELLO PEÑA Y LILLO",
-   "partido": "Independiente",
+   "nombre": "Luis Alberto Cuello Peña y Lillo",
+   "apellidos": "Cuello Peña y Lillo",
+   "partido": "Partido Comunista",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -985,9 +985,9 @@
   {
    "id": "D1131",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "MAURO GONZÁLEZ VILLARROEL",
-   "apellidos": "GONZÁLEZ VILLARROEL",
-   "partido": "Independiente",
+   "nombre": "Mauro González Villarroel",
+   "apellidos": "González Villarroel",
+   "partido": "Renovación Nacional",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -997,9 +997,9 @@
   {
    "id": "D1132",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "JORGE GUZMÁN ZEPEDA",
-   "apellidos": "GUZMÁN ZEPEDA",
-   "partido": "Independiente",
+   "nombre": "Jorge Guzmán Zepeda",
+   "apellidos": "Guzmán Zepeda",
+   "partido": "Evolución Política",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1009,9 +1009,9 @@
   {
    "id": "D1140",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "DANIEL LILAYU VIVANCO",
-   "apellidos": "LILAYU VIVANCO",
-   "partido": "Independiente",
+   "nombre": "Daniel Lilayu Vivanco",
+   "apellidos": "Lilayu Vivanco",
+   "partido": "Unión Demócrata Independiente",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1021,9 +1021,9 @@
   {
    "id": "D1141",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "LUIS MALLA VALENZUELA",
-   "apellidos": "MALLA VALENZUELA",
-   "partido": "Independiente",
+   "nombre": "Luis Malla Valenzuela",
+   "apellidos": "Malla Valenzuela",
+   "partido": "Partido Liberal de Chile",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1033,9 +1033,9 @@
   {
    "id": "D1148",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "JAVIERA MORALES ALVARADO",
-   "apellidos": "MORALES ALVARADO",
-   "partido": "Independiente",
+   "nombre": "Javiera Morales Alvarado",
+   "apellidos": "Morales Alvarado",
+   "partido": "Frente Amplio",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1045,9 +1045,9 @@
   {
    "id": "D1152",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "GLORIA NAVEILLAN ARRIAGADA",
-   "apellidos": "NAVEILLAN ARRIAGADA",
-   "partido": "Independiente",
+   "nombre": "Gloria Naveillan Arriagada",
+   "apellidos": "Naveillan Arriagada",
+   "partido": "Partido Nacional Libertario",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1057,9 +1057,9 @@
   {
    "id": "D1159",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "LORENA PIZARRO SIERRA",
-   "apellidos": "PIZARRO SIERRA",
-   "partido": "Independiente",
+   "nombre": "Lorena Pizarro Sierra",
+   "apellidos": "Pizarro Sierra",
+   "partido": "Partido Comunista",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1069,9 +1069,9 @@
   {
    "id": "D1165",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "AGUSTÍN ROMERO LEIVA",
-   "apellidos": "ROMERO LEIVA",
-   "partido": "Independiente",
+   "nombre": "Agustín Romero Leiva",
+   "apellidos": "Romero Leiva",
+   "partido": "Partido Republicano",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1081,9 +1081,9 @@
   {
    "id": "D1171",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "EMILIA SCHNEIDER VIDELA",
-   "apellidos": "SCHNEIDER VIDELA",
-   "partido": "Independiente",
+   "nombre": "Emilia Schneider Videla",
+   "apellidos": "Schneider Videla",
+   "partido": "Frente Amplio",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1093,9 +1093,9 @@
   {
    "id": "D1172",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "STEPHAN SCHUBERT RUBIO",
-   "apellidos": "SCHUBERT RUBIO",
-   "partido": "Independiente",
+   "nombre": "Stephan Schubert Rubio",
+   "apellidos": "Schubert Rubio",
+   "partido": "Partido Republicano",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1105,9 +1105,9 @@
   {
    "id": "D1174",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "MARCO ANTONIO SULANTAY OLIVARES",
-   "apellidos": "SULANTAY OLIVARES",
-   "partido": "Independiente",
+   "nombre": "Marco Antonio Sulantay Olivares",
+   "apellidos": "Sulantay Olivares",
+   "partido": "Unión Demócrata Independiente",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1117,9 +1117,9 @@
   {
    "id": "D1175",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "CRISTIÁN TAPIA RAMOS",
-   "apellidos": "TAPIA RAMOS",
-   "partido": "Independiente",
+   "nombre": "Cristián Tapia Ramos",
+   "apellidos": "Tapia Ramos",
+   "partido": "Independientes",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1129,9 +1129,9 @@
   {
    "id": "D1183",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "FLOR WEISSE NOVOA",
-   "apellidos": "WEISSE NOVOA",
-   "partido": "Independiente",
+   "nombre": "Flor Weisse Novoa",
+   "apellidos": "Weisse Novoa",
+   "partido": "Unión Demócrata Independiente",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1143,7 +1143,7 @@
    "camara": "Cámara de Diputadas y Diputados",
    "nombre": "Roberto Celedón Fernández",
    "apellidos": "Celedón Fernández",
-   "partido": "Independiente",
+   "partido": "Independientes",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1153,9 +1153,9 @@
   {
    "id": "D1186",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "IGNACIO JAIME ACHURRA DIAZ",
-   "apellidos": "ACHURRA DIAZ",
-   "partido": "Independiente",
+   "nombre": "Ignacio Jaime Achurra Diaz",
+   "apellidos": "Achurra Diaz",
+   "partido": "Frente Amplio",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1165,9 +1165,9 @@
   {
    "id": "D1190",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "ENRIQUE ALEJANDRO BASSALETTI RIESS",
-   "apellidos": "BASSALETTI RIESS",
-   "partido": "Independiente",
+   "nombre": "Enrique Alejandro Bassaletti Riess",
+   "apellidos": "Bassaletti Riess",
+   "partido": "Independientes",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1177,9 +1177,9 @@
   {
    "id": "D1191",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "VALENTINA JULIET BECERRA PEÑA",
-   "apellidos": "BECERRA PEÑA",
-   "partido": "Independiente",
+   "nombre": "Valentina Juliet Becerra Peña",
+   "apellidos": "Becerra Peña",
+   "partido": "Partido Republicano",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1189,9 +1189,9 @@
   {
    "id": "D1195",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "CARLOS JOSÉ CARVAJAL GALLARDO",
-   "apellidos": "CARVAJAL GALLARDO",
-   "partido": "Independiente",
+   "nombre": "Carlos José Carvajal Gallardo",
+   "apellidos": "Carvajal Gallardo",
+   "partido": "Independientes",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1201,9 +1201,9 @@
   {
    "id": "D1199",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "JAIME COLOMA ÁLAMOS",
-   "apellidos": "COLOMA ÁLAMOS",
-   "partido": "Independiente",
+   "nombre": "Jaime Coloma Álamos",
+   "apellidos": "Coloma Álamos",
+   "partido": "Unión Demócrata Independiente",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1213,9 +1213,9 @@
   {
    "id": "D1204",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "FRANCISCO JAVIER CRISÓSTOMO LLANOS",
-   "apellidos": "CRISÓSTOMO LLANOS",
-   "partido": "Independiente",
+   "nombre": "Francisco Javier Crisóstomo Llanos",
+   "apellidos": "Crisóstomo Llanos",
+   "partido": "Partido Socialista",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1225,9 +1225,9 @@
   {
    "id": "D1203",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "SEBASTIÁN CRISTOFFANINI JARAQUEMADA",
-   "apellidos": "CRISTOFFANINI JARAQUEMADA",
-   "partido": "Independiente",
+   "nombre": "Sebastián Cristoffanini Jaraquemada",
+   "apellidos": "Cristoffanini Jaraquemada",
+   "partido": "Partido Republicano",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1237,9 +1237,9 @@
   {
    "id": "D1208",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "JORGE ELÍAS GREGORIO DÍAZ IBARRA",
-   "apellidos": "DÍAZ IBARRA",
-   "partido": "Independiente",
+   "nombre": "Jorge Elías Gregorio Díaz Ibarra",
+   "apellidos": "Díaz Ibarra",
+   "partido": "Partido Demócrata Cristiano",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1249,9 +1249,9 @@
   {
    "id": "D1211",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "SOFÍA ALEJANDRA GONZÁLEZ CORTÉS",
-   "apellidos": "GONZÁLEZ CORTÉS",
-   "partido": "Independiente",
+   "nombre": "Sofía Alejandra González Cortés",
+   "apellidos": "González Cortés",
+   "partido": "Partido Comunista",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1261,9 +1261,9 @@
   {
    "id": "D1212",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "ERICH CHRIST GROHS MARÍN",
-   "apellidos": "GROHS MARÍN",
-   "partido": "Independiente",
+   "nombre": "Erich Christ Grohs Marín",
+   "apellidos": "Grohs Marín",
+   "partido": "Partido Nacional Libertario",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1273,9 +1273,9 @@
   {
    "id": "D1217",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "PIER GIUSEPPE KARLEZI HAZLEBY",
-   "apellidos": "KARLEZI HAZLEBY",
-   "partido": "Independiente",
+   "nombre": "Pier Giuseppe Karlezi Hazleby",
+   "apellidos": "Karlezi Hazleby",
+   "partido": "Partido Nacional Libertario",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1285,9 +1285,9 @@
   {
    "id": "D1220",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "LEANDRO JORGE KUNSTMANN COLLADO",
-   "apellidos": "KUNSTMANN COLLADO",
-   "partido": "Independiente",
+   "nombre": "Leandro Jorge Kunstmann Collado",
+   "apellidos": "Kunstmann Collado",
+   "partido": "Partido Republicano",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1297,9 +1297,9 @@
   {
    "id": "D1222",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "ANDREA JACQUELINE MACÍAS PALMA",
-   "apellidos": "MACÍAS PALMA",
-   "partido": "Independiente",
+   "nombre": "Andrea Jacqueline Macías Palma",
+   "apellidos": "Macías Palma",
+   "partido": "Partido Socialista",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1309,9 +1309,9 @@
   {
    "id": "D1223",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "HANS ALBERTO MAROWSKI CUEVAS",
-   "apellidos": "MAROWSKI CUEVAS",
-   "partido": "Independiente",
+   "nombre": "Hans Alberto Marowski Cuevas",
+   "apellidos": "Marowski Cuevas",
+   "partido": "Partido Nacional Libertario",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1321,9 +1321,9 @@
   {
    "id": "D1225",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "CRISTIAN ENRIQUE MENCHACA PINOCHET",
-   "apellidos": "MENCHACA PINOCHET",
-   "partido": "Independiente",
+   "nombre": "Cristian Enrique Menchaca Pinochet",
+   "apellidos": "Menchaca Pinochet",
+   "partido": "Independientes",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1333,9 +1333,9 @@
   {
    "id": "D1230",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "ALEX MANUEL NAHUELQUIN NAHUELQUIN",
-   "apellidos": "NAHUELQUIN NAHUELQUIN",
-   "partido": "Independiente",
+   "nombre": "Alex Manuel Nahuelquin Nahuelquin",
+   "apellidos": "Nahuelquin Nahuelquin",
+   "partido": "Partido de la Gente",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1345,9 +1345,9 @@
   {
    "id": "D1236",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "PAULA ANDREA OLMOS CONTRERAS",
-   "apellidos": "OLMOS CONTRERAS",
-   "partido": "Independiente",
+   "nombre": "Paula Andrea Olmos Contreras",
+   "apellidos": "Olmos Contreras",
+   "partido": "Partido de la Gente",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1357,9 +1357,9 @@
   {
    "id": "D1241",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "PATRICIO ALFONSO PINILLA VALENCIA",
-   "apellidos": "PINILLA VALENCIA",
-   "partido": "Independiente",
+   "nombre": "Patricio Alfonso Pinilla Valencia",
+   "apellidos": "Pinilla Valencia",
+   "partido": "Partido Demócrata Cristiano",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1369,9 +1369,9 @@
   {
    "id": "D1242",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "RODRIGO ALBERTO RAMÍREZ PARRA",
-   "apellidos": "RAMÍREZ PARRA",
-   "partido": "Independiente",
+   "nombre": "Rodrigo Alberto Ramírez Parra",
+   "apellidos": "Ramírez Parra",
+   "partido": "Independientes",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1381,9 +1381,9 @@
   {
    "id": "D1232",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "CRISTIAN ANDRÉS NEIRA MARTÍNEZ",
-   "apellidos": "NEIRA MARTÍNEZ",
-   "partido": "Independiente",
+   "nombre": "Cristian Andrés Neira Martínez",
+   "apellidos": "Neira Martínez",
+   "partido": "Partido Republicano",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1393,9 +1393,9 @@
   {
    "id": "D1243",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "TAMARA ALEJANDRA RAMÍREZ RAMÍREZ",
-   "apellidos": "RAMÍREZ RAMÍREZ",
-   "partido": "Independiente",
+   "nombre": "Tamara Alejandra Ramírez Ramírez",
+   "apellidos": "Ramírez Ramírez",
+   "partido": "Partido de la Gente",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1405,9 +1405,9 @@
   {
    "id": "D1061",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "ANDREA PARRA SAUTEREL",
-   "apellidos": "PARRA SAUTEREL",
-   "partido": "Independiente",
+   "nombre": "Andrea Parra Sauterel",
+   "apellidos": "Parra Sauterel",
+   "partido": "Partido Por la Democracia",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1417,9 +1417,9 @@
   {
    "id": "D1213",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "IRACÍ LUIZA HASSLER JACOB",
-   "apellidos": "HASSLER JACOB",
-   "partido": "Independiente",
+   "nombre": "Irací Luiza Hassler Jacob",
+   "apellidos": "Hassler Jacob",
+   "partido": "Partido Comunista",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1429,9 +1429,9 @@
   {
    "id": "D1193",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "PATRICIO ANTONIO BRIONES MOLLER",
-   "apellidos": "BRIONES MOLLER",
-   "partido": "Independiente",
+   "nombre": "Patricio Antonio Briones Moller",
+   "apellidos": "Briones Moller",
+   "partido": "Partido de la Gente",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1441,9 +1441,9 @@
   {
    "id": "D1259",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "JUAN MARCELO VALENZUELA HENRIQUEZ",
-   "apellidos": "VALENZUELA HENRIQUEZ",
-   "partido": "Independiente",
+   "nombre": "Juan Marcelo Valenzuela Henriquez",
+   "apellidos": "Valenzuela Henriquez",
+   "partido": "Partido de la Gente",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1453,9 +1453,9 @@
   {
    "id": "D803",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "RENÉ ALINCO BUSTOS",
-   "apellidos": "ALINCO BUSTOS",
-   "partido": "Independiente",
+   "nombre": "René Alinco Bustos",
+   "apellidos": "Alinco Bustos",
+   "partido": "Independientes",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1465,9 +1465,9 @@
   {
    "id": "D1021",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "ANDRÉS CELIS MONTT",
-   "apellidos": "CELIS MONTT",
-   "partido": "Independiente",
+   "nombre": "Andrés Celis Montt",
+   "apellidos": "Celis Montt",
+   "partido": "Renovación Nacional",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1477,9 +1477,9 @@
   {
    "id": "D1059",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "XIMENA OSSANDÓN IRARRÁZABAL",
-   "apellidos": "OSSANDÓN IRARRÁZABAL",
-   "partido": "Independiente",
+   "nombre": "Ximena Ossandón Irarrázabal",
+   "apellidos": "Ossandón Irarrázabal",
+   "partido": "Renovación Nacional",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1489,9 +1489,9 @@
   {
    "id": "D1087",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "GAEL YEOMANS ARAYA",
-   "apellidos": "YEOMANS ARAYA",
-   "partido": "Independiente",
+   "nombre": "Gael Yeomans Araya",
+   "apellidos": "Yeomans Araya",
+   "partido": "Frente Amplio",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1501,9 +1501,9 @@
   {
    "id": "D1114",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "FELIX ELLIOT BUGUEÑO SOTELO",
-   "apellidos": "BUGUEÑO SOTELO",
-   "partido": "Independiente",
+   "nombre": "Felix Elliot Bugueño Sotelo",
+   "apellidos": "Bugueño Sotelo",
+   "partido": "Frente Amplio",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1513,9 +1513,9 @@
   {
    "id": "D1133",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "JUAN IRARRÁZAVAL ROSSEL",
-   "apellidos": "IRARRÁZAVAL ROSSEL",
-   "partido": "Independiente",
+   "nombre": "Juan Irarrázaval Rossel",
+   "apellidos": "Irarrázaval Rossel",
+   "partido": "Partido Republicano",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1525,9 +1525,9 @@
   {
    "id": "D1153",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "COCA ERICKA ÑANCO VÁSQUEZ",
-   "apellidos": "ÑANCO VÁSQUEZ",
-   "partido": "Independiente",
+   "nombre": "Coca Ericka Ñanco Vásquez",
+   "apellidos": "Ñanco Vásquez",
+   "partido": "Frente Amplio",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1537,9 +1537,9 @@
   {
    "id": "D1177",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "CAROLINA TELLO ROJAS",
-   "apellidos": "TELLO ROJAS",
-   "partido": "Independiente",
+   "nombre": "Carolina Tello Rojas",
+   "apellidos": "Tello Rojas",
+   "partido": "Frente Amplio",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1549,9 +1549,9 @@
   {
    "id": "D1194",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "DANIEL EDUARDO BUSTOS LEAL",
-   "apellidos": "BUSTOS LEAL",
-   "partido": "Independiente",
+   "nombre": "Daniel Eduardo Bustos Leal",
+   "apellidos": "Bustos Leal",
+   "partido": "Partido Republicano",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1561,9 +1561,9 @@
   {
    "id": "D1240",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "ZANDRA ESTHER PARISI FERNÁNDEZ",
-   "apellidos": "PARISI FERNÁNDEZ",
-   "partido": "Independiente",
+   "nombre": "Zandra Esther Parisi Fernández",
+   "apellidos": "Parisi Fernández",
+   "partido": "Partido de la Gente",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1573,9 +1573,9 @@
   {
    "id": "D1107",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "MARIA FRANCISCA BELLO CAMPOS",
-   "apellidos": "BELLO CAMPOS",
-   "partido": "Independiente",
+   "nombre": "Maria Francisca Bello Campos",
+   "apellidos": "Bello Campos",
+   "partido": "Frente Amplio",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1585,9 +1585,9 @@
   {
    "id": "D1205",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "CARLOS CÉSAR LUIS CUADRADO PRATS",
-   "apellidos": "CUADRADO PRATS",
-   "partido": "Independiente",
+   "nombre": "Carlos César Luis Cuadrado Prats",
+   "apellidos": "Cuadrado Prats",
+   "partido": "Partido Por la Democracia",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1597,9 +1597,9 @@
   {
    "id": "D1250",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "BERNARDO ANTONIO SALINAS MAYA",
-   "apellidos": "SALINAS MAYA",
-   "partido": "Independiente",
+   "nombre": "Bernardo Antonio Salinas Maya",
+   "apellidos": "Salinas Maya",
+   "partido": "Partido Comunista",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1609,9 +1609,9 @@
   {
    "id": "D1216",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "STEPHANIE JÉLDREZ ORTIZ",
-   "apellidos": "JÉLDREZ ORTIZ",
-   "partido": "Independiente",
+   "nombre": "Stephanie Jéldrez Ortiz",
+   "apellidos": "Jéldrez Ortiz",
+   "partido": "Partido Republicano",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1621,9 +1621,9 @@
   {
    "id": "D1150",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "BENJAMÍN MORENO BASCUR",
-   "apellidos": "MORENO BASCUR",
-   "partido": "Independiente",
+   "nombre": "Benjamín Moreno Bascur",
+   "apellidos": "Moreno Bascur",
+   "partido": "Partido Republicano",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1633,9 +1633,9 @@
   {
    "id": "D1256",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "TATIANA KARINA URRUTIA HERRERA",
-   "apellidos": "URRUTIA HERRERA",
-   "partido": "Independiente",
+   "nombre": "Tatiana Karina Urrutia Herrera",
+   "apellidos": "Urrutia Herrera",
+   "partido": "Frente Amplio",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1645,9 +1645,9 @@
   {
    "id": "D986",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "MARCELA HERNANDO PÉREZ",
-   "apellidos": "HERNANDO PÉREZ",
-   "partido": "Independiente",
+   "nombre": "Marcela Hernando Pérez",
+   "apellidos": "Hernando Pérez",
+   "partido": "Partido Radical de Chile",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1657,9 +1657,9 @@
   {
    "id": "D1077",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "RAÚL SOTO MARDONES",
-   "apellidos": "SOTO MARDONES",
-   "partido": "Independiente",
+   "nombre": "Raúl Soto Mardones",
+   "apellidos": "Soto Mardones",
+   "partido": "Partido Por la Democracia",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1669,9 +1669,9 @@
   {
    "id": "D1170",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "LUIS SÁNCHEZ OSSA",
-   "apellidos": "SÁNCHEZ OSSA",
-   "partido": "Independiente",
+   "nombre": "Luis Sánchez Ossa",
+   "apellidos": "Sánchez Ossa",
+   "partido": "Partido Republicano",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1681,9 +1681,9 @@
   {
    "id": "D1028",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "EDUARDO DURÁN SALINAS",
-   "apellidos": "DURÁN SALINAS",
-   "partido": "Independiente",
+   "nombre": "Eduardo Durán Salinas",
+   "apellidos": "Durán Salinas",
+   "partido": "Renovación Nacional",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1693,9 +1693,9 @@
   {
    "id": "D1117",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "IRENE NATHALIE CASTILLO ROJAS",
-   "apellidos": "CASTILLO ROJAS",
-   "partido": "Independiente",
+   "nombre": "Irene Nathalie Castillo Rojas",
+   "apellidos": "Castillo Rojas",
+   "partido": "Partido Comunista",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1705,9 +1705,9 @@
   {
    "id": "D1181",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "NELSON VENEGAS SALAZAR",
-   "apellidos": "VENEGAS SALAZAR",
-   "partido": "Independiente",
+   "nombre": "Nelson Venegas Salazar",
+   "apellidos": "Venegas Salazar",
+   "partido": "Partido Socialista",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1717,9 +1717,9 @@
   {
    "id": "D1229",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "JAVIER ANTONIO MUÑOZ RIQUELME",
-   "apellidos": "MUÑOZ RIQUELME",
-   "partido": "Independiente",
+   "nombre": "Javier Antonio Muñoz Riquelme",
+   "apellidos": "Muñoz Riquelme",
+   "partido": "Partido Demócrata Cristiano",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1729,9 +1729,9 @@
   {
    "id": "D1214",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "CONSTANZA VERÓNICA HUBE PORTUS",
-   "apellidos": "HUBE PORTUS",
-   "partido": "Independiente",
+   "nombre": "Constanza Verónica Hube Portus",
+   "apellidos": "Hube Portus",
+   "partido": "Unión Demócrata Independiente",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1741,9 +1741,9 @@
   {
    "id": "D872",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "JAIME MULET MARTÍNEZ",
-   "apellidos": "MULET MARTÍNEZ",
-   "partido": "Independiente",
+   "nombre": "Jaime Mulet Martínez",
+   "apellidos": "Mulet Martínez",
+   "partido": "Federación Regionalista Verde Social",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1753,9 +1753,9 @@
   {
    "id": "D1054",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "FRANCESCA MUÑOZ GONZÁLEZ",
-   "apellidos": "MUÑOZ GONZÁLEZ",
-   "partido": "Independiente",
+   "nombre": "Francesca Muñoz González",
+   "apellidos": "Muñoz González",
+   "partido": "Partido Cristiano de Chile",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1765,9 +1765,9 @@
   {
    "id": "D1100",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "CRISTIÁN ARAYA LERDO DE TEJADA",
-   "apellidos": "ARAYA LERDO DE TEJADA",
-   "partido": "Independiente",
+   "nombre": "Cristián Araya Lerdo de Tejada",
+   "apellidos": "Araya Lerdo de Tejada",
+   "partido": "Partido Republicano",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1777,9 +1777,9 @@
   {
    "id": "D1142",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "DANIEL MANOUCHEHRI LOBOS",
-   "apellidos": "MANOUCHEHRI LOBOS",
-   "partido": "Independiente",
+   "nombre": "Daniel Manouchehri Lobos",
+   "apellidos": "Manouchehri Lobos",
+   "partido": "Partido Socialista",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1789,9 +1789,9 @@
   {
    "id": "D1178",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "HÉCTOR ULLOA AGUILERA",
-   "apellidos": "ULLOA AGUILERA",
-   "partido": "Independiente",
+   "nombre": "Héctor Ulloa Aguilera",
+   "apellidos": "Ulloa Aguilera",
+   "partido": "Independientes",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1801,9 +1801,9 @@
   {
    "id": "D1202",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "EDUARDO ANDRÉS CRETTON REBOLLEDO",
-   "apellidos": "CRETTON REBOLLEDO",
-   "partido": "Independiente",
+   "nombre": "Eduardo Andrés Cretton Rebolledo",
+   "apellidos": "Cretton Rebolledo",
+   "partido": "Unión Demócrata Independiente",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1813,9 +1813,9 @@
   {
    "id": "D1233",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "RICARDO ANDRÉS NEUMANN BERTÍN",
-   "apellidos": "NEUMANN BERTÍN",
-   "partido": "Independiente",
+   "nombre": "Ricardo Andrés Neumann Bertín",
+   "apellidos": "Neumann Bertín",
+   "partido": "Unión Demócrata Independiente",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1825,9 +1825,9 @@
   {
    "id": "D815",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "SERGIO BOBADILLA MUÑOZ",
-   "apellidos": "BOBADILLA MUÑOZ",
-   "partido": "Independiente",
+   "nombre": "Sergio Bobadilla Muñoz",
+   "apellidos": "Bobadilla Muñoz",
+   "partido": "Unión Demócrata Independiente",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1837,9 +1837,9 @@
   {
    "id": "D1013",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "ALEJANDRO BERNALES MALDONADO",
-   "apellidos": "BERNALES MALDONADO",
-   "partido": "Independiente",
+   "nombre": "Alejandro Bernales Maldonado",
+   "apellidos": "Bernales Maldonado",
+   "partido": "Partido Liberal de Chile",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1849,9 +1849,9 @@
   {
    "id": "D1039",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "PAMELA JILES MORENO",
-   "apellidos": "JILES MORENO",
-   "partido": "Independiente",
+   "nombre": "Pamela Jiles Moreno",
+   "apellidos": "Jiles Moreno",
+   "partido": "Partido de la Gente",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1861,9 +1861,9 @@
   {
    "id": "D1062",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "JOANNA PÉREZ OLEA",
-   "apellidos": "PÉREZ OLEA",
-   "partido": "Independiente",
+   "nombre": "Joanna Pérez Olea",
+   "apellidos": "Pérez Olea",
+   "partido": "Partido Demócratas Chile",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1873,9 +1873,9 @@
   {
    "id": "D1082",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "CRISTÓBAL URRUTICOECHEA RÍOS",
-   "apellidos": "URRUTICOECHEA RÍOS",
-   "partido": "Independiente",
+   "nombre": "Cristóbal Urruticoechea Ríos",
+   "apellidos": "Urruticoechea Ríos",
+   "partido": "Partido Nacional Libertario",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1885,9 +1885,9 @@
   {
    "id": "D1108",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "JUAN CARLOS BELTRAN SILVA",
-   "apellidos": "BELTRAN SILVA",
-   "partido": "Independiente",
+   "nombre": "Juan Carlos Beltran Silva",
+   "apellidos": "Beltran Silva",
+   "partido": "Renovación Nacional",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1897,9 +1897,9 @@
   {
    "id": "D1128",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "ANA MARÍA GAZMURI VIEIRA",
-   "apellidos": "GAZMURI VIEIRA",
-   "partido": "Independiente",
+   "nombre": "Ana María Gazmuri Vieira",
+   "apellidos": "Gazmuri Vieira",
+   "partido": "Partido Acción Humanista",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1909,9 +1909,9 @@
   {
    "id": "D1146",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "JOSE CARLOS MEZA PEREIRA",
-   "apellidos": "MEZA PEREIRA",
-   "partido": "Independiente",
+   "nombre": "Jose Carlos Meza Pereira",
+   "apellidos": "Meza Pereira",
+   "partido": "Partido Republicano",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1921,9 +1921,9 @@
   {
    "id": "D1166",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "NATALIA ANGELICA ROMERO TALGUIA",
-   "apellidos": "ROMERO TALGUIA",
-   "partido": "Independiente",
+   "nombre": "Natalia Angelica Romero Talguia",
+   "apellidos": "Romero Talguia",
+   "partido": "Independientes",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1933,9 +1933,9 @@
   {
    "id": "D1176",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "HOTUITI TEAO DRAGO",
-   "apellidos": "TEAO DRAGO",
-   "partido": "Independiente",
+   "nombre": "Hotuiti Teao Drago",
+   "apellidos": "Teao Drago",
+   "partido": "Independientes",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1945,9 +1945,9 @@
   {
    "id": "D1188",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "MARCOS PATRICIO BARRAZA GOMEZ",
-   "apellidos": "BARRAZA GOMEZ",
-   "partido": "Independiente",
+   "nombre": "Marcos Patricio Barraza Gomez",
+   "apellidos": "Barraza Gomez",
+   "partido": "Partido Comunista",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1957,9 +1957,9 @@
   {
    "id": "D1197",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "CARLOS LUIS CHANDÍA ALARCÓN",
-   "apellidos": "CHANDÍA ALARCÓN",
-   "partido": "Independiente",
+   "nombre": "Carlos Luis Chandía Alarcón",
+   "apellidos": "Chandía Alarcón",
+   "partido": "Renovación Nacional",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1969,9 +1969,9 @@
   {
    "id": "D1206",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "CAROLINA ELSA ICELA CUCUMIDES CALDERÓN",
-   "apellidos": "CUCUMIDES CALDERÓN",
-   "partido": "Independiente",
+   "nombre": "Carolina Elsa Icela Cucumides Calderón",
+   "apellidos": "Cucumides Calderón",
+   "partido": "Independientes",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1981,9 +1981,9 @@
   {
    "id": "D1218",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "JOSÉ ANTONIO KAST ADRIASOLA",
-   "apellidos": "KAST ADRIASOLA",
-   "partido": "Independiente",
+   "nombre": "José Antonio Kast Adriasola",
+   "apellidos": "Kast Adriasola",
+   "partido": "Partido Republicano",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -1993,9 +1993,9 @@
   {
    "id": "D1228",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "PAULINA ANDREA MUÑOZ MINTE",
-   "apellidos": "MUÑOZ MINTE",
-   "partido": "Independiente",
+   "nombre": "Paulina Andrea Muñoz Minte",
+   "apellidos": "Muñoz Minte",
+   "partido": "Partido Nacional Libertario",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -2005,9 +2005,9 @@
   {
    "id": "D1238",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "ÁLVARO ÁNDRÉS ORTIZ VERA",
-   "apellidos": "ORTIZ VERA",
-   "partido": "Independiente",
+   "nombre": "Álvaro Ándrés Ortiz Vera",
+   "apellidos": "Ortiz Vera",
+   "partido": "Partido Demócrata Cristiano",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -2017,9 +2017,9 @@
   {
    "id": "D1198",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "PAZ CHARPENTIER RAJCEVICH",
-   "apellidos": "CHARPENTIER RAJCEVICH",
-   "partido": "Independiente",
+   "nombre": "Paz Charpentier Rajcevich",
+   "apellidos": "Charpentier Rajcevich",
+   "partido": "Partido Republicano",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -2029,9 +2029,9 @@
   {
    "id": "D1234",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "MARIO ANTONIO OLAVARRÍA RODRÍGUEZ",
-   "apellidos": "OLAVARRÍA RODRÍGUEZ",
-   "partido": "Independiente",
+   "nombre": "Mario Antonio Olavarría Rodríguez",
+   "apellidos": "Olavarría Rodríguez",
+   "partido": "Unión Demócrata Independiente",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -2041,9 +2041,9 @@
   {
    "id": "D1127",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "LORENA FRIES MONLEÓN",
-   "apellidos": "FRIES MONLEÓN",
-   "partido": "Independiente",
+   "nombre": "Lorena Fries Monleón",
+   "apellidos": "Fries Monleón",
+   "partido": "Frente Amplio",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -2053,9 +2053,9 @@
   {
    "id": "D1143",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "CRISTÓBAL MARTÍNEZ RAMÍREZ",
-   "apellidos": "MARTÍNEZ RAMÍREZ",
-   "partido": "Independiente",
+   "nombre": "Cristóbal Martínez Ramírez",
+   "apellidos": "Martínez Ramírez",
+   "partido": "Unión Demócrata Independiente",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -2065,9 +2065,9 @@
   {
    "id": "D1157",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "MARLENE PÉREZ CARTES",
-   "apellidos": "PÉREZ CARTES",
-   "partido": "Independiente",
+   "nombre": "Marlene Pérez Cartes",
+   "apellidos": "Pérez Cartes",
+   "partido": "Independientes",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -2077,9 +2077,9 @@
   {
    "id": "D1173",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "DANIELA SERRANO SALAZAR",
-   "apellidos": "SERRANO SALAZAR",
-   "partido": "Independiente",
+   "nombre": "Daniela Serrano Salazar",
+   "apellidos": "Serrano Salazar",
+   "partido": "Partido Comunista",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -2089,9 +2089,9 @@
   {
    "id": "D1180",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "CONSUELO VELOSO ÁVILA",
-   "apellidos": "VELOSO ÁVILA",
-   "partido": "Independiente",
+   "nombre": "Consuelo Veloso Ávila",
+   "apellidos": "Veloso Ávila",
+   "partido": "Frente Amplio",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -2101,9 +2101,9 @@
   {
    "id": "D1187",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "CARLO ALEJANDRO ANTONIO ARQUEROS PIZARRO",
-   "apellidos": "ARQUEROS PIZARRO",
-   "partido": "Independiente",
+   "nombre": "Carlo Alejandro Antonio Arqueros Pizarro",
+   "apellidos": "Arqueros Pizarro",
+   "partido": "Partido Republicano",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -2113,9 +2113,9 @@
   {
    "id": "D1192",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "LILIAN ALEJANDRA BETANCURT DELGADO",
-   "apellidos": "BETANCURT DELGADO",
-   "partido": "Independiente",
+   "nombre": "Lilian Alejandra Betancurt Delgado",
+   "apellidos": "Betancurt Delgado",
+   "partido": "Partido de la Gente",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -2125,9 +2125,9 @@
   {
    "id": "D1196",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "PRISCILLA ELENA CASTILLO GERLI",
-   "apellidos": "CASTILLO GERLI",
-   "partido": "Independiente",
+   "nombre": "Priscilla Elena Castillo Gerli",
+   "apellidos": "Castillo Gerli",
+   "partido": "Partido Demócrata Cristiano",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -2137,9 +2137,9 @@
   {
    "id": "D1201",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "FLOR ROSSANY CONTRERAS VIVALLO",
-   "apellidos": "CONTRERAS VIVALLO",
-   "partido": "Independiente",
+   "nombre": "Flor Rossany Contreras Vivallo",
+   "apellidos": "Contreras Vivallo",
+   "partido": "Partido de la Gente",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -2149,9 +2149,9 @@
   {
    "id": "D1210",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "GUSTAVO ADOLFO GATICA VILLARROEL",
-   "apellidos": "GATICA VILLARROEL",
-   "partido": "Independiente",
+   "nombre": "Gustavo Adolfo Gatica Villarroel",
+   "apellidos": "Gatica Villarroel",
+   "partido": "Independientes",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -2161,9 +2161,9 @@
   {
    "id": "D1219",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "TOMÁS WALTER RAFAEL KAST SOMMERHOFF",
-   "apellidos": "KAST SOMMERHOFF",
-   "partido": "Independiente",
+   "nombre": "Tomás Walter Rafael Kast Sommerhoff",
+   "apellidos": "Kast Sommerhoff",
+   "partido": "Evolución Política",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -2173,9 +2173,9 @@
   {
    "id": "D1224",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "CRISTIAN ANDRÉS MELLA ANDAUR",
-   "apellidos": "MELLA ANDAUR",
-   "partido": "Independiente",
+   "nombre": "Cristian Andrés Mella Andaur",
+   "apellidos": "Mella Andaur",
+   "partido": "Partido Demócrata Cristiano",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -2185,9 +2185,9 @@
   {
    "id": "D1227",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "CLAUDIA PATRICIA MORA VEGA",
-   "apellidos": "MORA VEGA",
-   "partido": "Independiente",
+   "nombre": "Claudia Patricia Mora Vega",
+   "apellidos": "Mora Vega",
+   "partido": "Renovación Nacional",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -2197,9 +2197,9 @@
   {
    "id": "D1231",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "XIMENA ANDREA NARANJO PINTO",
-   "apellidos": "NARANJO PINTO",
-   "partido": "Independiente",
+   "nombre": "Ximena Andrea Naranjo Pinto",
+   "apellidos": "Naranjo Pinto",
+   "partido": "Independientes",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -2209,9 +2209,9 @@
   {
    "id": "D1235",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "JAVIER IGNACIO OLIVARES AVENDAÑO",
-   "apellidos": "OLIVARES AVENDAÑO",
-   "partido": "Independiente",
+   "nombre": "Javier Ignacio Olivares Avendaño",
+   "apellidos": "Olivares Avendaño",
+   "partido": "Partido de la Gente",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -2221,9 +2221,9 @@
   {
    "id": "D1239",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "FABIÁN MAURICIO OSSANDÓN BRICEÑO",
-   "apellidos": "OSSANDÓN BRICEÑO",
-   "partido": "Independiente",
+   "nombre": "Fabián Mauricio Ossandón Briceño",
+   "apellidos": "Ossandón Briceño",
+   "partido": "Partido de la Gente",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -2233,9 +2233,9 @@
   {
    "id": "D1189",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "JAIME ANDRÉS BASSA MERCADO",
-   "apellidos": "BASSA MERCADO",
-   "partido": "Independiente",
+   "nombre": "Jaime Andrés Bassa Mercado",
+   "apellidos": "Bassa Mercado",
+   "partido": "Frente Amplio",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -2245,9 +2245,9 @@
   {
    "id": "D1200",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "CRISTIAN ALEJANDRO CONTRERAS RADOVIC",
-   "apellidos": "CONTRERAS RADOVIC",
-   "partido": "Independiente",
+   "nombre": "Cristian Alejandro Contreras Radovic",
+   "apellidos": "Contreras Radovic",
+   "partido": "Partido de la Gente",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -2257,9 +2257,9 @@
   {
    "id": "D1244",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "CLAUDIA ELENA REYES LARENAS",
-   "apellidos": "REYES LARENAS",
-   "partido": "Independiente",
+   "nombre": "Claudia Elena Reyes Larenas",
+   "apellidos": "Reyes Larenas",
+   "partido": "Partido Republicano",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -2269,9 +2269,9 @@
   {
    "id": "D1245",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "ALEJANDRO GABRIEL RIQUELME DUCCI",
-   "apellidos": "RIQUELME DUCCI",
-   "partido": "Independiente",
+   "nombre": "Alejandro Gabriel Riquelme Ducci",
+   "apellidos": "Riquelme Ducci",
+   "partido": "Partido Republicano",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -2281,9 +2281,9 @@
   {
    "id": "D1246",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "JOSÉ ANTONIO RIVAS VILLALOBOS",
-   "apellidos": "RIVAS VILLALOBOS",
-   "partido": "Independiente",
+   "nombre": "José Antonio Rivas Villalobos",
+   "apellidos": "Rivas Villalobos",
+   "partido": "Partido Socialista",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -2293,9 +2293,9 @@
   {
    "id": "D1247",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "JAVIERA VALENTINA RODRÍGUEZ PASCUAL",
-   "apellidos": "RODRÍGUEZ PASCUAL",
-   "partido": "Independiente",
+   "nombre": "Javiera Valentina Rodríguez Pascual",
+   "apellidos": "Rodríguez Pascual",
+   "partido": "Partido Republicano",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -2305,9 +2305,9 @@
   {
    "id": "D1248",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "FELIPE ROSS CORREA",
-   "apellidos": "ROSS CORREA",
-   "partido": "Independiente",
+   "nombre": "Felipe Ross Correa",
+   "apellidos": "Ross Correa",
+   "partido": "Partido Republicano",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -2317,9 +2317,9 @@
   {
    "id": "D1249",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "OMAR RASHID SABAT GUZMÁN",
-   "apellidos": "SABAT GUZMÁN",
-   "partido": "Independiente",
+   "nombre": "Omar Rashid Sabat Guzmán",
+   "apellidos": "Sabat Guzmán",
+   "partido": "Independientes",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -2329,9 +2329,9 @@
   {
    "id": "D1251",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "MACARENA EUGENIA SANTELICES CAÑAS",
-   "apellidos": "SANTELICES CAÑAS",
-   "partido": "Independiente",
+   "nombre": "Macarena Eugenia Santelices Cañas",
+   "apellidos": "Santelices Cañas",
+   "partido": "Independientes",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -2341,9 +2341,9 @@
   {
    "id": "D1252",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "CONSTANZA GABRIELA SCHONHAUT SOTO",
-   "apellidos": "SCHONHAUT SOTO",
-   "partido": "Independiente",
+   "nombre": "Constanza Gabriela Schonhaut Soto",
+   "apellidos": "Schonhaut Soto",
+   "partido": "Frente Amplio",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -2353,9 +2353,9 @@
   {
    "id": "D1253",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "FERNANDO UGARTE TEJEDA",
-   "apellidos": "UGARTE TEJEDA",
-   "partido": "Independiente",
+   "nombre": "Fernando Ugarte Tejeda",
+   "apellidos": "Ugarte Tejeda",
+   "partido": "Partido Republicano",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -2365,9 +2365,9 @@
   {
    "id": "D1254",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "IGNACIO JOSÉ URCULLÚ CLÈMENT-LUND",
-   "apellidos": "URCULLÚ CLÈMENT-LUND",
-   "partido": "Independiente",
+   "nombre": "Ignacio José Urcullú Clèment-lund",
+   "apellidos": "Urcullú Clèment-lund",
+   "partido": "Partido Republicano",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -2377,9 +2377,9 @@
   {
    "id": "D1255",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "EILEEN PATRICIA URQUETA ROJAS",
-   "apellidos": "URQUETA ROJAS",
-   "partido": "Independiente",
+   "nombre": "Eileen Patricia Urqueta Rojas",
+   "apellidos": "Urqueta Rojas",
+   "partido": "Partido de la Gente",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -2389,9 +2389,9 @@
   {
    "id": "D1257",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "ALEJANDRA VALDEBENITO TORRES",
-   "apellidos": "VALDEBENITO TORRES",
-   "partido": "Independiente",
+   "nombre": "Alejandra Valdebenito Torres",
+   "apellidos": "Valdebenito Torres",
+   "partido": "Unión Demócrata Independiente",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -2401,9 +2401,9 @@
   {
    "id": "D1258",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "GUILLERMO VICTORIANO VALDÉS CARMONA",
-   "apellidos": "VALDÉS CARMONA",
-   "partido": "Independiente",
+   "nombre": "Guillermo Victoriano Valdés Carmona",
+   "apellidos": "Valdés Carmona",
+   "partido": "Partido de la Gente",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -2413,9 +2413,9 @@
   {
    "id": "D1260",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "CÉSAR IGNACIO VALENZUELA MAASS",
-   "apellidos": "VALENZUELA MAASS",
-   "partido": "Independiente",
+   "nombre": "César Ignacio Valenzuela Maass",
+   "apellidos": "Valenzuela Maass",
+   "partido": "Partido Socialista",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -2425,9 +2425,9 @@
   {
    "id": "D1261",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "DANIEL ELÍAS VALENZUELA SALAZAR",
-   "apellidos": "VALENZUELA SALAZAR",
-   "partido": "Independiente",
+   "nombre": "Daniel Elías Valenzuela Salazar",
+   "apellidos": "Valenzuela Salazar",
+   "partido": "Independientes",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -2437,9 +2437,9 @@
   {
    "id": "D1262",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "DIEGO ALFONSO VERGARA RODRÍGUEZ",
-   "apellidos": "VERGARA RODRÍGUEZ",
-   "partido": "Independiente",
+   "nombre": "Diego Alfonso Vergara Rodríguez",
+   "apellidos": "Vergara Rodríguez",
+   "partido": "Partido Republicano",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -2449,9 +2449,9 @@
   {
    "id": "D1182",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "SEBASTIÁN VIDELA CASTILLO",
-   "apellidos": "VIDELA CASTILLO",
-   "partido": "Independiente",
+   "nombre": "Sebastián Videla Castillo",
+   "apellidos": "Videla Castillo",
+   "partido": "Independientes",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -2461,9 +2461,9 @@
   {
    "id": "D1263",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "SEBASTIÁN NICOLÁS ZAMORA SOTO",
-   "apellidos": "ZAMORA SOTO",
-   "partido": "Independiente",
+   "nombre": "Sebastián Nicolás Zamora Soto",
+   "apellidos": "Zamora Soto",
+   "partido": "Independientes",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -2473,9 +2473,9 @@
   {
    "id": "D1264",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "FERNANDO JORGE ZAMORANO PERALTA",
-   "apellidos": "ZAMORANO PERALTA",
-   "partido": "Independiente",
+   "nombre": "Fernando Jorge Zamorano Peralta",
+   "apellidos": "Zamorano Peralta",
+   "partido": "Partido Por la Democracia",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -2485,9 +2485,9 @@
   {
    "id": "D1209",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "MATÍAS JOSÉ FERNÁNDEZ HARTWIG",
-   "apellidos": "FERNÁNDEZ HARTWIG",
-   "partido": "Independiente",
+   "nombre": "Matías José Fernández Hartwig",
+   "apellidos": "Fernández Hartwig",
+   "partido": "Frente Amplio",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -2497,9 +2497,9 @@
   {
    "id": "D1221",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "BENJAMÍN ISRAEL LORCA INZUNZA",
-   "apellidos": "LORCA INZUNZA",
-   "partido": "Independiente",
+   "nombre": "Benjamín Israel Lorca Inzunza",
+   "apellidos": "Lorca Inzunza",
+   "partido": "Partido Republicano",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -2509,9 +2509,9 @@
   {
    "id": "D1226",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "JOSÉ FRANCISCO JUAN DIEGO MONTALVA FEUERHAKE",
-   "apellidos": "MONTALVA FEUERHAKE",
-   "partido": "Independiente",
+   "nombre": "José Francisco Juan Diego Montalva Feuerhake",
+   "apellidos": "Montalva Feuerhake",
+   "partido": "Independientes",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -2521,9 +2521,9 @@
   {
    "id": "D1237",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "FRANCISCO JAVIER ORREGO GUTIÉRREZ",
-   "apellidos": "ORREGO GUTIÉRREZ",
-   "partido": "Independiente",
+   "nombre": "Francisco Javier Orrego Gutiérrez",
+   "apellidos": "Orrego Gutiérrez",
+   "partido": "Renovación Nacional",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -2533,9 +2533,9 @@
   {
    "id": "D1060",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "LUIS PARDO SÁINZ",
-   "apellidos": "PARDO SÁINZ",
-   "partido": "Independiente",
+   "nombre": "Luis Pardo Sáinz",
+   "apellidos": "Pardo Sáinz",
+   "partido": "Renovación Nacional",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -2545,9 +2545,9 @@
   {
    "id": "D1207",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "VALENTINA BELÉN CÁCERES MONSÁLVEZ",
-   "apellidos": "CÁCERES MONSÁLVEZ",
-   "partido": "Independiente",
+   "nombre": "Valentina Belén Cáceres Monsálvez",
+   "apellidos": "Cáceres Monsálvez",
+   "partido": "Independientes",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
@@ -2557,9 +2557,9 @@
   {
    "id": "D1215",
    "camara": "Cámara de Diputadas y Diputados",
-   "nombre": "ALVARO ARTURO JOFRÉ CACERES",
-   "apellidos": "JOFRÉ CACERES",
-   "partido": "Independiente",
+   "nombre": "Alvaro Arturo Jofré Caceres",
+   "apellidos": "Jofré Caceres",
+   "partido": "Partido Nacional Libertario",
    "territorio": null,
    "dieta_bruta": 8239091,
    "enlaces": {
