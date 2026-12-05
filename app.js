@@ -26,7 +26,7 @@
       ["Horas extra", p.horas_extra], ["Viáticos (aparte)", p.viaticos],
     ].map(filaDesglose).join("");
     return `<details class="desglose"><summary>ver detalle</summary><ul>${filas}
-      ${p.asignaciones_txt ? `<li class="txt">El bruto incluye: ${esc(p.asignaciones_txt)}</li>` : ""}</ul></details>`;
+      ${/[a-záéíóúñ]{4}/i.test(p.asignaciones_txt || "") ? `<li class="txt">El bruto incluye: ${esc(p.asignaciones_txt)}</li>` : ""}</ul></details>`;
   };
 
   // ------------------------------------------------------------------ vistas
@@ -139,7 +139,7 @@
       ],
       notas: `
         <li><strong>Remuneración bruta:</strong> es el total antes de impuestos y cotizaciones, e incluye las asignaciones del cargo (municipal, de alcalde, profesional, etc.). El <strong>líquido</strong> es lo que efectivamente se recibe, según lo informa el municipio.</li>
-        <li><strong>Bonos y extras:</strong> suma lo que el municipio informa aparte del bruto: remuneración adicional, bonos e incentivos y horas extra. El <strong>total bruto del mes</strong> es el bruto más esos montos; en «ver detalle» se ve cada parte y las asignaciones incluidas. Los viáticos se muestran aparte porque son reembolsos de gastos de viaje. Un «—» significa que el municipio no informó montos aparte.</li>
+        <li><strong>Bonos y extras:</strong> suma lo que el municipio informa aparte del bruto: remuneración adicional, bonos e incentivos y horas extra. El <strong>total bruto del mes</strong> es el bruto más esos montos; en «ver detalle» se ve cada parte y las asignaciones incluidas. Los bonos de desempeño suelen pagarse cada tres meses o una vez al año, por eso aparecen solo en el mes en que se pagan. Los viáticos se muestran aparte porque son reembolsos de gastos de viaje. Un «—» significa que el municipio no informó montos aparte ese mes.</li>
         <li><strong>Partido:</strong> es el partido con que fue electo en las elecciones municipales de 2024, según los resultados del Servel, con el pacto debajo. «Independiente» indica que no milita en un partido, aunque haya ido en un pacto. Si dice «sin dato», quien ocupa el cargo no coincide con la persona electa (por ejemplo, una alcaldía subrogante).</li>
         <li>Cada fila muestra el mes más reciente que publicó esa municipalidad. Algunas publican con atraso, por eso los meses pueden diferir.</li>
         <li>Los montos marcados como «posible pago parcial» están bajo el mínimo legal de un alcalde. Suelen ser pagos de una parte del mes o errores en lo que informó el municipio, y no se consideran en el promedio, el máximo ni el mínimo.</li>

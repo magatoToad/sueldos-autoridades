@@ -143,7 +143,8 @@ def extras_planta(f) -> dict:
     horas = sum(numero(f.get(c)) or 0 for c in ("Pago extra diurnas", "Pago extra nocturnas", "Pago extra festivas"))
     asig = re.sub(r"\s+", " ", (f.get("asignaciones") or "")).strip(" .;-")
     return {
-        "asignaciones_txt": asig[:300] or None,
+        # algunos municipios ponen solo códigos internos, como "(42)(76)": no se muestran
+        "asignaciones_txt": asig[:300] if re.search(r"[A-Za-zÁÉÍÓÚáéíóúñ]{4}", asig) else None,
         "adicional": numero(f.get("remu_adicional")),
         "bonos": numero(f.get("remu_bonoin")),
         "horas_extra": horas or None,
