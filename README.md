@@ -1,32 +1,21 @@
-# Dietas y asignaciones parlamentarias · Chile
+# Dietas parlamentarias · Chile
 
-Sitio estático (GitHub Pages) que muestra la dieta, los gastos operacionales y el personal de apoyo de los diputados y senadores de Chile, con datos oficiales de transparencia activa.
+Sitio estático (GitHub Pages) con la dieta de los 155 diputados y 50 senadores de Chile y enlaces directos a la ficha oficial de transparencia de cada uno (gastos operacionales, personal de apoyo y asesorías).
 
-## Cómo se actualiza (a mano, una vez al mes)
+Sitio: https://magatotoad.github.io/sueldos-autoridades/
 
-Los sitios del Senado y de la Cámara rechazan las consultas que vienen desde los servidores de GitHub, así que la actualización se corre desde un PC en Chile.
+## Qué datos usa
 
-**Preparación (una sola vez):** instalar [Python](https://www.python.org/downloads/) (marcar *Add python.exe to PATH*) y [Git](https://git-scm.com/download/win), y luego:
+| Dato | Fuente | Actualización |
+|---|---|---|
+| Diputados y militancia | API de datos abiertos de la Cámara (`opendata.camara.cl`) | Automática, día 15 de cada mes (GitHub Actions) |
+| Senadores, circunscripción y partido | `data/senadores.json`, copiado de senado.cl | A mano, si cambia la composición |
+| Dieta vigente | senado.cl/transparencia/dietas (constante `DIETA` en `scripts/actualizar.py`) | A mano, si cambia el monto |
 
-```
-git clone https://github.com/magatoToad/sueldos-autoridades
-```
+El Senado y la Cámara rechazan las consultas automáticas a sus páginas de transparencia, así que los montos de asignaciones no se copian: se enlaza a la ficha oficial. Se incorporarán cuando se obtengan en formato de datos abiertos (solicitud por Ley N° 20.285).
 
-**Cada mes (desde el día 15):** doble clic en `actualizar.bat`. El script:
+## Actualización
 
-1. `scripts/actualizar.py` descarga los datos de:
-   - Senado: API pública de transparencia (`web-back.senado.cl/api/transparency`): dietas y gastos operacionales.
-   - Cámara: páginas de transparencia de `camara.cl` (gastos operacionales y personal de apoyo de cada diputado) y `opendata.camara.cl` (militancia).
-2. Valida que los datos estén completos; si no, se detiene y no se publica nada.
-3. Escribe `data/parlamentarios.json`, `data/meta.json` y una copia mensual en `data/historico/`.
-4. Hace commit y push, y GitHub Pages vuelve a publicar el sitio en 1 o 2 minutos.
-
-En Linux o macOS: `pip install -r scripts/requirements.txt && python scripts/actualizar.py`, y luego `git add data && git commit -m "Datos" && git push`.
-
-Todo funciona con el plan gratuito de GitHub (repositorio público).
-
-## Próximas etapas
-
-- Personal de apoyo y asesorías externas del Senado.
-- Ministros, subsecretarios y otras autoridades (Portal de Transparencia).
-- Gráficos de evolución usando `data/historico/`.
+- **Automática:** `.github/workflows/actualizar.yml` corre el día 15 de cada mes. También se puede lanzar en *Actions → Actualizar datos → Run workflow*.
+- **Cambio de dieta:** editar `DIETA` en `scripts/actualizar.py` y lanzar el workflow.
+- **Cambio de senadores:** editar `data/senadores.json` y lanzar el workflow.

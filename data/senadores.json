@@ -1,0 +1,307 @@
+{
+ "fuente": "https://www.senado.cl/senadoras-y-senadores/listado-de-senadoras-y-senadores",
+ "revisado": "2026-12-04",
+ "nota": "Lista copiada a mano desde senado.cl; actualizar si cambia la composición del Senado.",
+ "senadores": [
+  {
+   "nombre": "Pedro Araya Guerrero",
+   "circunscripcion": 3,
+   "region": "Antofagasta",
+   "partido": "Partido por la Democracia"
+  },
+  {
+   "nombre": "Danisa Astudillo Peiretti",
+   "circunscripcion": 2,
+   "region": "Tarapacá",
+   "partido": "Partido Socialista"
+  },
+  {
+   "nombre": "Andrea Balladares Letelier",
+   "circunscripcion": 9,
+   "region": "Maule",
+   "partido": "Renovación Nacional"
+  },
+  {
+   "nombre": "Miguel Ángel Becker Alvear",
+   "circunscripcion": 11,
+   "region": "La Araucanía",
+   "partido": "Renovación Nacional"
+  },
+  {
+   "nombre": "Karim Bianchi Retamales",
+   "circunscripcion": 15,
+   "region": "Magallanes y la Antártica Chilena",
+   "partido": "Independiente"
+  },
+  {
+   "nombre": "Miguel Ángel Calisto Águila",
+   "circunscripcion": 14,
+   "region": "Aysén del General Carlos Ibáñez del Campo",
+   "partido": "Independiente"
+  },
+  {
+   "nombre": "Fabiola Campillai Rojas",
+   "circunscripcion": 7,
+   "region": "Metropolitana de Santiago",
+   "partido": "Independiente"
+  },
+  {
+   "nombre": "Karol Cariola Oliva",
+   "circunscripcion": 6,
+   "region": "Valparaíso",
+   "partido": "Partido Comunista"
+  },
+  {
+   "nombre": "Rodolfo Carter Fernández",
+   "circunscripcion": 11,
+   "region": "La Araucanía",
+   "partido": "Independiente"
+  },
+  {
+   "nombre": "Loreto Carvajal Ambiado",
+   "circunscripcion": 16,
+   "region": "Ñuble",
+   "partido": "Partido por la Democracia"
+  },
+  {
+   "nombre": "Juan Luis Castro González",
+   "circunscripcion": 8,
+   "region": "Libertador General Bernardo O'Higgins",
+   "partido": "Partido Socialista"
+  },
+  {
+   "nombre": "Ricardo Celis Araya",
+   "circunscripcion": 11,
+   "region": "La Araucanía",
+   "partido": "Partido por la Democracia"
+  },
+  {
+   "nombre": "Daniella Cicardini Milla",
+   "circunscripcion": 4,
+   "region": "Atacama",
+   "partido": "Partido Socialista"
+  },
+  {
+   "nombre": "Luciano Cruz-Coke Carvallo",
+   "circunscripcion": 7,
+   "region": "Metropolitana de Santiago",
+   "partido": "Evópoli"
+  },
+  {
+   "nombre": "Alfonso De Urresti Longton",
+   "circunscripcion": 12,
+   "region": "Los Ríos",
+   "partido": "Partido Socialista"
+  },
+  {
+   "nombre": "Rojo Edwards",
+   "circunscripcion": 7,
+   "region": "Metropolitana de Santiago",
+   "partido": "Independiente"
+  },
+  {
+   "nombre": "Fidel Espinoza Sandoval",
+   "circunscripcion": 13,
+   "region": "Los Lagos",
+   "partido": "Partido Socialista"
+  },
+  {
+   "nombre": "Iván Flores García",
+   "circunscripcion": 12,
+   "region": "Los Ríos",
+   "partido": "Partido Demócrata Cristiano"
+  },
+  {
+   "nombre": "Camila Flores Oporto",
+   "circunscripcion": 6,
+   "region": "Valparaíso",
+   "partido": "Renovación Nacional"
+  },
+  {
+   "nombre": "Sergio Gahona Salazar",
+   "circunscripcion": 5,
+   "region": "Coquimbo",
+   "partido": "Unión Demócrata Independiente"
+  },
+  {
+   "nombre": "María José Gatica Bertin",
+   "circunscripcion": 12,
+   "region": "Los Ríos",
+   "partido": "Renovación Nacional"
+  },
+  {
+   "nombre": "Francisco Huenchumilla Jaramillo",
+   "circunscripcion": 11,
+   "region": "La Araucanía",
+   "partido": "Partido Demócrata Cristiano"
+  },
+  {
+   "nombre": "Diego Ibáñez Cotroneo",
+   "circunscripcion": 6,
+   "region": "Valparaíso",
+   "partido": "Frente Amplio"
+  },
+  {
+   "nombre": "Vanessa Kaiser Barents-Von Hohenhagen",
+   "circunscripcion": 11,
+   "region": "La Araucanía",
+   "partido": "Partido Nacional Libertario"
+  },
+  {
+   "nombre": "Sebastián Keitel Bianchi",
+   "circunscripcion": 10,
+   "region": "Biobío",
+   "partido": "Evópoli"
+  },
+  {
+   "nombre": "Alejandro Kusanovic Glusevic",
+   "circunscripcion": 15,
+   "region": "Magallanes y la Antártica Chilena",
+   "partido": "Independiente"
+  },
+  {
+   "nombre": "Carlos Ignacio Kuschel Silva",
+   "circunscripcion": 13,
+   "region": "Los Lagos",
+   "partido": "Renovación Nacional"
+  },
+  {
+   "nombre": "Enrique Lee Flores",
+   "circunscripcion": 1,
+   "region": "Arica y Parinacota",
+   "partido": "Independiente"
+  },
+  {
+   "nombre": "Andrés Longton Herrera",
+   "circunscripcion": 6,
+   "region": "Valparaíso",
+   "partido": "Renovación Nacional"
+  },
+  {
+   "nombre": "Javier Macaya Danús",
+   "circunscripcion": 8,
+   "region": "Libertador General Bernardo O'Higgins",
+   "partido": "Unión Demócrata Independiente"
+  },
+  {
+   "nombre": "Vlado Mirosevic Verdugo",
+   "circunscripcion": 1,
+   "region": "Arica y Parinacota",
+   "partido": "Partido Liberal"
+  },
+  {
+   "nombre": "Iván Moreira Barros",
+   "circunscripcion": 13,
+   "region": "Los Lagos",
+   "partido": "Unión Demócrata Independiente"
+  },
+  {
+   "nombre": "Daniel Núñez Arancibia",
+   "circunscripcion": 5,
+   "region": "Coquimbo",
+   "partido": "Partido Comunista"
+  },
+  {
+   "nombre": "Paulina Núñez Urrutia",
+   "circunscripcion": 3,
+   "region": "Antofagasta",
+   "partido": "Renovación Nacional"
+  },
+  {
+   "nombre": "Ximena Ordenes Neira",
+   "circunscripcion": 14,
+   "region": "Aysén del General Carlos Ibáñez del Campo",
+   "partido": "Independiente"
+  },
+  {
+   "nombre": "Manuel José Ossandón Irarrázabal",
+   "circunscripcion": 7,
+   "region": "Metropolitana de Santiago",
+   "partido": "Renovación Nacional"
+  },
+  {
+   "nombre": "Claudia Pascual Grau",
+   "circunscripcion": 7,
+   "region": "Metropolitana de Santiago",
+   "partido": "Partido Comunista"
+  },
+  {
+   "nombre": "Yasna Provoste Campillay",
+   "circunscripcion": 4,
+   "region": "Atacama",
+   "partido": "Partido Demócrata Cristiano"
+  },
+  {
+   "nombre": "Gastón Saavedra Chandía",
+   "circunscripcion": 10,
+   "region": "Biobío",
+   "partido": "Partido Socialista"
+  },
+  {
+   "nombre": "Beatriz Sánchez Muñoz",
+   "circunscripcion": 9,
+   "region": "Maule",
+   "partido": "Frente Amplio"
+  },
+  {
+   "nombre": "Gustavo Sanhueza Dueñas",
+   "circunscripcion": 16,
+   "region": "Ñuble",
+   "partido": "Unión Demócrata Independiente"
+  },
+  {
+   "nombre": "Alejandra Sepúlveda Orbenes",
+   "circunscripcion": 8,
+   "region": "Libertador General Bernardo O'Higgins",
+   "partido": "Independiente"
+  },
+  {
+   "nombre": "Arturo Squella Ovalle",
+   "circunscripcion": 6,
+   "region": "Valparaíso",
+   "partido": "Partido Republicano"
+  },
+  {
+   "nombre": "Renzo Trisotti Martínez",
+   "circunscripcion": 2,
+   "region": "Tarapacá",
+   "partido": "Partido Republicano"
+  },
+  {
+   "nombre": "Ignacio Urrutia Bonilla",
+   "circunscripcion": 9,
+   "region": "Maule",
+   "partido": "Partido Republicano"
+  },
+  {
+   "nombre": "Enrique Van Rysselberghe Herrera",
+   "circunscripcion": 10,
+   "region": "Biobío",
+   "partido": "Unión Demócrata Independiente"
+  },
+  {
+   "nombre": "Esteban Velásquez Núñez",
+   "circunscripcion": 3,
+   "region": "Antofagasta",
+   "partido": "Federación Regionalista Verde Social"
+  },
+  {
+   "nombre": "Cristian Vial Maceratta",
+   "circunscripcion": 9,
+   "region": "Maule",
+   "partido": "Independiente"
+  },
+  {
+   "nombre": "Paulina Vodanovic Rojas",
+   "circunscripcion": 9,
+   "region": "Maule",
+   "partido": "Partido Socialista"
+  },
+  {
+   "nombre": "Matías Walker Prieto",
+   "circunscripcion": 5,
+   "region": "Coquimbo",
+   "partido": "Demócratas"
+  }
+ ]
+}
