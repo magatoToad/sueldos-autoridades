@@ -139,7 +139,9 @@ tbody tr:hover td.fija { background: #fafbfd; }
   td { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 6px 0; border-bottom: 1px dashed var(--linea); text-align: right; }
   td:last-child { border-bottom: 0; }
   td::before { content: attr(data-t); flex: 0 0 40%; text-align: left; font-size: .74rem; color: var(--suave); text-transform: uppercase; letter-spacing: .03em; }
-  td > .v { margin-left: auto; text-align: right; min-width: 0; }
+  td > .v { margin-left: auto; text-align: right; min-width: 0; flex: 1 1 auto; }
+  .desglose ul { min-width: 0; }
+  .desglose li { text-align: left; }
   td.fija > .v, td.enlaces > .v { margin-left: 0; text-align: left; }
   td.izq { text-align: right; }
   td.fija { position: static; display: block; text-align: left; padding: 8px 0; font-size: 1rem; background: transparent; }
