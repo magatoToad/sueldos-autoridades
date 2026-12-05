@@ -1,0 +1,4430 @@
+{
+ "key": "02618aad-8a4d-4268-ab53-e1bf54b08faf",
+ "tenant": "24831ebe-d26d-4d30-9fa8-ef3c0243b32e",
+ "routing": [
+  {
+   "url": "https://api.powerbi.com/public/routing/cluster/24831ebe-d26d-4d30-9fa8-ef3c0243b32e",
+   "status": 403,
+   "body": ""
+  }
+ ],
+ "cluster": "https://wabi-south-central-us-api.analysis.windows.net",
+ "mae_status": 200,
+ "models": [
+  {
+   "id": 9502392,
+   "vsName": "sobe_wowvirtualserver",
+   "dbName": "08ef85c8-856a-49a3-b3df-b007400f27ad",
+   "currentRefreshStartingTime": "",
+   "refreshSchedule": {
+    "importAndRefreshBehavior": 0,
+    "executionTime": null,
+    "localTimeZoneId": "UTC",
+    "refreshEnabled": false,
+    "isDaily": false,
+    "isRefreshable": false,
+    "numberOfTimeIntervals": 4,
+    "refreshNotificationEnabled": true,
+    "forceQueryRefreshEnabled": false,
+    "forceModelRefreshEnabled": false,
+    "refreshDisabledReason": 0
+   },
+   "nextRefreshTime": "/Date(253402214399999)/",
+   "NextRefreshTime": "9999-12-30T23:59:59.9999999",
+   "LastRefreshTime": "2025-03-18T14:27:18.093",
+   "nextRefreshTimeUtc": "9999-12-30T23:59:59.9999999Z",
+   "lastRefreshTime": "/Date(1742308038093)/",
+   "lastTimeAModelChangeWasDetectedInTheCluster": "",
+   "lastRefreshStatus": 4,
+   "permissions": 15,
+   "creatorUserId": 3578580,
+   "directQueryMode": false,
+   "sizeInMBs": 25,
+   "qnaSupported": true,
+   "insightsSupported": true,
+   "insightsQuerySuggestionsSupported": true,
+   "isDatasetEditAllowed": true,
+   "datasetEditConstraints": [],
+   "name": "PowerBICompanionModelResource",
+   "displayName": "2024_concejales_v1",
+   "packageId": 13268901,
+   "packageVersion": "ID-597968797",
+   "isRefreshedByContentProvider": false,
+   "isHidden": false,
+   "modelProperties": 4,
+   "modelFeatures": 0,
+   "features": 0,
+   "isOnPremisesGatewayOverride": false,
+   "lastNLResourceGenerationTime": "/Date(1741371752877)/",
+   "contentProviderId": 7,
+   "lastNLResourceUpdateStatus": 0,
+   "nlResourceGenerationFailureCount": 0,
+   "cloudRlsEnabled": false,
+   "isPackageRefreshEnabled": false,
+   "featuresV2": [
+    0,
+    64,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sharedFromNonEnterpriseCapacity": true,
+   "sharedFromEnterpriseCapacitySku": "SharedOnPremium",
+   "sharedFromEnterpriseCapacitySkuTier": 6,
+   "isInEnterpriseCapacity": true,
+   "capacityId": 77962,
+   "capacityObjectId": "6DC8DAA4-A075-490B-9BDB-952C86796DFE",
+   "cachedModelEnabled": true,
+   "datasetHost": 1,
+   "dataCacheMode": 0,
+   "storageMode": 1,
+   "datasourceFormat": 1,
+   "paEnabled": false,
+   "dynamicSecurityBasedOnUpn": false,
+   "dynamicSecurityBasedOnUserCulture": false,
+   "dynamicSecurityBasedOnVolatileExpression": false,
+   "dynamicSecurityBasedOnCustomData": false,
+   "isModifiedByXmlaEndpoint": false,
+   "datasourceUnbindReason": 0,
+   "directLakeMode": false,
+   "dataExploreRequireBuildPermission": false,
+   "restrictCopilotForReaders": false,
+   "naturalLanguageSupported": true
+  }
+ ],
+ "visuales": [
+  {
+   "seccion": "Electos",
+   "tipo": "clusteredColumnChart",
+   "select": [
+    "DimRangoetario.re_rango_2",
+    "_Medidas.electo_cantidad"
+   ],
+   "prototypeQuery": {
+    "Version": 2,
+    "From": [
+     {
+      "Name": "d",
+      "Entity": "DimRangoetario",
+      "Type": 0
+     },
+     {
+      "Name": "_",
+      "Entity": "_Medidas",
+      "Type": 0
+     }
+    ],
+    "Select": [
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "d"
+        }
+       },
+       "Property": "re_rango_2"
+      },
+      "Name": "DimRangoetario.re_rango_2"
+     },
+     {
+      "Measure": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "_"
+        }
+       },
+       "Property": "electo_cantidad"
+      },
+      "Name": "_Medidas.electo_cantidad",
+      "NativeReferenceName": "Cantidad"
+     }
+    ],
+    "OrderBy": [
+     {
+      "Direction": 1,
+      "Expression": {
+       "Column": {
+        "Expression": {
+         "SourceRef": {
+          "Source": "d"
+         }
+        },
+        "Property": "re_rango_2"
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "Electos",
+   "tipo": "card",
+   "select": [
+    "_Medidas.candidato_edad_promedio_electo"
+   ],
+   "prototypeQuery": {
+    "Version": 2,
+    "From": [
+     {
+      "Name": "_",
+      "Entity": "_Medidas",
+      "Type": 0
+     }
+    ],
+    "Select": [
+     {
+      "Measure": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "_"
+        }
+       },
+       "Property": "candidato_edad_promedio_electo"
+      },
+      "Name": "_Medidas.candidato_edad_promedio_electo",
+      "NativeReferenceName": "Edad promedio"
+     }
+    ],
+    "OrderBy": [
+     {
+      "Direction": 2,
+      "Expression": {
+       "Measure": {
+        "Expression": {
+         "SourceRef": {
+          "Source": "_"
+         }
+        },
+        "Property": "candidato_edad_promedio_electo"
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "Electos",
+   "tipo": "card",
+   "select": [
+    "_Medidas.candidato_electo_cantidad"
+   ],
+   "prototypeQuery": {
+    "Version": 2,
+    "From": [
+     {
+      "Name": "_",
+      "Entity": "_Medidas",
+      "Type": 0
+     }
+    ],
+    "Select": [
+     {
+      "Measure": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "_"
+        }
+       },
+       "Property": "candidato_electo_cantidad"
+      },
+      "Name": "_Medidas.candidato_electo_cantidad",
+      "NativeReferenceName": "Concejales electos"
+     }
+    ],
+    "OrderBy": [
+     {
+      "Direction": 2,
+      "Expression": {
+       "Measure": {
+        "Expression": {
+         "SourceRef": {
+          "Source": "_"
+         }
+        },
+        "Property": "candidato_electo_cantidad"
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "Electos",
+   "tipo": "BarChartF5983CEA542C47889C9DE852B430DE5F",
+   "select": [
+    "DimPartido.partido_nombre",
+    "_Medidas.electo_cantidad"
+   ],
+   "prototypeQuery": {
+    "Version": 2,
+    "From": [
+     {
+      "Name": "d",
+      "Entity": "DimPartido",
+      "Type": 0
+     },
+     {
+      "Name": "_",
+      "Entity": "_Medidas",
+      "Type": 0
+     }
+    ],
+    "Select": [
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "d"
+        }
+       },
+       "Property": "partido_nombre"
+      },
+      "Name": "DimPartido.partido_nombre"
+     },
+     {
+      "Measure": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "_"
+        }
+       },
+       "Property": "electo_cantidad"
+      },
+      "Name": "_Medidas.electo_cantidad",
+      "NativeReferenceName": "Electos"
+     }
+    ],
+    "OrderBy": [
+     {
+      "Direction": 1,
+      "Expression": {
+       "Column": {
+        "Expression": {
+         "SourceRef": {
+          "Source": "d"
+         }
+        },
+        "Property": "partido_nombre"
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "Electos",
+   "tipo": "tableEx",
+   "select": [
+    "DimPacto.pacto_lista_nombre",
+    "FT_votos_todos.candidato_id"
+   ],
+   "prototypeQuery": {
+    "Version": 2,
+    "From": [
+     {
+      "Name": "d",
+      "Entity": "DimPacto",
+      "Type": 0
+     },
+     {
+      "Name": "f",
+      "Entity": "FT_votos_todos",
+      "Type": 0
+     }
+    ],
+    "Select": [
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "d"
+        }
+       },
+       "Property": "pacto_lista_nombre"
+      },
+      "Name": "DimPacto.pacto_lista_nombre"
+     },
+     {
+      "Aggregation": {
+       "Expression": {
+        "Column": {
+         "Expression": {
+          "SourceRef": {
+           "Source": "f"
+          }
+         },
+         "Property": "candidato_id"
+        }
+       },
+       "Function": 2
+      },
+      "Name": "FT_votos_todos.candidato_id",
+      "NativeReferenceName": "Electos"
+     }
+    ],
+    "OrderBy": [
+     {
+      "Direction": 1,
+      "Expression": {
+       "Column": {
+        "Expression": {
+         "SourceRef": {
+          "Source": "d"
+         }
+        },
+        "Property": "pacto_lista_nombre"
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "Electos",
+   "tipo": "multiRowCard",
+   "select": [
+    "DimGenero.genero_nombre_2",
+    "_Medidas.electo_cantidad"
+   ],
+   "prototypeQuery": {
+    "Version": 2,
+    "From": [
+     {
+      "Name": "d",
+      "Entity": "DimGenero",
+      "Type": 0
+     },
+     {
+      "Name": "_",
+      "Entity": "_Medidas",
+      "Type": 0
+     }
+    ],
+    "Select": [
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "d"
+        }
+       },
+       "Property": "genero_nombre_2"
+      },
+      "Name": "DimGenero.genero_nombre_2"
+     },
+     {
+      "Measure": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "_"
+        }
+       },
+       "Property": "electo_cantidad"
+      },
+      "Name": "_Medidas.electo_cantidad",
+      "NativeReferenceName": "Cantidad"
+     }
+    ],
+    "OrderBy": [
+     {
+      "Direction": 1,
+      "Expression": {
+       "Column": {
+        "Expression": {
+         "SourceRef": {
+          "Source": "d"
+         }
+        },
+        "Property": "genero_nombre_2"
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "Electos",
+   "tipo": "barChart",
+   "select": [
+    "DimGenero.genero_nombre_2",
+    "_Medidas.electo_cantidad"
+   ],
+   "prototypeQuery": {
+    "Version": 2,
+    "From": [
+     {
+      "Name": "d",
+      "Entity": "DimGenero",
+      "Type": 0
+     },
+     {
+      "Name": "_",
+      "Entity": "_Medidas",
+      "Type": 0
+     }
+    ],
+    "Select": [
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "d"
+        }
+       },
+       "Property": "genero_nombre_2"
+      },
+      "Name": "DimGenero.genero_nombre_2"
+     },
+     {
+      "Measure": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "_"
+        }
+       },
+       "Property": "electo_cantidad"
+      },
+      "Name": "_Medidas.electo_cantidad",
+      "NativeReferenceName": "Cantidad"
+     }
+    ],
+    "OrderBy": [
+     {
+      "Direction": 2,
+      "Expression": {
+       "Measure": {
+        "Expression": {
+         "SourceRef": {
+          "Source": "_"
+         }
+        },
+        "Property": "electo_cantidad"
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "Electos",
+   "tipo": "PBI_CV_815282F9_27F5_4950_9430_E910E0A8DB6A",
+   "select": [
+    "DimRegion.region_servel_id",
+    "Sum(FT_electos.votos_total)"
+   ],
+   "prototypeQuery": {
+    "Version": 2,
+    "From": [
+     {
+      "Name": "d",
+      "Entity": "DimRegion",
+      "Type": 0
+     },
+     {
+      "Name": "f",
+      "Entity": "FT_electos",
+      "Type": 0
+     }
+    ],
+    "Select": [
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "d"
+        }
+       },
+       "Property": "region_servel_id"
+      },
+      "Name": "DimRegion.region_servel_id"
+     },
+     {
+      "Aggregation": {
+       "Expression": {
+        "Column": {
+         "Expression": {
+          "SourceRef": {
+           "Source": "f"
+          }
+         },
+         "Property": "votos_total"
+        }
+       },
+       "Function": 0
+      },
+      "Name": "Sum(FT_electos.votos_total)"
+     }
+    ],
+    "OrderBy": [
+     {
+      "Direction": 2,
+      "Expression": {
+       "Aggregation": {
+        "Expression": {
+         "Column": {
+          "Expression": {
+           "SourceRef": {
+            "Source": "f"
+           }
+          },
+          "Property": "votos_total"
+         }
+        },
+        "Function": 0
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "Electos",
+   "tipo": "pivotTable",
+   "select": [
+    "DimComuna.region_nombre",
+    "DimComuna.comuna_nombre",
+    "Sum(FT_electos.candidato_id)"
+   ],
+   "prototypeQuery": {
+    "Version": 2,
+    "From": [
+     {
+      "Name": "d1",
+      "Entity": "DimComuna",
+      "Type": 0
+     },
+     {
+      "Name": "f1",
+      "Entity": "FT_electos",
+      "Type": 0
+     }
+    ],
+    "Select": [
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "d1"
+        }
+       },
+       "Property": "region_nombre"
+      },
+      "Name": "DimComuna.region_nombre",
+      "NativeReferenceName": "Región y comuna"
+     },
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "d1"
+        }
+       },
+       "Property": "comuna_nombre"
+      },
+      "Name": "DimComuna.comuna_nombre",
+      "NativeReferenceName": "Comuna"
+     },
+     {
+      "Aggregation": {
+       "Expression": {
+        "Column": {
+         "Expression": {
+          "SourceRef": {
+           "Source": "f1"
+          }
+         },
+         "Property": "candidato_id"
+        }
+       },
+       "Function": 2
+      },
+      "Name": "Sum(FT_electos.candidato_id)",
+      "NativeReferenceName": "Electos"
+     }
+    ],
+    "OrderBy": [
+     {
+      "Direction": 1,
+      "Expression": {
+       "Column": {
+        "Expression": {
+         "SourceRef": {
+          "Source": "d1"
+         }
+        },
+        "Property": "region_nombre"
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "Electos",
+   "tipo": "tableEx",
+   "select": [
+    "DimCandidato.can_nombre_completo",
+    "Sum(FT_electos.votos_total)"
+   ],
+   "prototypeQuery": {
+    "Version": 2,
+    "From": [
+     {
+      "Name": "d",
+      "Entity": "DimCandidato",
+      "Type": 0
+     },
+     {
+      "Name": "f",
+      "Entity": "FT_electos",
+      "Type": 0
+     }
+    ],
+    "Select": [
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "d"
+        }
+       },
+       "Property": "can_nombre_completo"
+      },
+      "Name": "DimCandidato.can_nombre_completo"
+     },
+     {
+      "Aggregation": {
+       "Expression": {
+        "Column": {
+         "Expression": {
+          "SourceRef": {
+           "Source": "f"
+          }
+         },
+         "Property": "votos_total"
+        }
+       },
+       "Function": 0
+      },
+      "Name": "Sum(FT_electos.votos_total)",
+      "NativeReferenceName": "Votos"
+     }
+    ],
+    "OrderBy": [
+     {
+      "Direction": 2,
+      "Expression": {
+       "Aggregation": {
+        "Expression": {
+         "Column": {
+          "Expression": {
+           "SourceRef": {
+            "Source": "f"
+           }
+          },
+          "Property": "votos_total"
+         }
+        },
+        "Function": 0
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "División electoral",
+   "tipo": "slicer",
+   "select": [
+    "DimRegion.Región"
+   ],
+   "prototypeQuery": {
+    "Version": 2,
+    "From": [
+     {
+      "Name": "d",
+      "Entity": "DimRegion",
+      "Type": 0
+     }
+    ],
+    "Select": [
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "d"
+        }
+       },
+       "Property": "region_nombre"
+      },
+      "Name": "DimRegion.Región"
+     }
+    ],
+    "OrderBy": [
+     {
+      "Direction": 1,
+      "Expression": {
+       "Column": {
+        "Expression": {
+         "SourceRef": {
+          "Source": "d"
+         }
+        },
+        "Property": "region_nombre"
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "División electoral",
+   "tipo": "slicer",
+   "select": [
+    "DimRegion.Distrito"
+   ],
+   "prototypeQuery": {
+    "Version": 2,
+    "From": [
+     {
+      "Name": "d",
+      "Entity": "DimRegion",
+      "Type": 0
+     }
+    ],
+    "Select": [
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "d"
+        }
+       },
+       "Property": "Distrito"
+      },
+      "Name": "DimRegion.Distrito"
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "División electoral",
+   "tipo": "slicer",
+   "select": [
+    "DimRegion.Comuna"
+   ],
+   "prototypeQuery": {
+    "Version": 2,
+    "From": [
+     {
+      "Name": "d",
+      "Entity": "DimRegion",
+      "Type": 0
+     }
+    ],
+    "Select": [
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "d"
+        }
+       },
+       "Property": "Comuna"
+      },
+      "Name": "DimRegion.Comuna"
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "División electoral",
+   "tipo": "slicer",
+   "select": [
+    "DimRegion.Circunscripción Electoral"
+   ],
+   "prototypeQuery": {
+    "Version": 2,
+    "From": [
+     {
+      "Name": "d",
+      "Entity": "DimRegion",
+      "Type": 0
+     }
+    ],
+    "Select": [
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "d"
+        }
+       },
+       "Property": "Circunscripción Electoral"
+      },
+      "Name": "DimRegion.Circunscripción Electoral"
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "División electoral",
+   "tipo": "slicer",
+   "select": [
+    "DimRegion.local_nombre"
+   ],
+   "prototypeQuery": {
+    "Version": 2,
+    "From": [
+     {
+      "Name": "d",
+      "Entity": "DimRegion",
+      "Type": 0
+     }
+    ],
+    "Select": [
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "d"
+        }
+       },
+       "Property": "local_nombre"
+      },
+      "Name": "DimRegion.local_nombre"
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "División electoral",
+   "tipo": "slicer",
+   "select": [
+    "DimRegion.mesa_nombre"
+   ],
+   "prototypeQuery": {
+    "Version": 2,
+    "From": [
+     {
+      "Name": "d",
+      "Entity": "DimRegion",
+      "Type": 0
+     }
+    ],
+    "Select": [
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "d"
+        }
+       },
+       "Property": "mesa_nombre"
+      },
+      "Name": "DimRegion.mesa_nombre"
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "División electoral",
+   "tipo": "ImageGrid_FC5183B9_926C_45E0_B5F7_0CE9EAF1DA9B",
+   "select": [
+    "DimRegionDato.region_imagen_url",
+    "Sum(FT_votos_todos.votos_total)"
+   ],
+   "prototypeQuery": {
+    "Version": 2,
+    "From": [
+     {
+      "Name": "d",
+      "Entity": "DimRegionDato",
+      "Type": 0
+     },
+     {
+      "Name": "f",
+      "Entity": "FT_votos_todos",
+      "Type": 0
+     }
+    ],
+    "Select": [
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "d"
+        }
+       },
+       "Property": "region_imagen_url"
+      },
+      "Name": "DimRegionDato.region_imagen_url"
+     },
+     {
+      "Aggregation": {
+       "Expression": {
+        "Column": {
+         "Expression": {
+          "SourceRef": {
+           "Source": "f"
+          }
+         },
+         "Property": "votos_total"
+        }
+       },
+       "Function": 0
+      },
+      "Name": "Sum(FT_votos_todos.votos_total)"
+     }
+    ],
+    "OrderBy": [
+     {
+      "Direction": 2,
+      "Expression": {
+       "Aggregation": {
+        "Expression": {
+         "Column": {
+          "Expression": {
+           "SourceRef": {
+            "Source": "f"
+           }
+          },
+          "Property": "votos_total"
+         }
+        },
+        "Function": 0
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "División electoral",
+   "tipo": "pivotTable",
+   "select": [
+    "Sum(FT_votos_todos.votos_total)",
+    "Divide(Sum(FT_votos_todos.votos_total), ScopedEval(Sum(FT_votos_todos.votos_total), []))",
+    "DimPacto.pacto_lista_nombre",
+    "DimSubpacto.subpacto_nombre"
+   ],
+   "prototypeQuery": {
+    "Version": 2,
+    "From": [
+     {
+      "Name": "f",
+      "Entity": "FT_votos_todos",
+      "Type": 0
+     },
+     {
+      "Name": "d",
+      "Entity": "DimPacto",
+      "Type": 0
+     },
+     {
+      "Name": "d1",
+      "Entity": "DimSubpacto",
+      "Type": 0
+     }
+    ],
+    "Select": [
+     {
+      "Aggregation": {
+       "Expression": {
+        "Column": {
+         "Expression": {
+          "SourceRef": {
+           "Source": "f"
+          }
+         },
+         "Property": "votos_total"
+        }
+       },
+       "Function": 0
+      },
+      "Name": "Sum(FT_votos_todos.votos_total)"
+     },
+     {
+      "Arithmetic": {
+       "Left": {
+        "Aggregation": {
+         "Expression": {
+          "Column": {
+           "Expression": {
+            "SourceRef": {
+             "Source": "f"
+            }
+           },
+           "Property": "votos_total"
+          }
+         },
+         "Function": 0
+        }
+       },
+       "Right": {
+        "ScopedEval": {
+         "Expression": {
+          "Aggregation": {
+           "Expression": {
+            "Column": {
+             "Expression": {
+              "SourceRef": {
+               "Source": "f"
+              }
+             },
+             "Property": "votos_total"
+            }
+           },
+           "Function": 0
+          }
+         },
+         "Scope": []
+        }
+       },
+       "Operator": 3
+      },
+      "Name": "Divide(Sum(FT_votos_todos.votos_total), ScopedEval(Sum(FT_votos_todos.votos_total), []))"
+     },
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "d"
+        }
+       },
+       "Property": "pacto_lista_nombre"
+      },
+      "Name": "DimPacto.pacto_lista_nombre",
+      "NativeReferenceName": "Listas, pactos, subpactos"
+     },
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "d1"
+        }
+       },
+       "Property": "subpacto_nombre"
+      },
+      "Name": "DimSubpacto.subpacto_nombre",
+      "NativeReferenceName": "subpacto_nombre"
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "División electoral",
+   "tipo": "tableEx",
+   "select": [
+    "DimCandidato.can_nombre_completo",
+    "Sum(FT_votos_todos.votos_total)"
+   ],
+   "prototypeQuery": {
+    "Version": 2,
+    "From": [
+     {
+      "Name": "d",
+      "Entity": "DimCandidato",
+      "Type": 0
+     },
+     {
+      "Name": "f",
+      "Entity": "FT_votos_todos",
+      "Type": 0
+     }
+    ],
+    "Select": [
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "d"
+        }
+       },
+       "Property": "can_nombre_completo"
+      },
+      "Name": "DimCandidato.can_nombre_completo"
+     },
+     {
+      "Aggregation": {
+       "Expression": {
+        "Column": {
+         "Expression": {
+          "SourceRef": {
+           "Source": "f"
+          }
+         },
+         "Property": "votos_total"
+        }
+       },
+       "Function": 0
+      },
+      "Name": "Sum(FT_votos_todos.votos_total)"
+     }
+    ],
+    "OrderBy": [
+     {
+      "Direction": 1,
+      "Expression": {
+       "Column": {
+        "Expression": {
+         "SourceRef": {
+          "Source": "d"
+         }
+        },
+        "Property": "can_nombre_completo"
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "División electoral",
+   "tipo": "treemap",
+   "select": [
+    "CountNonNull(DimCandidato.can_id)",
+    "DimGenero.genero_nombre_2"
+   ],
+   "prototypeQuery": {
+    "Version": 2,
+    "From": [
+     {
+      "Name": "d1",
+      "Entity": "DimCandidato",
+      "Type": 0
+     },
+     {
+      "Name": "d",
+      "Entity": "DimGenero",
+      "Type": 0
+     }
+    ],
+    "Select": [
+     {
+      "Aggregation": {
+       "Expression": {
+        "Column": {
+         "Expression": {
+          "SourceRef": {
+           "Source": "d1"
+          }
+         },
+         "Property": "can_id"
+        }
+       },
+       "Function": 5
+      },
+      "Name": "CountNonNull(DimCandidato.can_id)"
+     },
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "d"
+        }
+       },
+       "Property": "genero_nombre_2"
+      },
+      "Name": "DimGenero.genero_nombre_2"
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "División electoral",
+   "tipo": "clusteredColumnChart",
+   "select": [
+    "DimRangoetario.re_rango_2",
+    "_Medidas.candidato_cantidad"
+   ],
+   "prototypeQuery": {
+    "Version": 2,
+    "From": [
+     {
+      "Name": "d",
+      "Entity": "DimRangoetario",
+      "Type": 0
+     },
+     {
+      "Name": "_",
+      "Entity": "_Medidas",
+      "Type": 0
+     }
+    ],
+    "Select": [
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "d"
+        }
+       },
+       "Property": "re_rango_2"
+      },
+      "Name": "DimRangoetario.re_rango_2"
+     },
+     {
+      "Measure": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "_"
+        }
+       },
+       "Property": "candidato_cantidad"
+      },
+      "Name": "_Medidas.candidato_cantidad"
+     }
+    ],
+    "OrderBy": [
+     {
+      "Direction": 1,
+      "Expression": {
+       "Column": {
+        "Expression": {
+         "SourceRef": {
+          "Source": "d"
+         }
+        },
+        "Property": "re_rango_2"
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "División electoral",
+   "tipo": "advanceCardE03760C5AB684758B56AA29F9E6C257B",
+   "select": [
+    "_Medidas.candidato_cantidad_txt"
+   ],
+   "prototypeQuery": {
+    "Version": 2,
+    "From": [
+     {
+      "Name": "_",
+      "Entity": "_Medidas",
+      "Type": 0
+     }
+    ],
+    "Select": [
+     {
+      "Measure": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "_"
+        }
+       },
+       "Property": "candidato_cantidad_txt"
+      },
+      "Name": "_Medidas.candidato_cantidad_txt"
+     }
+    ],
+    "OrderBy": [
+     {
+      "Direction": 2,
+      "Expression": {
+       "Measure": {
+        "Expression": {
+         "SourceRef": {
+          "Source": "_"
+         }
+        },
+        "Property": "candidato_cantidad"
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "División electoral",
+   "tipo": "advanceCardE03760C5AB684758B56AA29F9E6C257B",
+   "select": [
+    "_Medidas.candidato_cantidad_con_cero_txt"
+   ],
+   "prototypeQuery": {
+    "Version": 2,
+    "From": [
+     {
+      "Name": "_",
+      "Entity": "_Medidas",
+      "Type": 0
+     }
+    ],
+    "Select": [
+     {
+      "Measure": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "_"
+        }
+       },
+       "Property": "candidato_cantidad_con_cero_txt"
+      },
+      "Name": "_Medidas.candidato_cantidad_con_cero_txt"
+     }
+    ],
+    "OrderBy": [
+     {
+      "Direction": 2,
+      "Expression": {
+       "Measure": {
+        "Expression": {
+         "SourceRef": {
+          "Source": "_"
+         }
+        },
+        "Property": "candidato_cantidad_con_cero"
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "División electoral",
+   "tipo": "slicer",
+   "select": [
+    "DimRegion.Circunscripción Senatorial"
+   ],
+   "prototypeQuery": {
+    "Version": 2,
+    "From": [
+     {
+      "Name": "d",
+      "Entity": "DimRegion",
+      "Type": 0
+     }
+    ],
+    "Select": [
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "d"
+        }
+       },
+       "Property": "Circunscripción Senatorial"
+      },
+      "Name": "DimRegion.Circunscripción Senatorial"
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "División electoral",
+   "tipo": "multiRowCard",
+   "select": [
+    "Sum(FT_votos_todos.votos_total)"
+   ],
+   "prototypeQuery": {
+    "Version": 2,
+    "From": [
+     {
+      "Name": "f",
+      "Entity": "FT_votos_todos",
+      "Type": 0
+     }
+    ],
+    "Select": [
+     {
+      "Aggregation": {
+       "Expression": {
+        "Column": {
+         "Expression": {
+          "SourceRef": {
+           "Source": "f"
+          }
+         },
+         "Property": "votos_total"
+        }
+       },
+       "Function": 0
+      },
+      "Name": "Sum(FT_votos_todos.votos_total)"
+     }
+    ],
+    "OrderBy": [
+     {
+      "Direction": 2,
+      "Expression": {
+       "Aggregation": {
+        "Expression": {
+         "Column": {
+          "Expression": {
+           "SourceRef": {
+            "Source": "f"
+           }
+          },
+          "Property": "votos_total"
+         }
+        },
+        "Function": 0
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "División electoral",
+   "tipo": "multiRowCard",
+   "select": [
+    "votos_todos.titulo_votos_901",
+    "votos_todos.votos_total_n_901",
+    "votos_todos.% votos_n_901"
+   ],
+   "prototypeQuery": {
+    "Version": 2,
+    "From": [
+     {
+      "Name": "_",
+      "Entity": "_Medidas",
+      "Type": 0
+     }
+    ],
+    "Select": [
+     {
+      "Measure": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "_"
+        }
+       },
+       "Property": "titulo_votos_901"
+      },
+      "Name": "votos_todos.titulo_votos_901"
+     },
+     {
+      "Measure": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "_"
+        }
+       },
+       "Property": "votos_total_n_901"
+      },
+      "Name": "votos_todos.votos_total_n_901"
+     },
+     {
+      "Measure": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "_"
+        }
+       },
+       "Property": "% votos_n_901"
+      },
+      "Name": "votos_todos.% votos_n_901"
+     }
+    ],
+    "OrderBy": [
+     {
+      "Direction": 1,
+      "Expression": {
+       "Measure": {
+        "Expression": {
+         "SourceRef": {
+          "Source": "_"
+         }
+        },
+        "Property": "titulo_votos_901"
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "División electoral",
+   "tipo": "multiRowCard",
+   "select": [
+    "votos_todos.titulo_votos_validos",
+    "votos_todos.votos_total_n_valido",
+    "votos_todos.% votos_n_validos"
+   ],
+   "prototypeQuery": {
+    "Version": 2,
+    "From": [
+     {
+      "Name": "_",
+      "Entity": "_Medidas",
+      "Type": 0
+     }
+    ],
+    "Select": [
+     {
+      "Measure": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "_"
+        }
+       },
+       "Property": "titulo_votos_validos"
+      },
+      "Name": "votos_todos.titulo_votos_validos"
+     },
+     {
+      "Measure": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "_"
+        }
+       },
+       "Property": "votos_total_n_valido"
+      },
+      "Name": "votos_todos.votos_total_n_valido"
+     },
+     {
+      "Measure": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "_"
+        }
+       },
+       "Property": "% votos_n_validos"
+      },
+      "Name": "votos_todos.% votos_n_validos"
+     }
+    ],
+    "OrderBy": [
+     {
+      "Direction": 1,
+      "Expression": {
+       "Measure": {
+        "Expression": {
+         "SourceRef": {
+          "Source": "_"
+         }
+        },
+        "Property": "titulo_votos_validos"
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "División electoral",
+   "tipo": "multiRowCard",
+   "select": [
+    "votos_todos.titulo_votos_900",
+    "votos_todos.votos_total_n_900",
+    "votos_todos.% votos_n_900"
+   ],
+   "prototypeQuery": {
+    "Version": 2,
+    "From": [
+     {
+      "Name": "_",
+      "Entity": "_Medidas",
+      "Type": 0
+     }
+    ],
+    "Select": [
+     {
+      "Measure": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "_"
+        }
+       },
+       "Property": "titulo_votos_900"
+      },
+      "Name": "votos_todos.titulo_votos_900"
+     },
+     {
+      "Measure": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "_"
+        }
+       },
+       "Property": "votos_total_n_900"
+      },
+      "Name": "votos_todos.votos_total_n_900"
+     },
+     {
+      "Measure": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "_"
+        }
+       },
+       "Property": "% votos_n_900"
+      },
+      "Name": "votos_todos.% votos_n_900"
+     }
+    ],
+    "OrderBy": [
+     {
+      "Direction": 1,
+      "Expression": {
+       "Measure": {
+        "Expression": {
+         "SourceRef": {
+          "Source": "_"
+         }
+        },
+        "Property": "titulo_votos_900"
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "División electoral",
+   "tipo": "tableEx",
+   "select": [
+    "DimPartido.partido_nombre",
+    "Sum(FT_votos_todos.votos_total)",
+    "Divide(Sum(FT_votos_todos.votos_total), ScopedEval(Sum(FT_votos_todos.votos_total), []))"
+   ],
+   "prototypeQuery": {
+    "Version": 2,
+    "From": [
+     {
+      "Name": "d",
+      "Entity": "DimPartido",
+      "Type": 0
+     },
+     {
+      "Name": "f",
+      "Entity": "FT_votos_todos",
+      "Type": 0
+     }
+    ],
+    "Select": [
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "d"
+        }
+       },
+       "Property": "partido_nombre"
+      },
+      "Name": "DimPartido.partido_nombre"
+     },
+     {
+      "Aggregation": {
+       "Expression": {
+        "Column": {
+         "Expression": {
+          "SourceRef": {
+           "Source": "f"
+          }
+         },
+         "Property": "votos_total"
+        }
+       },
+       "Function": 0
+      },
+      "Name": "Sum(FT_votos_todos.votos_total)"
+     },
+     {
+      "Arithmetic": {
+       "Left": {
+        "Aggregation": {
+         "Expression": {
+          "Column": {
+           "Expression": {
+            "SourceRef": {
+             "Source": "f"
+            }
+           },
+           "Property": "votos_total"
+          }
+         },
+         "Function": 0
+        }
+       },
+       "Right": {
+        "ScopedEval": {
+         "Expression": {
+          "Aggregation": {
+           "Expression": {
+            "Column": {
+             "Expression": {
+              "SourceRef": {
+               "Source": "f"
+              }
+             },
+             "Property": "votos_total"
+            }
+           },
+           "Function": 0
+          }
+         },
+         "Scope": []
+        }
+       },
+       "Operator": 3
+      },
+      "Name": "Divide(Sum(FT_votos_todos.votos_total), ScopedEval(Sum(FT_votos_todos.votos_total), []))"
+     }
+    ],
+    "OrderBy": [
+     {
+      "Direction": 1,
+      "Expression": {
+       "Column": {
+        "Expression": {
+         "SourceRef": {
+          "Source": "d"
+         }
+        },
+        "Property": "partido_nombre"
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "Participación",
+   "tipo": "tableEx",
+   "select": [
+    "DimRegion.region_nombre",
+    "_Medidas.m_inscritos_2",
+    "_Medidas.m_votacion",
+    "_Medidas.m_mesa",
+    "_Medidas.m_%_participacion"
+   ],
+   "prototypeQuery": {
+    "Version": 2,
+    "From": [
+     {
+      "Name": "d",
+      "Entity": "DimRegion",
+      "Type": 0
+     },
+     {
+      "Name": "_",
+      "Entity": "_Medidas",
+      "Type": 0
+     }
+    ],
+    "Select": [
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "d"
+        }
+       },
+       "Property": "region_nombre"
+      },
+      "Name": "DimRegion.region_nombre",
+      "NativeReferenceName": "Región"
+     },
+     {
+      "Measure": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "_"
+        }
+       },
+       "Property": "m_inscritos"
+      },
+      "Name": "_Medidas.m_inscritos_2",
+      "NativeReferenceName": "Inscritos"
+     },
+     {
+      "Measure": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "_"
+        }
+       },
+       "Property": "m_votacion"
+      },
+      "Name": "_Medidas.m_votacion",
+      "NativeReferenceName": "Votación"
+     },
+     {
+      "Measure": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "_"
+        }
+       },
+       "Property": "m_mesa"
+      },
+      "Name": "_Medidas.m_mesa",
+      "NativeReferenceName": "Mesas"
+     },
+     {
+      "Measure": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "_"
+        }
+       },
+       "Property": "m_%_participacion"
+      },
+      "Name": "_Medidas.m_%_participacion",
+      "NativeReferenceName": "%"
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "Participación",
+   "tipo": "tableEx",
+   "select": [
+    "_Medidas.m_c_votacion",
+    "_Medidas.m_c_mesa",
+    "_Medidas.m_c_inscritos",
+    "_Medidas.m_c_%_participacion",
+    "DimRegion.Comuna"
+   ],
+   "prototypeQuery": {
+    "Version": 2,
+    "From": [
+     {
+      "Name": "_",
+      "Entity": "_Medidas",
+      "Type": 0
+     },
+     {
+      "Name": "d",
+      "Entity": "DimRegion",
+      "Type": 0
+     }
+    ],
+    "Select": [
+     {
+      "Measure": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "_"
+        }
+       },
+       "Property": "m_c_votacion"
+      },
+      "Name": "_Medidas.m_c_votacion",
+      "NativeReferenceName": "Votación1"
+     },
+     {
+      "Measure": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "_"
+        }
+       },
+       "Property": "m_c_mesa"
+      },
+      "Name": "_Medidas.m_c_mesa",
+      "NativeReferenceName": "Mesas"
+     },
+     {
+      "Measure": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "_"
+        }
+       },
+       "Property": "m_c_inscritos"
+      },
+      "Name": "_Medidas.m_c_inscritos",
+      "NativeReferenceName": "Inscritos"
+     },
+     {
+      "Measure": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "_"
+        }
+       },
+       "Property": "m_c_%_participacion"
+      },
+      "Name": "_Medidas.m_c_%_participacion",
+      "NativeReferenceName": "%"
+     },
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "d"
+        }
+       },
+       "Property": "Comuna"
+      },
+      "Name": "DimRegion.Comuna",
+      "NativeReferenceName": "Comuna"
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "Participación",
+   "tipo": "pivotTable",
+   "select": [
+    "DimRegion.Circunscripción Electoral",
+    "DimRegion.mesa_nombre",
+    "DimRegion.local_nombre",
+    "_Medidas.%_participacion",
+    "_Medidas.cantidad_electores",
+    "Sum(FT_votos_todos.votos_total)",
+    "_Medidas.par_cantidad_mesas"
+   ],
+   "prototypeQuery": {
+    "Version": 2,
+    "From": [
+     {
+      "Name": "d",
+      "Entity": "DimRegion",
+      "Type": 0
+     },
+     {
+      "Name": "_",
+      "Entity": "_Medidas",
+      "Type": 0
+     },
+     {
+      "Name": "f",
+      "Entity": "FT_votos_todos",
+      "Type": 0
+     }
+    ],
+    "Select": [
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "d"
+        }
+       },
+       "Property": "Circunscripción Electoral"
+      },
+      "Name": "DimRegion.Circunscripción Electoral",
+      "NativeReferenceName": "Circunscripción electoral, local, mesa"
+     },
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "d"
+        }
+       },
+       "Property": "mesa_nombre"
+      },
+      "Name": "DimRegion.mesa_nombre",
+      "NativeReferenceName": "mesa_nombre"
+     },
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "d"
+        }
+       },
+       "Property": "local_nombre"
+      },
+      "Name": "DimRegion.local_nombre",
+      "NativeReferenceName": "local_nombre"
+     },
+     {
+      "Measure": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "_"
+        }
+       },
+       "Property": "%_participacion"
+      },
+      "Name": "_Medidas.%_participacion",
+      "NativeReferenceName": "%"
+     },
+     {
+      "Measure": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "_"
+        }
+       },
+       "Property": "cantidad_electores"
+      },
+      "Name": "_Medidas.cantidad_electores",
+      "NativeReferenceName": "Inscritos"
+     },
+     {
+      "Aggregation": {
+       "Expression": {
+        "Column": {
+         "Expression": {
+          "SourceRef": {
+           "Source": "f"
+          }
+         },
+         "Property": "votos_total"
+        }
+       },
+       "Function": 0
+      },
+      "Name": "Sum(FT_votos_todos.votos_total)",
+      "NativeReferenceName": "Votación"
+     },
+     {
+      "Measure": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "_"
+        }
+       },
+       "Property": "par_cantidad_mesas"
+      },
+      "Name": "_Medidas.par_cantidad_mesas",
+      "NativeReferenceName": "Mesas"
+     }
+    ],
+    "OrderBy": [
+     {
+      "Direction": 1,
+      "Expression": {
+       "Column": {
+        "Expression": {
+         "SourceRef": {
+          "Source": "d"
+         }
+        },
+        "Property": "Circunscripción Electoral"
+       }
+      }
+     },
+     {
+      "Direction": 1,
+      "Expression": {
+       "Column": {
+        "Expression": {
+         "SourceRef": {
+          "Source": "d"
+         }
+        },
+        "Property": "local_nombre"
+       }
+      }
+     },
+     {
+      "Direction": 1,
+      "Expression": {
+       "Column": {
+        "Expression": {
+         "SourceRef": {
+          "Source": "d"
+         }
+        },
+        "Property": "mesa_nombre"
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "Participación",
+   "tipo": "gauge",
+   "select": [
+    "_Medidas.%_participacion"
+   ],
+   "prototypeQuery": {
+    "Version": 2,
+    "From": [
+     {
+      "Name": "_",
+      "Entity": "_Medidas",
+      "Type": 0
+     }
+    ],
+    "Select": [
+     {
+      "Measure": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "_"
+        }
+       },
+       "Property": "%_participacion"
+      },
+      "Name": "_Medidas.%_participacion",
+      "NativeReferenceName": "%_participacion"
+     }
+    ],
+    "OrderBy": [
+     {
+      "Direction": 2,
+      "Expression": {
+       "Measure": {
+        "Expression": {
+         "SourceRef": {
+          "Source": "_"
+         }
+        },
+        "Property": "%_participacion"
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "Participación",
+   "tipo": "tableEx",
+   "select": [
+    "FT_votos_todos.votos_total",
+    "_Medidas.par_cantidad_mesas",
+    "_Medidas.cantidad_electores",
+    "_Medidas.%_participacion"
+   ],
+   "prototypeQuery": {
+    "Version": 2,
+    "From": [
+     {
+      "Name": "f",
+      "Entity": "FT_votos_todos",
+      "Type": 0
+     },
+     {
+      "Name": "_",
+      "Entity": "_Medidas",
+      "Type": 0
+     }
+    ],
+    "Select": [
+     {
+      "Aggregation": {
+       "Expression": {
+        "Column": {
+         "Expression": {
+          "SourceRef": {
+           "Source": "f"
+          }
+         },
+         "Property": "votos_total"
+        }
+       },
+       "Function": 0
+      },
+      "Name": "FT_votos_todos.votos_total",
+      "NativeReferenceName": "Votación"
+     },
+     {
+      "Measure": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "_"
+        }
+       },
+       "Property": "par_cantidad_mesas"
+      },
+      "Name": "_Medidas.par_cantidad_mesas",
+      "NativeReferenceName": "Mesas"
+     },
+     {
+      "Measure": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "_"
+        }
+       },
+       "Property": "cantidad_electores"
+      },
+      "Name": "_Medidas.cantidad_electores",
+      "NativeReferenceName": "Inscritos"
+     },
+     {
+      "Measure": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "_"
+        }
+       },
+       "Property": "%_participacion"
+      },
+      "Name": "_Medidas.%_participacion",
+      "NativeReferenceName": "%"
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "Participación",
+   "tipo": "slicer",
+   "select": [
+    "DimRegion.electores"
+   ],
+   "prototypeQuery": {
+    "Version": 2,
+    "From": [
+     {
+      "Name": "d",
+      "Entity": "DimRegion",
+      "Type": 0
+     }
+    ],
+    "Select": [
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "d"
+        }
+       },
+       "Property": "electores"
+      },
+      "Name": "DimRegion.electores",
+      "NativeReferenceName": "Inscritos por mesa"
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "Participación",
+   "tipo": "slicer",
+   "select": [
+    "DimRegion.mesa_votantes"
+   ],
+   "prototypeQuery": {
+    "Version": 2,
+    "From": [
+     {
+      "Name": "d",
+      "Entity": "DimRegion",
+      "Type": 0
+     }
+    ],
+    "Select": [
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "d"
+        }
+       },
+       "Property": "mesa_votantes"
+      },
+      "Name": "DimRegion.mesa_votantes",
+      "NativeReferenceName": "Votantes por mesa"
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "Descripción votantes",
+   "tipo": "tableEx",
+   "select": [
+    "Sum(participa_resumen.cantidad)",
+    "DimRegion.Comuna",
+    "_Medidas.dv_%_votantes"
+   ],
+   "prototypeQuery": {
+    "Version": 2,
+    "From": [
+     {
+      "Name": "p",
+      "Entity": "participa_resumen",
+      "Type": 0
+     },
+     {
+      "Name": "d",
+      "Entity": "DimRegion",
+      "Type": 0
+     },
+     {
+      "Name": "_",
+      "Entity": "_Medidas",
+      "Type": 0
+     }
+    ],
+    "Select": [
+     {
+      "Aggregation": {
+       "Expression": {
+        "Column": {
+         "Expression": {
+          "SourceRef": {
+           "Source": "p"
+          }
+         },
+         "Property": "cantidad"
+        }
+       },
+       "Function": 0
+      },
+      "Name": "Sum(participa_resumen.cantidad)"
+     },
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "d"
+        }
+       },
+       "Property": "Comuna"
+      },
+      "Name": "DimRegion.Comuna"
+     },
+     {
+      "Measure": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "_"
+        }
+       },
+       "Property": "dv_%_votantes"
+      },
+      "Name": "_Medidas.dv_%_votantes",
+      "NativeReferenceName": "%"
+     }
+    ],
+    "OrderBy": [
+     {
+      "Direction": 2,
+      "Expression": {
+       "Aggregation": {
+        "Expression": {
+         "Column": {
+          "Expression": {
+           "SourceRef": {
+            "Source": "p"
+           }
+          },
+          "Property": "cantidad"
+         }
+        },
+        "Function": 0
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "Descripción votantes",
+   "tipo": "clusteredColumnChart",
+   "select": [
+    "participa_resumen.nacionalidad",
+    "Sum(participa_resumen.cantidad)"
+   ],
+   "prototypeQuery": {
+    "Version": 2,
+    "From": [
+     {
+      "Name": "p",
+      "Entity": "participa_resumen",
+      "Type": 0
+     }
+    ],
+    "Select": [
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "p"
+        }
+       },
+       "Property": "nacionalidad"
+      },
+      "Name": "participa_resumen.nacionalidad"
+     },
+     {
+      "Aggregation": {
+       "Expression": {
+        "Column": {
+         "Expression": {
+          "SourceRef": {
+           "Source": "p"
+          }
+         },
+         "Property": "cantidad"
+        }
+       },
+       "Function": 0
+      },
+      "Name": "Sum(participa_resumen.cantidad)"
+     }
+    ],
+    "OrderBy": [
+     {
+      "Direction": 2,
+      "Expression": {
+       "Aggregation": {
+        "Expression": {
+         "Column": {
+          "Expression": {
+           "SourceRef": {
+            "Source": "p"
+           }
+          },
+          "Property": "cantidad"
+         }
+        },
+        "Function": 0
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "Descripción votantes",
+   "tipo": "lineClusteredColumnComboChart",
+   "select": [
+    "DimRangoetario.re_rango_2",
+    "Sum(participa_resumen.cantidad)",
+    "Divide(Sum(participa_resumen.cantidad), ScopedEval(Sum(participa_resumen.cantidad), []))"
+   ],
+   "prototypeQuery": {
+    "Version": 2,
+    "From": [
+     {
+      "Name": "d",
+      "Entity": "DimRangoetario",
+      "Type": 0
+     },
+     {
+      "Name": "p",
+      "Entity": "participa_resumen",
+      "Type": 0
+     }
+    ],
+    "Select": [
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "d"
+        }
+       },
+       "Property": "re_rango_2"
+      },
+      "Name": "DimRangoetario.re_rango_2"
+     },
+     {
+      "Aggregation": {
+       "Expression": {
+        "Column": {
+         "Expression": {
+          "SourceRef": {
+           "Source": "p"
+          }
+         },
+         "Property": "cantidad"
+        }
+       },
+       "Function": 0
+      },
+      "Name": "Sum(participa_resumen.cantidad)"
+     },
+     {
+      "Arithmetic": {
+       "Left": {
+        "Aggregation": {
+         "Expression": {
+          "Column": {
+           "Expression": {
+            "SourceRef": {
+             "Source": "p"
+            }
+           },
+           "Property": "cantidad"
+          }
+         },
+         "Function": 0
+        }
+       },
+       "Right": {
+        "ScopedEval": {
+         "Expression": {
+          "Aggregation": {
+           "Expression": {
+            "Column": {
+             "Expression": {
+              "SourceRef": {
+               "Source": "p"
+              }
+             },
+             "Property": "cantidad"
+            }
+           },
+           "Function": 0
+          }
+         },
+         "Scope": []
+        }
+       },
+       "Operator": 3
+      },
+      "Name": "Divide(Sum(participa_resumen.cantidad), ScopedEval(Sum(participa_resumen.cantidad), []))",
+      "NativeReferenceName": "%"
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "Descripción votantes",
+   "tipo": "donutChart",
+   "select": [
+    "DimGenero.genero_nombre_2",
+    "Sum(participa_resumen.cantidad)"
+   ],
+   "prototypeQuery": {
+    "Version": 2,
+    "From": [
+     {
+      "Name": "d",
+      "Entity": "DimGenero",
+      "Type": 0
+     },
+     {
+      "Name": "p",
+      "Entity": "participa_resumen",
+      "Type": 0
+     }
+    ],
+    "Select": [
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "d"
+        }
+       },
+       "Property": "genero_nombre_2"
+      },
+      "Name": "DimGenero.genero_nombre_2"
+     },
+     {
+      "Aggregation": {
+       "Expression": {
+        "Column": {
+         "Expression": {
+          "SourceRef": {
+           "Source": "p"
+          }
+         },
+         "Property": "cantidad"
+        }
+       },
+       "Function": 0
+      },
+      "Name": "Sum(participa_resumen.cantidad)"
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "Descripción votantes",
+   "tipo": "lineStackedColumnComboChart",
+   "select": [
+    "Sum(participa_resumen.cantidad)",
+    "Divide(Sum(participa_resumen.cantidad), ScopedEval(Sum(participa_resumen.cantidad), []))",
+    "DimRegionDato.region_nombre_corto"
+   ],
+   "prototypeQuery": {
+    "Version": 2,
+    "From": [
+     {
+      "Name": "p",
+      "Entity": "participa_resumen",
+      "Type": 0
+     },
+     {
+      "Name": "d",
+      "Entity": "DimRegionDato",
+      "Type": 0
+     }
+    ],
+    "Select": [
+     {
+      "Aggregation": {
+       "Expression": {
+        "Column": {
+         "Expression": {
+          "SourceRef": {
+           "Source": "p"
+          }
+         },
+         "Property": "cantidad"
+        }
+       },
+       "Function": 0
+      },
+      "Name": "Sum(participa_resumen.cantidad)",
+      "NativeReferenceName": "Votantes"
+     },
+     {
+      "Arithmetic": {
+       "Left": {
+        "Aggregation": {
+         "Expression": {
+          "Column": {
+           "Expression": {
+            "SourceRef": {
+             "Source": "p"
+            }
+           },
+           "Property": "cantidad"
+          }
+         },
+         "Function": 0
+        }
+       },
+       "Right": {
+        "ScopedEval": {
+         "Expression": {
+          "Aggregation": {
+           "Expression": {
+            "Column": {
+             "Expression": {
+              "SourceRef": {
+               "Source": "p"
+              }
+             },
+             "Property": "cantidad"
+            }
+           },
+           "Function": 0
+          }
+         },
+         "Scope": []
+        }
+       },
+       "Operator": 3
+      },
+      "Name": "Divide(Sum(participa_resumen.cantidad), ScopedEval(Sum(participa_resumen.cantidad), []))",
+      "NativeReferenceName": "%"
+     },
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "d"
+        }
+       },
+       "Property": "region_nombre_corto"
+      },
+      "Name": "DimRegionDato.region_nombre_corto",
+      "NativeReferenceName": "Región"
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "Reelectos",
+   "tipo": "slicer",
+   "select": [
+    "FT_reeleccion.reeleccion"
+   ],
+   "prototypeQuery": {
+    "Version": 2,
+    "From": [
+     {
+      "Name": "f",
+      "Entity": "FT_reeleccion",
+      "Type": 0
+     }
+    ],
+    "Select": [
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "f"
+        }
+       },
+       "Property": "reeleccion"
+      },
+      "Name": "FT_reeleccion.reeleccion"
+     }
+    ],
+    "OrderBy": [
+     {
+      "Direction": 2,
+      "Expression": {
+       "Column": {
+        "Expression": {
+         "SourceRef": {
+          "Source": "f"
+         }
+        },
+        "Property": "reeleccion"
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "Reelectos",
+   "tipo": "slicer",
+   "select": [
+    "DimComunaReeleccion.region_nombre"
+   ],
+   "prototypeQuery": {
+    "Version": 2,
+    "From": [
+     {
+      "Name": "d",
+      "Entity": "DimComunaReeleccion",
+      "Type": 0
+     }
+    ],
+    "Select": [
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "d"
+        }
+       },
+       "Property": "region_nombre"
+      },
+      "Name": "DimComunaReeleccion.region_nombre"
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "Reelectos",
+   "tipo": "slicer",
+   "select": [
+    "DimComunaReeleccion.comuna_nombre"
+   ],
+   "prototypeQuery": {
+    "Version": 2,
+    "From": [
+     {
+      "Name": "d",
+      "Entity": "DimComunaReeleccion",
+      "Type": 0
+     }
+    ],
+    "Select": [
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "d"
+        }
+       },
+       "Property": "comuna_nombre"
+      },
+      "Name": "DimComunaReeleccion.comuna_nombre"
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "Reelectos",
+   "tipo": "slicer",
+   "select": [
+    "FT_reeleccion.mismo_territorio"
+   ],
+   "prototypeQuery": {
+    "Version": 2,
+    "From": [
+     {
+      "Name": "f",
+      "Entity": "FT_reeleccion",
+      "Type": 0
+     }
+    ],
+    "Select": [
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "f"
+        }
+       },
+       "Property": "mismo_territorio"
+      },
+      "Name": "FT_reeleccion.mismo_territorio"
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "Reelectos",
+   "tipo": "card",
+   "select": [
+    "_Medidas.total_reeleccion"
+   ],
+   "prototypeQuery": {
+    "Version": 2,
+    "From": [
+     {
+      "Name": "_",
+      "Entity": "_Medidas",
+      "Type": 0
+     }
+    ],
+    "Select": [
+     {
+      "Measure": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "_"
+        }
+       },
+       "Property": "total_reeleccion"
+      },
+      "Name": "_Medidas.total_reeleccion"
+     }
+    ],
+    "OrderBy": [
+     {
+      "Direction": 2,
+      "Expression": {
+       "Measure": {
+        "Expression": {
+         "SourceRef": {
+          "Source": "_"
+         }
+        },
+        "Property": "total_reeleccion"
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "Reelectos",
+   "tipo": "card",
+   "select": [
+    "_Medidas.total_reeleccion"
+   ],
+   "prototypeQuery": {
+    "Version": 2,
+    "From": [
+     {
+      "Name": "_",
+      "Entity": "_Medidas",
+      "Type": 0
+     }
+    ],
+    "Select": [
+     {
+      "Measure": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "_"
+        }
+       },
+       "Property": "total_reeleccion"
+      },
+      "Name": "_Medidas.total_reeleccion"
+     }
+    ],
+    "OrderBy": [
+     {
+      "Direction": 2,
+      "Expression": {
+       "Measure": {
+        "Expression": {
+         "SourceRef": {
+          "Source": "_"
+         }
+        },
+        "Property": "total_reeleccion"
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "Reelectos",
+   "tipo": "card",
+   "select": [
+    "_Medidas.total_reeleccion"
+   ],
+   "prototypeQuery": {
+    "Version": 2,
+    "From": [
+     {
+      "Name": "_",
+      "Entity": "_Medidas",
+      "Type": 0
+     }
+    ],
+    "Select": [
+     {
+      "Measure": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "_"
+        }
+       },
+       "Property": "total_reeleccion"
+      },
+      "Name": "_Medidas.total_reeleccion"
+     }
+    ],
+    "OrderBy": [
+     {
+      "Direction": 2,
+      "Expression": {
+       "Measure": {
+        "Expression": {
+         "SourceRef": {
+          "Source": "_"
+         }
+        },
+        "Property": "total_reeleccion"
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "Reelectos",
+   "tipo": "tableEx",
+   "select": [
+    "DimComunaReeleccion.comuna_nombre",
+    "DimCandidato.can_nombre_completo",
+    "Sum(FT_reeleccion.ant_votos)",
+    "Sum(FT_reeleccion.act_votos)",
+    "Sum(FT_reeleccion.act_electo)",
+    "Sum(FT_reeleccion.votos_variacion)",
+    "DimComunaReeleccionAnterior.comuna_nombre"
+   ],
+   "prototypeQuery": {
+    "Version": 2,
+    "From": [
+     {
+      "Name": "f",
+      "Entity": "FT_reeleccion",
+      "Type": 0
+     },
+     {
+      "Name": "d",
+      "Entity": "DimComunaReeleccion",
+      "Type": 0
+     },
+     {
+      "Name": "d1",
+      "Entity": "DimCandidato",
+      "Type": 0
+     },
+     {
+      "Name": "d2",
+      "Entity": "DimComunaReeleccionAnterior",
+      "Type": 0
+     }
+    ],
+    "Select": [
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "d"
+        }
+       },
+       "Property": "comuna_nombre"
+      },
+      "Name": "DimComunaReeleccion.comuna_nombre"
+     },
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "d1"
+        }
+       },
+       "Property": "can_nombre_completo"
+      },
+      "Name": "DimCandidato.can_nombre_completo"
+     },
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "f"
+        }
+       },
+       "Property": "ant_votos"
+      },
+      "Name": "Sum(FT_reeleccion.ant_votos)"
+     },
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "f"
+        }
+       },
+       "Property": "act_votos"
+      },
+      "Name": "Sum(FT_reeleccion.act_votos)"
+     },
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "f"
+        }
+       },
+       "Property": "act_electo"
+      },
+      "Name": "Sum(FT_reeleccion.act_electo)"
+     },
+     {
+      "Aggregation": {
+       "Expression": {
+        "Column": {
+         "Expression": {
+          "SourceRef": {
+           "Source": "f"
+          }
+         },
+         "Property": "votos_variacion"
+        }
+       },
+       "Function": 0
+      },
+      "Name": "Sum(FT_reeleccion.votos_variacion)"
+     },
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "d2"
+        }
+       },
+       "Property": "comuna_nombre"
+      },
+      "Name": "DimComunaReeleccionAnterior.comuna_nombre"
+     }
+    ],
+    "OrderBy": [
+     {
+      "Direction": 1,
+      "Expression": {
+       "Column": {
+        "Expression": {
+         "SourceRef": {
+          "Source": "d1"
+         }
+        },
+        "Property": "can_nombre_completo"
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "Candidato",
+   "tipo": "multiRowCard",
+   "select": [
+    "DimCandidato.can_nombre_completo",
+    "DimRegion.region_nombre",
+    "DimPartido.partido_nombre",
+    "DimPacto.pacto_lista_nombre",
+    "DimSubpacto.subpacto_nombre"
+   ],
+   "prototypeQuery": {
+    "Version": 2,
+    "From": [
+     {
+      "Name": "d",
+      "Entity": "DimCandidato",
+      "Type": 0
+     },
+     {
+      "Name": "d1",
+      "Entity": "DimRegion",
+      "Type": 0
+     },
+     {
+      "Name": "d2",
+      "Entity": "DimPartido",
+      "Type": 0
+     },
+     {
+      "Name": "d3",
+      "Entity": "DimPacto",
+      "Type": 0
+     },
+     {
+      "Name": "d4",
+      "Entity": "DimSubpacto",
+      "Type": 0
+     }
+    ],
+    "Select": [
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "d"
+        }
+       },
+       "Property": "can_nombre_completo"
+      },
+      "Name": "DimCandidato.can_nombre_completo"
+     },
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "d1"
+        }
+       },
+       "Property": "region_nombre"
+      },
+      "Name": "DimRegion.region_nombre"
+     },
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "d2"
+        }
+       },
+       "Property": "partido_nombre"
+      },
+      "Name": "DimPartido.partido_nombre"
+     },
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "d3"
+        }
+       },
+       "Property": "pacto_lista_nombre"
+      },
+      "Name": "DimPacto.pacto_lista_nombre"
+     },
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "d4"
+        }
+       },
+       "Property": "subpacto_nombre"
+      },
+      "Name": "DimSubpacto.subpacto_nombre",
+      "NativeReferenceName": "subpacto"
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "Partido",
+   "tipo": "multiRowCard",
+   "select": [
+    "DimPartido.partido_nombre",
+    "DimPacto.pacto_lista_nombre"
+   ],
+   "prototypeQuery": {
+    "Version": 2,
+    "From": [
+     {
+      "Name": "d2",
+      "Entity": "DimPartido",
+      "Type": 0
+     },
+     {
+      "Name": "d3",
+      "Entity": "DimPacto",
+      "Type": 0
+     }
+    ],
+    "Select": [
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "d2"
+        }
+       },
+       "Property": "partido_nombre"
+      },
+      "Name": "DimPartido.partido_nombre"
+     },
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "d3"
+        }
+       },
+       "Property": "pacto_lista_nombre"
+      },
+      "Name": "DimPacto.pacto_lista_nombre"
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "Candidato 1",
+   "tipo": "CardBrowser8D7CFFDA2E7E400C9474F41B9EDBBA58",
+   "select": [
+    "Min(DimPartido.partido_nombre)",
+    "Min(DimSubpacto.subpacto_nombre)",
+    "DimCandidato.can_id",
+    "Min(DimPacto.pacto_lista_nombre)",
+    "DimRegion.Comuna",
+    "DimCandidato.can_nombre_completo",
+    "DimRegionDato.region_nombre_corto"
+   ],
+   "prototypeQuery": {
+    "Version": 2,
+    "From": [
+     {
+      "Name": "d3",
+      "Entity": "DimPartido",
+      "Type": 0
+     },
+     {
+      "Name": "d1",
+      "Entity": "DimSubpacto",
+      "Type": 0
+     },
+     {
+      "Name": "d",
+      "Entity": "DimCandidato",
+      "Type": 0
+     },
+     {
+      "Name": "d4",
+      "Entity": "DimRegion",
+      "Type": 0
+     },
+     {
+      "Name": "d2",
+      "Entity": "DimPacto",
+      "Type": 0
+     },
+     {
+      "Name": "d5",
+      "Entity": "DimRegionDato",
+      "Type": 0
+     }
+    ],
+    "Select": [
+     {
+      "Aggregation": {
+       "Expression": {
+        "Column": {
+         "Expression": {
+          "SourceRef": {
+           "Source": "d3"
+          }
+         },
+         "Property": "partido_nombre"
+        }
+       },
+       "Function": 3
+      },
+      "Name": "Min(DimPartido.partido_nombre)",
+      "NativeReferenceName": "partido:1"
+     },
+     {
+      "Aggregation": {
+       "Expression": {
+        "Column": {
+         "Expression": {
+          "SourceRef": {
+           "Source": "d1"
+          }
+         },
+         "Property": "subpacto_nombre"
+        }
+       },
+       "Function": 3
+      },
+      "Name": "Min(DimSubpacto.subpacto_nombre)",
+      "NativeReferenceName": "subpacto:"
+     },
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "d"
+        }
+       },
+       "Property": "can_id"
+      },
+      "Name": "DimCandidato.can_id",
+      "NativeReferenceName": "can_id"
+     },
+     {
+      "Aggregation": {
+       "Expression": {
+        "Column": {
+         "Expression": {
+          "SourceRef": {
+           "Source": "d2"
+          }
+         },
+         "Property": "pacto_lista_nombre"
+        }
+       },
+       "Function": 3
+      },
+      "Name": "Min(DimPacto.pacto_lista_nombre)",
+      "NativeReferenceName": "pacto:"
+     },
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "d4"
+        }
+       },
+       "Property": "Comuna"
+      },
+      "Name": "DimRegion.Comuna",
+      "NativeReferenceName": "Comuna"
+     },
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "d"
+        }
+       },
+       "Property": "can_nombre_completo"
+      },
+      "Name": "DimCandidato.can_nombre_completo",
+      "NativeReferenceName": "can_nombre_completo"
+     },
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "d5"
+        }
+       },
+       "Property": "region_nombre_corto"
+      },
+      "Name": "DimRegionDato.region_nombre_corto",
+      "NativeReferenceName": "region_nombre_corto"
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "Candidato 2",
+   "tipo": "multiRowCard",
+   "select": [
+    "DimPacto.pacto_nombre_titulo",
+    "DimSubpacto.subpacto_nombre_titulo",
+    "DimPartido.partido_nombre_titulo",
+    "DimRegionDato.region_nombre_corto"
+   ],
+   "prototypeQuery": {
+    "Version": 2,
+    "From": [
+     {
+      "Name": "d2",
+      "Entity": "DimPartido",
+      "Type": 0
+     },
+     {
+      "Name": "d3",
+      "Entity": "DimPacto",
+      "Type": 0
+     },
+     {
+      "Name": "d4",
+      "Entity": "DimSubpacto",
+      "Type": 0
+     },
+     {
+      "Name": "d",
+      "Entity": "DimRegionDato",
+      "Type": 0
+     }
+    ],
+    "Select": [
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "d3"
+        }
+       },
+       "Property": "pacto_nombre_titulo"
+      },
+      "Name": "DimPacto.pacto_nombre_titulo",
+      "NativeReferenceName": "pacto_nombre_titulo"
+     },
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "d4"
+        }
+       },
+       "Property": "subpacto_nombre_titulo"
+      },
+      "Name": "DimSubpacto.subpacto_nombre_titulo",
+      "NativeReferenceName": "subpacto_nombre_titulo"
+     },
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "d2"
+        }
+       },
+       "Property": "partido_nombre_titulo"
+      },
+      "Name": "DimPartido.partido_nombre_titulo",
+      "NativeReferenceName": "partido_nombre_titulo"
+     },
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "d"
+        }
+       },
+       "Property": "region_nombre_corto"
+      },
+      "Name": "DimRegionDato.region_nombre_corto",
+      "NativeReferenceName": "region_nombre_corto"
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "Candidato 3",
+   "tipo": "card",
+   "select": [
+    "Min(DimCandidato.can_nombre_completo)"
+   ],
+   "prototypeQuery": {
+    "Version": 2,
+    "From": [
+     {
+      "Name": "d",
+      "Entity": "DimCandidato",
+      "Type": 0
+     }
+    ],
+    "Select": [
+     {
+      "Aggregation": {
+       "Expression": {
+        "Column": {
+         "Expression": {
+          "SourceRef": {
+           "Source": "d"
+          }
+         },
+         "Property": "can_nombre_completo"
+        }
+       },
+       "Function": 3
+      },
+      "Name": "Min(DimCandidato.can_nombre_completo)",
+      "NativeReferenceName": "Primera fecha: can_nombre_completo"
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "Candidato 3",
+   "tipo": "advanceCardE03760C5AB684758B56AA29F9E6C257B",
+   "select": [
+    "Min(DimPacto.titulo)",
+    "Min(DimPacto.pacto_lista_nombre)"
+   ],
+   "prototypeQuery": {
+    "Version": 2,
+    "From": [
+     {
+      "Name": "d1",
+      "Entity": "DimPacto",
+      "Type": 0
+     }
+    ],
+    "Select": [
+     {
+      "Aggregation": {
+       "Expression": {
+        "Column": {
+         "Expression": {
+          "SourceRef": {
+           "Source": "d1"
+          }
+         },
+         "Property": "titulo"
+        }
+       },
+       "Function": 3
+      },
+      "Name": "Min(DimPacto.titulo)",
+      "NativeReferenceName": "Primera fecha: titulo"
+     },
+     {
+      "Aggregation": {
+       "Expression": {
+        "Column": {
+         "Expression": {
+          "SourceRef": {
+           "Source": "d1"
+          }
+         },
+         "Property": "pacto_lista_nombre"
+        }
+       },
+       "Function": 3
+      },
+      "Name": "Min(DimPacto.pacto_lista_nombre)",
+      "NativeReferenceName": "Primera fecha: pacto_lista_nombre"
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "Candidato 3",
+   "tipo": "advanceCardE03760C5AB684758B56AA29F9E6C257B",
+   "select": [
+    "Min(DimSubpacto.subpacto_nombre)",
+    "Min(DimSubpacto.titulo)"
+   ],
+   "prototypeQuery": {
+    "Version": 2,
+    "From": [
+     {
+      "Name": "d",
+      "Entity": "DimSubpacto",
+      "Type": 0
+     }
+    ],
+    "Select": [
+     {
+      "Aggregation": {
+       "Expression": {
+        "Column": {
+         "Expression": {
+          "SourceRef": {
+           "Source": "d"
+          }
+         },
+         "Property": "subpacto_nombre"
+        }
+       },
+       "Function": 3
+      },
+      "Name": "Min(DimSubpacto.subpacto_nombre)",
+      "NativeReferenceName": "Primera fecha: subpacto_nombre"
+     },
+     {
+      "Aggregation": {
+       "Expression": {
+        "Column": {
+         "Expression": {
+          "SourceRef": {
+           "Source": "d"
+          }
+         },
+         "Property": "titulo"
+        }
+       },
+       "Function": 3
+      },
+      "Name": "Min(DimSubpacto.titulo)",
+      "NativeReferenceName": "Primera fecha: titulo"
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "Candidato 3",
+   "tipo": "advanceCardE03760C5AB684758B56AA29F9E6C257B",
+   "select": [
+    "Min(DimPartido.titulo)",
+    "Min(DimPartido.partido_nombre)"
+   ],
+   "prototypeQuery": {
+    "Version": 2,
+    "From": [
+     {
+      "Name": "d1",
+      "Entity": "DimPartido",
+      "Type": 0
+     }
+    ],
+    "Select": [
+     {
+      "Aggregation": {
+       "Expression": {
+        "Column": {
+         "Expression": {
+          "SourceRef": {
+           "Source": "d1"
+          }
+         },
+         "Property": "titulo"
+        }
+       },
+       "Function": 3
+      },
+      "Name": "Min(DimPartido.titulo)",
+      "NativeReferenceName": "Primera fecha: titulo1"
+     },
+     {
+      "Aggregation": {
+       "Expression": {
+        "Column": {
+         "Expression": {
+          "SourceRef": {
+           "Source": "d1"
+          }
+         },
+         "Property": "partido_nombre"
+        }
+       },
+       "Function": 3
+      },
+      "Name": "Min(DimPartido.partido_nombre)",
+      "NativeReferenceName": "Primera fecha: partido_nombre"
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "Candidato 3",
+   "tipo": "advanceCardE03760C5AB684758B56AA29F9E6C257B",
+   "select": [
+    "Min(DimRegionDato.region_nombre_corto)"
+   ],
+   "prototypeQuery": {
+    "Version": 2,
+    "From": [
+     {
+      "Name": "d1",
+      "Entity": "DimRegionDato",
+      "Type": 0
+     }
+    ],
+    "Select": [
+     {
+      "Aggregation": {
+       "Expression": {
+        "Column": {
+         "Expression": {
+          "SourceRef": {
+           "Source": "d1"
+          }
+         },
+         "Property": "region_nombre_corto"
+        }
+       },
+       "Function": 3
+      },
+      "Name": "Min(DimRegionDato.region_nombre_corto)",
+      "NativeReferenceName": "Primera fecha: region_nombre_corto"
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "Candidato 3",
+   "tipo": "multiRowCard",
+   "select": [
+    "DimCandidato.can_nombre_completo",
+    "DimRegion.region_nombre",
+    "DimPartido.partido_nombre",
+    "DimPacto.pacto_lista_nombre",
+    "DimSubpacto.subpacto_nombre"
+   ],
+   "prototypeQuery": {
+    "Version": 2,
+    "From": [
+     {
+      "Name": "d",
+      "Entity": "DimCandidato",
+      "Type": 0
+     },
+     {
+      "Name": "d1",
+      "Entity": "DimRegion",
+      "Type": 0
+     },
+     {
+      "Name": "d2",
+      "Entity": "DimPartido",
+      "Type": 0
+     },
+     {
+      "Name": "d3",
+      "Entity": "DimPacto",
+      "Type": 0
+     },
+     {
+      "Name": "d4",
+      "Entity": "DimSubpacto",
+      "Type": 0
+     }
+    ],
+    "Select": [
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "d"
+        }
+       },
+       "Property": "can_nombre_completo"
+      },
+      "Name": "DimCandidato.can_nombre_completo"
+     },
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "d1"
+        }
+       },
+       "Property": "region_nombre"
+      },
+      "Name": "DimRegion.region_nombre"
+     },
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "d2"
+        }
+       },
+       "Property": "partido_nombre"
+      },
+      "Name": "DimPartido.partido_nombre"
+     },
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "d3"
+        }
+       },
+       "Property": "pacto_lista_nombre"
+      },
+      "Name": "DimPacto.pacto_lista_nombre"
+     },
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "d4"
+        }
+       },
+       "Property": "subpacto_nombre"
+      },
+      "Name": "DimSubpacto.subpacto_nombre",
+      "NativeReferenceName": "subpacto"
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "Candidato 3",
+   "tipo": "multiRowCard",
+   "select": [
+    "DimPacto.pacto_lista_nombre"
+   ],
+   "prototypeQuery": {
+    "Version": 2,
+    "From": [
+     {
+      "Name": "d",
+      "Entity": "DimPacto",
+      "Type": 0
+     }
+    ],
+    "Select": [
+     {
+      "Column": {
+       "Expression": {
+        "SourceRef": {
+         "Source": "d"
+        }
+       },
+       "Property": "pacto_lista_nombre"
+      },
+      "Name": "DimPacto.pacto_lista_nombre",
+      "NativeReferenceName": "pacto_lista_nombre"
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "Candidato 3",
+   "tipo": "advanceCardE03760C5AB684758B56AA29F9E6C257B",
+   "select": [
+    "Min(DimSubpacto.subpacto_nombre)",
+    "Min(DimPacto.pacto_nombre)"
+   ],
+   "prototypeQuery": {
+    "Version": 2,
+    "From": [
+     {
+      "Name": "d1",
+      "Entity": "DimSubpacto",
+      "Type": 0
+     },
+     {
+      "Name": "d",
+      "Entity": "DimPacto",
+      "Type": 0
+     }
+    ],
+    "Select": [
+     {
+      "Aggregation": {
+       "Expression": {
+        "Column": {
+         "Expression": {
+          "SourceRef": {
+           "Source": "d1"
+          }
+         },
+         "Property": "subpacto_nombre"
+        }
+       },
+       "Function": 3
+      },
+      "Name": "Min(DimSubpacto.subpacto_nombre)",
+      "NativeReferenceName": "Primera fecha: subpacto_nombre"
+     },
+     {
+      "Aggregation": {
+       "Expression": {
+        "Column": {
+         "Expression": {
+          "SourceRef": {
+           "Source": "d"
+          }
+         },
+         "Property": "pacto_nombre"
+        }
+       },
+       "Function": 3
+      },
+      "Name": "Min(DimPacto.pacto_nombre)",
+      "NativeReferenceName": "Primera fecha: pacto_nombre"
+     }
+    ]
+   }
+  },
+  {
+   "seccion": "Candidato 3",
+   "tipo": "card",
+   "select": [
+    "Min(DimPacto.pacto_nombre)"
+   ],
+   "prototypeQuery": {
+    "Version": 2,
+    "From": [
+     {
+      "Name": "d",
+      "Entity": "DimPacto",
+      "Type": 0
+     }
+    ],
+    "Select": [
+     {
+      "Aggregation": {
+       "Expression": {
+        "Column": {
+         "Expression": {
+          "SourceRef": {
+           "Source": "d"
+          }
+         },
+         "Property": "pacto_nombre"
+        }
+       },
+       "Function": 3
+      },
+      "Name": "Min(DimPacto.pacto_nombre)",
+      "NativeReferenceName": "Primera fecha: pacto_nombre"
+     }
+    ]
+   }
+  }
+ ],
+ "schema_status": 200,
+ "entidades": [
+  {
+   "entidad": "DimRegion",
+   "columnas": [
+    "eleccion_id",
+    "region_id",
+    "region_nombre",
+    "cs_id",
+    "Circunscripción Senatorial",
+    "distrito_id",
+    "Distrito",
+    "comuna_id",
+    "Comuna",
+    "celec_id",
+    "Circunscripción Electoral",
+    "exterior_id",
+    "local_id",
+    "local_nombre",
+    "mesa_id",
+    "mesa_nombre",
+    "mesa_electores",
+    "region_orden",
+    "distrito_orden",
+    "electores",
+    "region_servel_id",
+    "celec_servel_id",
+    "celecmesa_servel_id",
+    "celecmesa_id",
+    "mesa_orden",
+    "cs_orden",
+    "mesa_votantes",
+    "mesa_estado",
+    "cp_id",
+    "cp_nombre",
+    "local_codigo_id",
+    "local_direccion",
+    "local_longitud",
+    "local_latitud",
+    "local_tipo",
+    "local_dependencia",
+    "local_nro_pisos",
+    "local_unico_id",
+    "recinto_id",
+    "Suma electores",
+    "region_comuna"
+   ]
+  },
+  {
+   "entidad": "_Medidas",
+   "columnas": [
+    "candidato_cantidad",
+    "candidato_edad_suma",
+    "candidato_edad_promedio",
+    "electo_cantidad",
+    "votos_validos_total",
+    "votos_validos_total_2",
+    "total_reeleccion",
+    "cantidad_votantes",
+    "cantidad_electores",
+    "%_participacion",
+    "ocultar_figura",
+    "votos_total_n_900",
+    "votos_total_n_901",
+    "candidato_cantidad_con_cero",
+    "votos_total_n_valido",
+    "titulo_votos_validos",
+    "titulo_votos_901",
+    "titulo_votos_900",
+    "cantidad_mesas",
+    "candidato_cantidad_txt",
+    "% votos_n_900",
+    "votos_total_n",
+    "% votos_n_901",
+    "% votos_n_validos",
+    "ocultar_texto",
+    "candidato_cantidad_con_cero_txt",
+    "%_votantes_efectivos",
+    "par_cantidad_votantes",
+    "par_cantidad_mesas",
+    "p_filtro_aplicado",
+    "msj_ayuda_votacion",
+    "msj_ayuda_inscritos",
+    "m_votacion",
+    "m_mesa",
+    "m_inscritos",
+    "m_c_votacion",
+    "m_c_mesa",
+    "m_c_inscritos",
+    "m_c_%_participacion",
+    "m_%_participacion",
+    "dv_filtro_aplicado",
+    "dv_cantidad_votantes",
+    "dv_%_votantes",
+    "candidato_electo_cantidad",
+    "candidato_edad_promedio_electo"
+   ]
+  },
+  {
+   "entidad": "DimRangoetario",
+   "columnas": [
+    "re_edad",
+    "re_rango_1",
+    "re_rango_2",
+    "re_rango_3"
+   ]
+  },
+  {
+   "entidad": "DimGenero",
+   "columnas": [
+    "genero_id",
+    "genero_nombre_1",
+    "genero_nombre_2",
+    "genero_nombre_3",
+    "genero_nombre_4"
+   ]
+  },
+  {
+   "entidad": "DimRegionDato",
+   "columnas": [
+    "region_servel_id",
+    "region_nombre",
+    "region_orden",
+    "region_imagen_url",
+    "region_nombre_corto"
+   ]
+  },
+  {
+   "entidad": "DimCandidato",
+   "columnas": [
+    "can_eleccion_id",
+    "can_id",
+    "can_rut",
+    "can_nvoto",
+    "can_primer_nombre",
+    "can_segundo_nombre",
+    "can_apellido_paterno",
+    "can_apellido_materno",
+    "can_nombre_completo",
+    "can_nombre_corto",
+    "can_sexo",
+    "can_edad",
+    "can_foto_url",
+    "can_electo",
+    "can_valido",
+    "can_exterior",
+    "can_rut_alternativo",
+    "can_electo_paridad"
+   ]
+  },
+  {
+   "entidad": "FT_electos",
+   "columnas": [
+    "eleccion_id",
+    "exterior_id",
+    "territorio_id",
+    "candidato_id",
+    "candidato_rut",
+    "lista_id",
+    "pacto_id",
+    "subpacto_id",
+    "partido_id",
+    "votos_total",
+    "hemiciclo_id",
+    "codigo",
+    "votos_total_txt",
+    "candidato_rut_alternativo",
+    "pacto_orden"
+   ]
+  },
+  {
+   "entidad": "DimLista",
+   "columnas": [
+    "eleccion_id",
+    "lista_id",
+    "lista_nombre"
+   ]
+  },
+  {
+   "entidad": "DimPacto",
+   "columnas": [
+    "eleccion_id",
+    "pacto_id",
+    "pacto_nombre",
+    "pacto_lista",
+    "pacto_lista_nombre",
+    "pacto_nombre_titulo",
+    "titulo"
+   ]
+  },
+  {
+   "entidad": "DimPartido",
+   "columnas": [
+    "eleccion_id",
+    "partido_id",
+    "partido_nombre",
+    "partido_nombre_corto",
+    "partido_nombre_titulo",
+    "titulo"
+   ]
+  },
+  {
+   "entidad": "FT_votos_todos",
+   "columnas": [
+    "eleccion_id",
+    "exterior_id",
+    "celec_id",
+    "celec_servel_id",
+    "mesa_id",
+    "celecmesa_id",
+    "celecmesa_servel_id",
+    "candidato_id",
+    "candidato_rut",
+    "pacto_id",
+    "subpacto_id",
+    "partido_id",
+    "votos_total",
+    "lista_id"
+   ]
+  },
+  {
+   "entidad": "DimComuna",
+   "columnas": [
+    "eleccion_id",
+    "comuna_id",
+    "comuna_nombre",
+    "comuna_orden",
+    "region_nombre",
+    "region_orden",
+    "comuna_iso_id"
+   ]
+  },
+  {
+   "entidad": "participa_resumen",
+   "columnas": [
+    "periodo_eleccion",
+    "region_nombre",
+    "comuna_nombre",
+    "circele_nombre",
+    "circele_servel_id",
+    "mesa_nombre",
+    "circelemesa_servel_id",
+    "edad",
+    "sexo",
+    "nacionalidad",
+    "pais_nacimiento",
+    "sufraga",
+    "exterior",
+    "cantidad"
+   ]
+  },
+  {
+   "entidad": "DimSubpacto",
+   "columnas": [
+    "eleccion_id",
+    "subpacto_id",
+    "subpacto_nombre",
+    "pacto_id",
+    "subpacto_nombre_titulo",
+    "titulo"
+   ]
+  }
+ ],
+ "query_status": 200,
+ "query_body": "{\"jobIds\":[\"e6d73eef-e4c8-486e-a54b-4022f18e57c0\"],\"results\":[{\"jobId\":\"e6d73eef-e4c8-486e-a54b-4022f18e57c0\",\"result\":{\"data\":{\"timestamp\":\"2026-12-05T02:23:45.256Z\",\"rootActivityId\":\"06fe84a3-2d66-4f6b-a6dd-03c39c418c2a\",\"descriptor\":{\"Select\":[{\"Kind\":1,\"Depth\":0,\"Value\":\"G0\",\"GroupKeys\":[{\"Source\":{\"Entity\":\"DimRegion\",\"Property\":\"Circunscripción Electoral\"},\"Calc\":\"G0\",\"IsSameAsSelect\":true}],\"Name\":\"DimRegion.Circunscripción Electoral\"},{\"Kind\":1,\"Depth\":0,\"Value\":\"G1\",\"GroupKeys\":[{\"Source\":{\"Entity\":\"DimRegion\",\"Property\":\"mesa_nombre\"},\"Calc\":\"G1\",\"IsSameAsSelect\":true}],\"Name\":\"DimRegion.mesa_nombre\"},{\"Kind\":1,\"Depth\":0,\"Value\":\"G2\",\"GroupKeys\":[{\"Source\":{\"Entity\":\"DimRegion\",\"Property\":\"local_nombre\"},\"Calc\":\"G2\",\"IsSameAsSelect\":true}],\"Name\":\"DimRegion.local_nombre\"},{\"Kind\":2,\"Value\":\"M0\",\"Format\":\"0.00\\\\ %;-0.00\\\\ %;0.00\\\\ %\",\"Name\":\"_Medidas.%_participacion\"},{\"Kind\":2,\"Value\":\"M1\",\"Format\":\"#,0\",\"Name\":\"_Medidas.cantidad_electores\"},{\"Kind\":2,\"Value\":\"M2\",\"Format\":\"#,0\",\"Name\":\"Sum(FT_votos_todos.votos_total)\"},{\"Kind\":2,\"Value\":\"M3\",\"Format\":\"#,0\",\"Name\":\"_Medidas.par_cantidad_mesas\"}],\"Expressions\":{\"Primary\":{\"Groupings\":[{\"Keys\":[{\"Source\":{\"Entity\":\"DimRegion\",\"Property\":\"Circunscripción Electoral\"},\"Select\":0},{\"Source\":{\"Entity\":\"DimRegion\",\"Property\":\"mesa_nombre\"},\"Select\":1},{\"Source\":{\"Entity\":\"DimRegion\",\"Property\":\"local_nombre\"},\"Select\":2}],\"Member\":\"DM0\"}]}},\"Version\":2},\"fromCache\":false,\"dsr\":{\"Version\":2,\"MinorVersion\":1,\"DS\":[{\"N\":\"DS0\",\"PH\":[{\"DM0\":[{\"S\":[{\"N\":\"G0\",\"T\":1,\"DN\":\"D0\"},{\"N\":\"G1\",\"T\":1,\"DN\":\"D1\"},{\"N\":\"G2\",\"T\":1,\"DN\":\"D2\"},{\"N\":\"M0\",\"T\":3},{\"N\":\"M1\",\"T\":4},{\"N\":\"M2\",\"T\":4},{\"N\":\"M3\",\"T\":4}],\"C\":[0,0,0,0.8875,400,355,1]},{\"C\":[1,0.86,344],\"R\":85},{\"C\":[2,0.85,340],\"R\":85},{\"C\":[3,0.8375,335],\"R\":85},{\"C\":[4,0.87,348],\"R\":85},{\"C\":[5,0.9125,365],\"R\":85},{\"C\":[6,0.8675,347],\"R\":85},{\"C\":[7,0.8825,353],\"R\":85},{\"C\":[8,0.8775,351],\"R\":85},{\"C\":[9,0.88,352],\"R\":85},{\"C\":[10,0.8425,337],\"R\":85},{\"C\":[11,0.8775,351],\"R\":85},{\"C\":[12,0.8525,341],\"R\":85},{\"C\":[13,\"0.86923076923076925\",260,226],\"R\":69},{\"C\":[14,\"0.86153846153846159\",224],\"R\":85},{\"C\":[15,1,0.9175,400,367],\"R\":65},{\"C\":[16,0.8775,351],\"R\":85},{\"C\":[17,0.9,360],\"R\":85},{\"C\":[18,0.9225,369],\"R\":85},{\"C\":[19,\"0.87936507936507935\",315,277],\"R\":69},{\"C\":[20,\"0.91428571428571426\",288],\"R\":85},{\"C\":[21,2,0.89,400,356],\"R\":65},{\"C\":[22,0.9175,367],\"R\":85},{\"C\":[23,0.8775,351],\"R\":85},{\"C\":[24,0.865,346],\"R\":85},{\"C\":[25,0.8825,353],\"R\":85},{\"C\":[26,0.9025,361],\"R\":85},{\"C\":[27,0.8875,355],\"R\":85},{\"C\":[28,\"0.90180878552971577\",387,349],\"R\":69},{\"C\":[29,\"0.90697674418604646\",351],\"R\":85},{\"C\":[30,3,0.885,400,354],\"R\":65},{\"C\":[31,0.875,350],\"R\":85},{\"C\":[32,0.8725,349],\"R\":85},{\"C\":[33,0.88,352],\"R\":85},{\"C\":[34,0.875,350],\"R\":85},{\"C\":[35,0.86,344],\"R\":85},{\"C\":[36,0.88,352],\"R\":85},{\"C\":[37,0.8425,337],\"R\":85},{\"C\":[38,4,0.905,362],\"R\":81},{\"C\":[39,0.8575,343],\"R\":85},{\"C\":[40,0.8725,349],\"R\":85},{\"C\":[41,0.855,342],\"R\":85},{\"C\":[42,0.8575,343],\"R\":85},{\"C\":[43,0.8475,339],\"R\":85},{\"C\":[44,\"0.87128712871287128\",202,176],\"R\":69},{\"C\":[45,\"0.85148514851485146\",172],\"R\":85},{\"C\":[1,0,5,0.9125,400,365],\"R\":64},{\"C\":[1,0.8775,351],\"R\":85},{\"C\":[2,0.855,342],\"R\":85},{\"C\":[3,0.91,364],\"R\":85},{\"C\":[4,0.8725,349],\"R\":85},{\"C\":[5,0.8625,345],\"R\":85},{\"C\":[6,0.8775,351],\"R\":85},{\"C\":[7,0.8675,347],\"R\":85},{\"C\":[8,0.8925,357],\"R\":85},{\"C\":[9,0.865,346],\"R\":85},{\"C\":[10,0.8975,359],\"R\":85},{\"C\":[11,0.84,336],\"R\":85},{\"C\":[12,0.9225,369],\"R\":85},{\"C\":[13,0.86,344],\"R\":85},{\"C\":[14,0.8975,359],\"R\":85},{\"C\":[15,\"0.8761329305135952\",331,290],\"R\":69},{\"C\":[16,\"0.803030303030303\",330,265],\"R\":69},{\"C\":[2,0,6,0.865,400,346],\"R\":64},{\"C\":[1,0.8525,341],\"R\":85},{\"C\":[2,0.94,376],\"R\":85},{\"C\":[3,0.875,350],\"R\":85},{\"C\":[4,0.8325,333],\"R\":85},{\"C\":[5,0.9075,363],\"R\":85},{\"C\":[6,0.8925,357],\"R\":85},{\"C\":[7,\"0.83333333333333337\",228,190],\"R\":69},{\"C\":[8,\"0.8590308370044053\",227,195],\"R\":69},{\"C\":[9,7,0.8775,400,351],\"R\":65},{\"C\":[10,0.8725,349],\"R\":85},{\"C\":[11,0.915,366],\"R\":85},{\"C\":[12,\"0.94570135746606332\",221,209],\"R\":69},{\"C\":[13,\"0.8868778280542986\",196],\"R\":85},{\"C\":[14,8,0.9025,400,361],\"R\":65},{\"C\":[15,\"0.93991416309012876\",233,219],\"R\":69},{\"C\":[16,\"0.89270386266094426\",208],\"R\":85},{\"C\":[3,4,9,0.8925,400,357],\"R\":64},{\"C\":[5,0.8625,345],\"R\":85},{\"C\":[6,0.86,344],\"R\":85},{\"C\":[7,0.8325,333],\"R\":85},{\"C\":[8,0.8025,321],\"R\":85},{\"C\":[9,\"0.85611510791366907\",278,238],\"R\":69},{\"C\":[10,\"0.84892086330935257\",236],\"R\":85},{\"C\":[11,10,0.9375,400,375],\"R\":65},{\"C\":[12,\"0.87267080745341619\",322,281],\"R\":69},{\"C\":[13,\"0.80745341614906829\",260],\"R\":85},{\"C\":[0,11,0.875,400,350],\"R\":65},{\"C\":[1,0.885,354],\"R\":85},{\"C\":[2,\"0.87096774193548387\",279,243],\"R\":69},{\"C\":[3,\"0.83870967741935487\",234],\"R\":85},{\"C\":[4,46,12,0.85,400,340],\"R\":64},{\"C\":[47,0.8275,331],\"R\":85},{\"C\":[48,0.8875,355],\"R\":85},{\"C\":[49,0.8275,331],\"R\":85},{\"C\":[50,0.875,350],\"R\":85},{\"C\":[51,0.8425,337],\"R\":85},{\"C\":[52,0.8025,321],\"R\":85},{\"C\":[53,0.8175,327],\"R\":85},{\"C\":[54,0.8375,335],\"R\":85},{\"C\":[55,0.82,328],\"R\":85},{\"C\":[56,0.825,330],\"R\":85},{\"C\":[57,\"0.82282282282282282\",333,274],\"R\":69},{\"C\":[58,\"0.84036144578313254\",332,279],\"R\":69},{\"C\":[59,13,\"0.78448275862068961\",116,91],\"R\":65},{\"C\":[60,14,0.825,400,330],\"R\":65},{\"C\":[61,0.8475,339],\"R\":85},{\"C\":[62,0.7625,305],\"R\":85},{\"C\":[63,0.8475,339],\"R\":85},{\"C\":[64,0.8275,331],\"R\":85},{\"C\":[65,0.8,320],\"R\":85},{\"C\":[66,0.8275,331],\"R\":85},{\"C\":[67,0.8075,323],\"R\":85},{\"C\":[68,0.8425,337],\"R\":85},{\"C\":[69,0.8175,327],\"R\":85},{\"C\":[70,0.8325,333],\"R\":85},{\"C\":[71],\"R\":125},{\"C\":[72,0.8275,331],\"R\":85},{\"C\":[73,\"0.83985765124555156\",281,236],\"R\":69},{\"C\":[74,\"0.8220640569395018\",231],\"R\":85},{\"C\":[33,15,0.79,400,316],\"R\":65},{\"C\":[34,0.805,322],\"R\":85},{\"C\":[35,0.8425,337],\"R\":85},{\"C\":[36,0.8175,327],\"R\":85},{\"C\":[37,0.84,336],\"R\":85},{\"C\":[38,0.855,342],\"R\":85},{\"C\":[39,0.835,334],\"R\":85},{\"C\":[40,0.82,328],\"R\":85},{\"C\":[41],\"R\":125},{\"C\":[42,0.8375,335],\"R\":85},{\"C\":[43,\"0.83969465648854957\",393,330],\"R\":69},{\"C\":[44,\"0.81632653061224492\",392,320],\"R\":69},{\"C\":[75,16,0.87,400,348],\"R\":65},{\"C\":[76,0.8075,323],\"R\":85},{\"C\":[77,0.8925,357],\"R\":85},{\"C\":[78,0.8575,343],\"R\":85},{\"C\":[79,0.815,326],\"R\":85},{\"C\":[80,0.87,348],\"R\":85},{\"C\":[81,0.8075,323],\"R\":85},{\"C\":[82,0.8925,357],\"R\":85},{\"C\":[83,0.86,344],\"R\":85},{\"C\":[84,\"0.85185185185185186\",324,276],\"R\":69},{\"C\":[85,\"0.85802469135802473\",278],\"R\":85},{\"C\":[86,17,0.8325,400,333],\"R\":65},{\"C\":[87,0.82,328],\"R\":85},{\"C\":[88],\"R\":125},{\"C\":[89,0.8575,343],\"R\":85},{\"C\":[90,0.815,326],\"R\":85},{\"C\":[91,0.855,342],\"R\":85},{\"C\":[92,0.8375,335],\"R\":85},{\"C\":[93,0.775,310],\"R\":85},{\"C\":[94,0.8375,335],\"R\":85},{\"C\":[95,0.8325,333],\"R\":85},{\"C\":[96,0.8075,323],\"R\":85},{\"C\":[97,0.8325,333],\"R\":85},{\"C\":[98,0.8775,351],\"R\":85},{\"C\":[99,\"0.83333333333333337\",216,180],\"R\":69},{\"C\":[\"167\",\"0.85116279069767442\",215,183],\"R\":69},{\"C\":[\"91\",18,0.8525,400,341],\"R\":65},{\"C\":[\"92\",0.8325,333],\"R\":85},{\"C\":[\"93\",0.83,332],\"R\":85},{\"C\":[\"94\",0.8075,323],\"R\":85},{\"C\":[\"95\",0.825,330],\"R\":85},{\"C\":[\"96\",0.8525,341],\"R\":85},{\"C\":[\"97\",0.8575,343],\"R\":85},{\"C\":[\"98\",0.835,334],\"R\":85},{\"C\":[\"99\",0.775,310],\"R\":85},{\"C\":[\"100\",0.835,334],\"R\":85},{\"C\":[\"101\",0.8075,323],\"R\":85},{\"C\":[\"102\",0.8025,321],\"R\":85},{\"C\":[\"103\",\"0.87179487179487181\",273,238],\"R\":69},{\"C\":[\"104\",\"0.79487179487179482\",217],\"R\":85},{\"C\":[\"120\",19,0.83,400,332],\"R\":65},{\"C\":[\"121\",0.8775,351],\"R\":85},{\"C\":[\"122\",0.8375,335],\"R\":85},{\"C\":[\"123\",0.82,328],\"R\":85},{\"C\":[\"124\",0.825,330],\"R\":85},{\"C\":[\"125\",0.8475,339],\"R\":85},{\"C\":[\"126\",0.835,334],\"R\":85},{\"C\":[\"127\",0.8375,335],\"R\":85},{\"C\":[\"128\",0.8425,337],\"R\":85},{\"C\":[\"129\",0.815,326],\"R\":85},{\"C\":[\"130\",0.805,322],\"R\":85},{\"C\":[\"131\",0.83,332],\"R\":85},{\"C\":[\"132\",0.8475,339],\"R\":85},{\"C\":[\"133\",0.8375,335],\"R\":85},{\"C\":[\"134\",0.82,328],\"R\":85},{\"C\":[\"135\",0.7875,315],\"R\":85},{\"C\":[\"136\",0.7825,313],\"R\":85},{\"C\":[\"137\",\"0.85657370517928288\",251,215],\"R\":69},{\"C\":[\"138\",\"0.86454183266932272\",217],\"R\":85},{\"C\":[0,20,0.85,400,340],\"R\":65},{\"C\":[1,0.8225,329],\"R\":85},{\"C\":[2,0.8575,343],\"R\":85},{\"C\":[3,0.8475,339],\"R\":85},{\"C\":[4,0.8375,335],\"R\":85},{\"C\":[5,0.835,334],\"R\":85},{\"C\":[6,0.8575,343],\"R\":85},{\"C\":[7,0.8775,351],\"R\":85},{\"C\":[8,0.8425,337],\"R\":85},{\"C\":[9,0.8725,349],\"R\":85},{\"C\":[10,0.85,340],\"R\":85},{\"C\":[11,0.8675,347],\"R\":85},{\"C\":[12,0.8325,333],\"R\":85},{\"C\":[13,\"0.82205513784461148\",399,328],\"R\":69},{\"C\":[14,\"0.85427135678391963\",398,340],\"R\":69},{\"C\":[45,21,0.7825,400,313],\"R\":65},{\"C\":[21,0.815,326],\"R\":85},{\"C\":[22,0.81,324],\"R\":85},{\"C\":[23,0.8125,325],\"R\":85},{\"C\":[24,0.8175,327],\"R\":85},{\"C\":[25,0.815,326],\"R\":85},{\"C\":[26,0.8125,325],\"R\":85},{\"C\":[27,0.805,322],\"R\":85},{\"C\":[28,0.81,324],\"R\":85},{\"C\":[29,0.8075,323],\"R\":85},{\"C\":[\"47\",0.815,326],\"R\":85},{\"C\":[\"48\"],\"R\":125},{\"C\":[\"49\",0.805,322],\"R\":85},{\"C\":[\"50\",\"0.82625482625482627\",259,214],\"R\":69},{\"C\":[\"51\",\"0.86434108527131781\",258,223],\"R\":69},{\"C\":[\"168\",22,0.895,400,358],\"R\":65},{\"C\":[\"169\",0.825,330],\"R\":85},{\"C\":[\"170\",0.82,328],\"R\":85},{\"C\":[\"171\",0.825,330],\"R\":85},{\"C\":[\"172\",0.8275,331],\"R\":85},{\"C\":[\"173\",0.84,336],\"R\":85},{\"C\":[\"174\",0.8175,327],\"R\":85},{\"C\":[\"175\",0.82,328],\"R\":85},{\"C\":[\"176\",0.85,340],\"R\":85},{\"C\":[\"177\",\"0.86538461538461542\",364,315],\"R\":69},{\"C\":[\"178\",\"0.87878787878787878\",363,319],\"R\":69},{\"C\":[\"105\",23,0.8,400,320],\"R\":65},{\"C\":[\"106\",0.8425,337],\"R\":85},{\"C\":[\"107\",0.8375,335],\"R\":85},{\"C\":[\"108\"],\"R\":125},{\"C\":[\"109\",0.84,336],\"R\":85},{\"C\":[\"110\",0.865,346],\"R\":85},{\"C\":[\"111\",0.825,330],\"R\":85},{\"C\":[\"112\",0.8325,333],\"R\":85},{\"C\":[\"113\",0.8575,343],\"R\":85},{\"C\":[\"114\",0.84,336],\"R\":85},{\"C\":[\"115\",0.815,326],\"R\":85},{\"C\":[\"116\",0.8325,333],\"R\":85},{\"C\":[\"117\",0.815,326],\"R\":85},{\"C\":[\"118\",\"0.85530546623794212\",311,266],\"R\":69},{\"C\":[\"119\",\"0.80064308681672025\",249],\"R\":85},{\"C\":[15,24,0.825,400,330],\"R\":65},{\"C\":[16,0.8125,325],\"R\":85},{\"C\":[17,0.8675,347],\"R\":85},{\"C\":[18,0.8425,337],\"R\":85},{\"C\":[19,0.84,336],\"R\":85},{\"C\":[20,0.8375,335],\"R\":85},{\"C\":[30,0.82,328],\"R\":85},{\"C\":[31,\"0.87985865724381629\",283,249],\"R\":69},{\"C\":[32,\"0.82685512367491165\",234],\"R\":85},{\"C\":[\"139\",25,0.825,400,330],\"R\":65},{\"C\":[\"140\",0.875,350],\"R\":85},{\"C\":[\"141\",0.8625,345],\"R\":85},{\"C\":[\"142\",0.83,332],\"R\":85},{\"C\":[\"143\",0.81,324],\"R\":85},{\"C\":[\"144\",0.8225,329],\"R\":85},{\"C\":[\"145\",0.865,346],\"R\":85},{\"C\":[\"146\",0.8275,331],\"R\":85},{\"C\":[\"147\",0.855,342],\"R\":85},{\"C\":[\"148\",0.8275,331],\"R\":85},{\"C\":[\"149\"],\"R\":125},{\"C\":[\"150\",0.8425,337],\"R\":85},{\"C\":[\"151\",\"0.85022026431718056\",227,193],\"R\":69},{\"C\":[\"152\",\"0.84513274336283184\",226,191],\"R\":69},{\"C\":[5,81,26,0.885,400,354],\"R\":64},{\"C\":[82,0.875,350],\"R\":85},{\"C\":[83,0.86,344],\"R\":85},{\"C\":[84,0.82,328],\"R\":85},{\"C\":[85,0.8575,343],\"R\":85},{\"C\":[\"91\",0.835,334],\"R\":85},{\"C\":[\"92\",0.8625,345],\"R\":85},{\"C\":[\"93\",0.88,352],\"R\":85},{\"C\":[\"94\",0.8725,349],\"R\":85},{\"C\":[\"95\",0.8525,341],\"R\":85},{\"C\":[\"96\",\"0.83382789317507422\",337,281],\"R\":69},{\"C\":[\"97\",\"0.86904761904761907\",336,292],\"R\":69},{\"C\":[0,27,0.77,400,308],\"R\":65},{\"C\":[1,0.75,300],\"R\":85},{\"C\":[2,0.73,292],\"R\":85},{\"C\":[3,0.76,304],\"R\":85},{\"C\":[4,0.81,324],\"R\":85},{\"C\":[5,0.79,316],\"R\":85},{\"C\":[6,0.7575,303],\"R\":85},{\"C\":[7,0.74,296],\"R\":85},{\"C\":[8,0.7425,297],\"R\":85},{\"C\":[9,0.7925,317],\"R\":85},{\"C\":[10,0.685,274],\"R\":85},{\"C\":[11,0.725,290],\"R\":85},{\"C\":[12,0.7625,305],\"R\":85},{\"C\":[13,0.74,296],\"R\":85},{\"C\":[14,0.765,306],\"R\":85},{\"C\":[15,0.7975,319],\"R\":85},{\"C\":[16,0.805,322],\"R\":85},{\"C\":[17,0.7325,293],\"R\":85},{\"C\":[18,\"0.7766497461928934\",394,306],\"R\":69},{\"C\":[19,\"0.77862595419847325\",393],\"R\":101},{\"C\":[45,28,0.9175,400,367],\"R\":65},{\"C\":[21,0.8625,345],\"R\":85},{\"C\":[22,0.91,364],\"R\":85},{\"C\":[23,0.9025,361],\"R\":85},{\"C\":[24,0.8575,343],\"R\":85},{\"C\":[25],\"R\":125},{\"C\":[26,0.88,352],\"R\":85},{\"C\":[27,0.895,358],\"R\":85},{\"C\":[28,0.87,348],\"R\":85},{\"C\":[29,0.8775,351],\"R\":85},{\"C\":[\"47\",0.845,338],\"R\":85},{\"C\":[\"48\",0.8775,351],\"R\":85},{\"C\":[\"49\",0.905,362],\"R\":85},{\"C\":[\"50\",0.8725,349],\"R\":85},{\"C\":[\"51\",0.895,358],\"R\":85},{\"C\":[46],\"R\":125},{\"C\":[47,\"0.87142857142857144\",210,183],\"R\":69},{\"C\":[48,\"0.87619047619047619\",184],\"R\":85},{\"C\":[\"98\",29,0.64,400,256],\"R\":65},{\"C\":[\"99\",0.7075,283],\"R\":85},{\"C\":[\"100\",\"0.58951965065502188\",229,135],\"R\":69},{\"C\":[\"101\",\"0.67543859649122806\",228,154],\"R\":69},{\"C\":[58,30,0.9125,400,365],\"R\":65},{\"C\":[60,0.8925,357],\"R\":85},{\"C\":[61,0.855,342],\"R\":85},{\"C\":[62,0.8675,347],\"R\":85},{\"C\":[63,0.8625,345],\"R\":85},{\"C\":[64,\"0.91584158415841588\",202,185],\"R\":69},{\"C\":[65,\"0.8366336633663366\",169],\"R\":85},{\"C\":[49,31,0.8825,400,353],\"R\":65},{\"C\":[50,0.895,358],\"R\":85},{\"C\":[51,0.8725,349],\"R\":85},{\"C\":[52,0.88,352],\"R\":85},{\"C\":[53],\"R\":125},{\"C\":[54,0.8675,347],\"R\":85},{\"C\":[55,0.9,360],\"R\":85},{\"C\":[56,\"0.87123287671232874\",365,318],\"R\":69},{\"C\":[57,\"0.86538461538461542\",364,315],\"R\":69},{\"C\":[66,32,0.865,400,346],\"R\":65},{\"C\":[67,0.895,358],\"R\":85},{\"C\":[68,0.865,346],\"R\":85},{\"C\":[69,0.86,344],\"R\":85},{\"C\":[70,0.85,340],\"R\":85},{\"C\":[71,0.865,346],\"R\":85},{\"C\":[72,0.855,342],\"R\":85},{\"C\":[73,0.8775,351],\"R\":85},{\"C\":[74,0.86,344],\"R\":85},{\"C\":[75,0.8975,359],\"R\":85},{\"C\":[76,0.83,332],\"R\":85},{\"C\":[77,0.8425,337],\"R\":85},{\"C\":[78,0.8625,345],\"R\":85},{\"C\":[79,1.384,250,346],\"R\":69},{\"C\":[80,1.284,321],\"R\":85},{\"C\":[33,33,0.83,400,332],\"R\":65},{\"C\":[34,0.825,330],\"R\":85},{\"C\":[35,0.8075,323],\"R\":85},{\"C\":[36,0.8375,335],\"R\":85},{\"C\":[37,0.78,312],\"R\":85},{\"C\":[38,0.805,322],\"R\":85},{\"C\":[39,0.8525,341],\"R\":85},{\"C\":[40,0.8125,325],\"R\":85},{\"C\":[41,0.8425,337],\"R\":85},{\"C\":[42,0.88,352],\"R\":85},{\"C\":[43,\"0.82913165266106448\",357,296],\"R\":69},{\"C\":[44,\"0.82072829131652658\",293],\"R\":85},{\"C\":[20,34,0.84,400,336],\"R\":65},{\"C\":[30,0.8025,321],\"R\":85},{\"C\":[31,0.79375,320,254],\"R\":69},{\"C\":[32,\"0.8150470219435737\",319,260],\"R\":69},{\"C\":[6,20,35,0.86,400,344],\"R\":64},{\"C\":[30,0.905,362],\"R\":85},{\"C\":[31,0.895,358],\"R\":85},{\"C\":[32,0.8825,353],\"R\":85},{\"C\":[33,0.8725,349],\"R\":85},{\"C\":[34,0.885,354],\"R\":85},{\"C\":[35,0.9325,373],\"R\":85},{\"C\":[36,0.8925,357],\"R\":85},{\"C\":[37,\"0.87892376681614348\",223,196],\"R\":69},{\"C\":[38,\"0.91479820627802688\",204],\"R\":85},{\"C\":[15,36,0.85,400,340],\"R\":65},{\"C\":[16,0.8175,327],\"R\":85},{\"C\":[17,0.82,328],\"R\":85},{\"C\":[18,\"0.87305699481865284\",386,337],\"R\":69},{\"C\":[19,\"0.844559585492228\",326],\"R\":85},{\"C\":[0,37,0.8925,400,357],\"R\":65},{\"C\":[1,0.87,348],\"R\":85},{\"C\":[2,0.9075,363],\"R\":85},{\"C\":[3,0.8825,353],\"R\":85},{\"C\":[4,0.9,360],\"R\":85},{\"C\":[5,0.88,352],\"R\":85},{\"C\":[6,0.89,356],\"R\":85},{\"C\":[7,0.865,346],\"R\":85},{\"C\":[8,0.8725,349],\"R\":85},{\"C\":[9,0.9125,365],\"R\":85},{\"C\":[10,0.8475,339],\"R\":85},{\"C\":[11,0.88,352],\"R\":85},{\"C\":[12,0.8925,357],\"R\":85},{\"C\":[13,\"0.90204081632653066\",245,221],\"R\":69},{\"C\":[14,\"0.889795918367347\",218],\"R\":85},{\"C\":[7,0,38,0.8875,400,355],\"R\":64},{\"C\":[1,0.8375,335],\"R\":85},{\"C\":[2,0.915,366],\"R\":85},{\"C\":[3,0.8825,353],\"R\":85},{\"C\":[4,0.93,372],\"R\":85},{\"C\":[5,0.9025,361],\"R\":85},{\"C\":[6,0.92,368],\"R\":85},{\"C\":[7,0.91,364],\"R\":85},{\"C\":[8,0.9675,387],\"R\":85},{\"C\":[9,0.9025,361],\"R\":85},{\"C\":[10,0.9175,367],\"R\":85},{\"C\":[11],\"R\":125},{\"C\":[12,\"1.249122807017544\",285,356],\"R\":69},{\"C\":[13,\"0.83450704225352113\",284,237],\"R\":69},{\"C\":[34,39,0.88,400,352],\"R\":65},{\"C\":[35,0.8075,323],\"R\":85},{\"C\":[36,0.7825,313],\"R\":85},{\"C\":[37,0.6375,255],\"R\":85},{\"C\":[38,0.62,248],\"R\":85},{\"C\":[39,0.815,326],\"R\":85},{\"C\":[40,0.8275,331],\"R\":85},{\"C\":[41,0.8125,325],\"R\":85},{\"C\":[42,0.84,336],\"R\":85},{\"C\":[43,0.8325,333],\"R\":85},{\"C\":[44,0.885,354],\"R\":85},{\"C\":[45,\"1.0091463414634145\",328,331],\"R\":69},{\"C\":[21,\"1.0640243902439024\",349],\"R\":85},{\"C\":[22,40,0.8325,400,333],\"R\":65},{\"C\":[23,0.8075,323],\"R\":85},{\"C\":[24,0.5375,215],\"R\":85},{\"C\":[25,0.53,212],\"R\":85},{\"C\":[26,0.8925,357],\"R\":85},{\"C\":[27,0.88,352],\"R\":85},{\"C\":[28,0.8925,357],\"R\":85},{\"C\":[29,0.8975,359],\"R\":85},{\"C\":[\"47\",0.86,344],\"R\":85},{\"C\":[\"48\",0.8825,353],\"R\":85},{\"C\":[\"49\",0.9075,363],\"R\":85},{\"C\":[\"50\",\"1.3858267716535433\",254,352],\"R\":69},{\"C\":[\"51\",\"1.405511811023622\",357],\"R\":85},{\"C\":[\"112\",41,0.88,400,352],\"R\":65},{\"C\":[\"113\",0.885,354],\"R\":85},{\"C\":[\"114\",0.8825,353],\"R\":85},{\"C\":[\"115\",0.895,358],\"R\":85},{\"C\":[\"116\",0.8925,357],\"R\":85},{\"C\":[\"117\",0.87,348],\"R\":85},{\"C\":[\"118\",0.88,352],\"R\":85},{\"C\":[\"119\",0.9,360],\"R\":85},{\"C\":[\"120\",0.665,266],\"R\":85},{\"C\":[\"121\",0.6675,267],\"R\":85},{\"C\":[\"122\",\"1.0141242937853108\",354,359],\"R\":69},{\"C\":[\"123\",\"1.0197740112994351\",361],\"R\":85},{\"C\":[78,42,0.8575,400,343],\"R\":65},{\"C\":[79,0.4325,173],\"R\":85},{\"C\":[80,0.48,192],\"R\":85},{\"C\":[81,0.83,332],\"R\":85},{\"C\":[82,0.78,312],\"R\":85},{\"C\":[83,0.8,320],\"R\":85},{\"C\":[84,0.75,300],\"R\":85},{\"C\":[85,0.8025,321],\"R\":85},{\"C\":[\"91\",0.8825,353],\"R\":85},{\"C\":[\"92\",0.76,304],\"R\":85},{\"C\":[\"93\",0.69,276],\"R\":85},{\"C\":[\"94\",0.665,266],\"R\":85},{\"C\":[\"95\",0.8725,349],\"R\":85},{\"C\":[\"96\",\"1.1993355481727574\",301,361],\"R\":69},{\"C\":[\"97\",\"1.1627906976744187\",350],\"R\":85},{\"C\":[14,43,0.5925,400,237],\"R\":65},{\"C\":[15,0.86,344],\"R\":85},{\"C\":[16,0.8825,353],\"R\":85},{\"C\":[17,0.9025,361],\"R\":85},{\"C\":[18,0.8525,341],\"R\":85},{\"C\":[19,0.8675,347],\"R\":85},{\"C\":[20,0.8625,345],\"R\":85},{\"C\":[30,0.8925,357],\"R\":85},{\"C\":[31,0.8825,353],\"R\":85},{\"C\":[32,1.37890625,256],\"R\":101},{\"C\":[33,1.33203125,341],\"R\":85},{\"C\":[46,44,0.88,400,352],\"R\":65},{\"C\":[47,0.8825,353],\"R\":85},{\"C\":[48,0.8775,351],\"R\":85},{\"C\":[49,0.73,292],\"R\":85},{\"C\":[50,0.7275,291],\"R\":85},{\"C\":[51,0.8425,337],\"R\":85},{\"C\":[52,0.9025,361],\"R\":85},{\"C\":[53,0.855,342],\"R\":85},{\"C\":[54,0.8675,347],\"R\":85},{\"C\":[55,0.8275,331],\"R\":85},{\"C\":[56,0.8825,353],\"R\":85},{\"C\":[57,\"1.5592417061611374\",211,329],\"R\":69},{\"C\":[58,\"1.5809523809523809\",210,332],\"R\":69},{\"C\":[\"98\",45,0.8575,400,343],\"R\":65},{\"C\":[\"99\",0.8325,333],\"R\":85},{\"C\":[\"100\",0.87,348],\"R\":85},{\"C\":[\"101\",0.8775,351],\"R\":85},{\"C\":[\"102\",0.9025,361],\"R\":85}]}],\"IC\":false,\"RT\":[[\"'Angol'\",\"'Escuela Villa Huequen'\",\"102L\",\"'102'\"]],\"ValueDicts\":{\"D0\":[\"Algarrobo\",\"Alhue\",\"Alto Biobio\",\"Alto del Carmen\",\"Alto Hospicio\",\"Ancud\",\"Andacollo\",\"Angol\"],\"D1\":[\"1\",\"2\",\"3\",\"4\",\"5\",\"6\",\"7\",\"8\",\"9\",\"10\",\"11\",\"12\",\"13\",\"14\",\"15\",\"16\",\"17\",\"18\",\"19\",\"20\",\"21\",\"38\",\"39\",\"40\",\"41\",\"42\",\"43\",\"44\",\"45\",\"46\",\"22\",\"23\",\"24\",\"25\",\"26\",\"27\",\"28\",\"29\",\"30\",\"31\",\"32\",\"33\",\"34\",\"35\",\"36\",\"37\",\"52\",\"53\",\"54\",\"55\",\"56\",\"57\",\"58\",\"59\",\"60\",\"61\",\"62\",\"63\",\"64\",\"179\",\"65\",\"66\",\"67\",\"68\",\"69\",\"70\",\"71\",\"72\",\"73\",\"74\",\"75\",\"76\",\"77\",\"78\",\"79\",\"80\",\"81\",\"82\",\"83\",\"84\",\"85\",\"86\",\"87\",\"88\",\"89\",\"90\",\"153\",\"154\",\"155\",\"156\",\"157\",\"158\",\"159\",\"160\",\"161\",\"162\",\"163\",\"164\",\"165\",\"166\"],\"D2\":[\"Colegio Carlos Alessandri Altamirano\",\"Colegio Teresa de Los Andes-Algarrobo\",\"Escuela Basica Rural El Yeco\",\"Liceo Tecnico Carlos Alessandri Altamirano L1\",\"Liceo Tecnico Carlos Alessandri Altamirano L2\",\"Liceo Municipal Sara Troncoso Troncoso\",\"Escuela de Concentracion Fronteriza Ralco Alto Biobio\",\"Escuela Particular Cauñicu\",\"Escuela Ralco Lepoy\",\"Educador Arturo Alvear Ramos\",\"Escuela Fronteriza\",\"Escuela Ricardo Campillay Contreras\",\"Anexo de Colegio San Antonio de Matilla\",\"C.P. Alto Hospicio\",\"Colegio Catolico Nazaret\",\"Colegio Marista Hermano Fernando\",\"Colegio Metodista William Taylor\",\"Colegio Rupanic School\",\"Colegio Sagrado Corazon de Jesus\",\"Colegio Salesiano Santo Domingo Savio\",\"Colegio San Antonio de Matilla\",\"Colegio Simon Bolivar\",\"Liceo Academia Nacional\",\"Liceo Bicentenario Colegio Nirvana\",\"Liceo Los Condores\",\"Liceo Su Santidad Juan Pablo Segundo\",\"C.E.I.A. Salomon Fuentes Martinez y Gimnasio (Ex Esc. Fatima)\",\"Escuela Anexa\",\"Escuela Pudeto\",\"Escuela Rural El Palomar\",\"Escuela Rural Sol del Pacifico\",\"Escuela Rural Villa Chacao\",\"Escuela Yerbas Buenas y Gimnasio\",\"Liceo Bicentenario de Ancud\",\"Liceo Polivalente de Ancud y Gimnasio (Ex Domingo Espiñeira Riesco)\",\"Casa del Encuentro Ciudadano y Gimnasio\",\"Escuela Luis Cruz Martinez\",\"Liceo Pedro Regalado Videla Ordenes\",\"Colegio Basico Aragon\",\"Colegio Diego Duble Urrutia\",\"Colegio Hermanos Carrera\",\"Colegio Maria Sylvester Rasch\",\"Colegio San Jose\",\"Escuela Basica Nahuelbuta\",\"Escuela Jose Elias Bolivar "
+}
