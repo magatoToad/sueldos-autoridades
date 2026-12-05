@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05T02:39:31+00:00",
+ "generado": "2026-12-05T02:45:39+00:00",
  "fuente": "https://opendata.portaltransparencia.cl/dataset/transparencia-activa-publicada-en-el-portal",
  "total_comunas": 345,
  "alcaldes": [
@@ -16,7 +16,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(33)",
    "total_bruto": 7037909,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU166",
@@ -36,7 +35,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(42)",
    "bonos": 3143251,
    "viaticos": 35767,
    "extras": 3143251,
@@ -59,7 +57,6 @@
     9
    ],
    "grado": "4",
-   "asignaciones_txt": "(138)(07)(85)(51)(76)(75)(44)",
    "viaticos": 625915,
    "total_bruto": 8405184,
    "revisar": false,
@@ -80,7 +77,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(85)(66)(42)(37)(07)",
    "viaticos": 214599,
    "total_bruto": 7932517,
    "revisar": false,
@@ -101,7 +97,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(64)(37)(78)(76)(75)(66)(44)(07)(131)",
    "total_bruto": 7932517,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU314",
@@ -121,7 +116,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(78)(76)(75)(66)(37)(132)(131)",
    "bonos": 2766397,
    "extras": 2766397,
    "total_bruto": 9836158,
@@ -143,7 +137,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(121)(150)(151)(149)(66)(44)(33)(37)(153)(78)(76)(75)(264)(131)",
    "viaticos": 625918,
    "total_bruto": 11582197,
    "revisar": false,
@@ -182,7 +175,6 @@
     10
    ],
    "grado": "6",
-   "asignaciones_txt": "(149)(129)(150)(37)(78)(294)(293)(51)(44)(07)(33)(102)",
    "total_bruto": 8536786,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU244",
@@ -202,7 +194,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(85)(76)(75)(66)(42)(37)(33)",
    "bonos": 2770176,
    "viaticos": 518620,
    "extras": 2770176,
@@ -225,7 +216,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(151)(150)(149)(32)(79)(82)(37)(78)(76)(75)(66)(44)(07)",
    "bonos": 5035817,
    "viaticos": 365405,
    "extras": 5035817,
@@ -248,7 +238,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(151)(150)(149)(132)(131)(129)(76)(75)(37)(07)",
    "bonos": 2770176,
    "viaticos": 429198,
    "extras": 2770176,
@@ -271,7 +260,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(82)(78)(76)(75)(51)(37)(33)(07)",
    "bonos": 2028467,
    "viaticos": 982850,
    "extras": 2028467,
@@ -294,7 +282,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(150)(149)(132)(131)(129)(76)(75)(66)(37)(07)",
    "bonos": 681928,
    "extras": 681928,
    "total_bruto": 9654301,
@@ -316,7 +303,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(131)(37)(33)(35)",
    "total_bruto": 9737422,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU108",
@@ -336,7 +322,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(85)(80)(78)(76)(75)(66)(42)(37)(33)",
    "adicional": 2770176,
    "extras": 2770176,
    "total_bruto": 9855863,
@@ -377,7 +362,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(37)(33)(32)(31)",
    "bonos": 2045946,
    "viaticos": 71534,
    "extras": 2045946,
@@ -400,7 +384,6 @@
     10
    ],
    "grado": "6",
-   "asignaciones_txt": "(06)(02)",
    "viaticos": 441777,
    "total_bruto": 9579137,
    "revisar": false,
@@ -421,7 +404,6 @@
     10
    ],
    "grado": "6",
-   "asignaciones_txt": "(350)(242)(166)(82)(79)(78)(76)(75)(66)",
    "bonos": 2078076,
    "viaticos": 1315986,
    "extras": 2078076,
@@ -444,7 +426,6 @@
     10
    ],
    "grado": "6",
-   "asignaciones_txt": "(153)(151)(150)(149)(132)(131)(85)(84)(82)(76)(75)(51)(37)(33)(11)(10)(03)",
    "total_bruto": 9807354,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU050",
@@ -464,7 +445,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(42)(37)(35)",
    "bonos": 3143253,
    "extras": 3143253,
    "total_bruto": 11877615,
@@ -486,7 +466,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(150)",
    "viaticos": 115149,
    "total_bruto": 10087193,
    "revisar": false,
@@ -507,7 +486,6 @@
     10
    ],
    "grado": "6",
-   "asignaciones_txt": "(131)(264)(44)(51)(75)(76)(78)(37)(82)(71)(166)",
    "viaticos": 131600,
    "total_bruto": 7116847,
    "revisar": false,
@@ -528,7 +506,6 @@
     10
    ],
    "grado": "6",
-   "asignaciones_txt": "(82)(78)(76)(75)(66)(44)(37)(07)",
    "viaticos": 843585,
    "total_bruto": 7210087,
    "revisar": false,
@@ -547,7 +524,6 @@
     10
    ],
    "grado": "6",
-   "asignaciones_txt": "(150)(149)(132)(131)(121)(82)(76)(75)(66)(37)(07)",
    "bonos": 1784898,
    "viaticos": 608647,
    "extras": 1784898,
@@ -570,7 +546,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(151)(150)(149)(42)(153)(132)(131)(82)(78)(76)(75)(66)(39)(38)(37)(33)(07)",
    "viaticos": 572266,
    "total_bruto": 10891055,
    "revisar": false,
@@ -591,7 +566,6 @@
     9
    ],
    "grado": "6",
-   "asignaciones_txt": "(23)(132)(131)(37)(66)(76)(75)(78)(07)",
    "viaticos": 475228,
    "total_bruto": 6296897,
    "revisar": false,
@@ -612,7 +586,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(43)(33)(37)(66)",
    "total_bruto": 6934427,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU010",
@@ -632,7 +605,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(150)(31)(75)(76)(35)(66)(37)(132)(07)(33)(131)",
    "bonos": 1826694,
    "viaticos": 214602,
    "extras": 1826694,
@@ -655,7 +627,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(49)(149)(150)(139)(121)",
    "bonos": 3143253,
    "viaticos": 196717,
    "extras": 3143253,
@@ -678,7 +649,6 @@
     10
    ],
    "grado": "3",
-   "asignaciones_txt": "(01)",
    "total_bruto": 11263352,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU040",
@@ -698,7 +668,6 @@
     9
    ],
    "grado": "1",
-   "asignaciones_txt": "(01)",
    "total_bruto": 9369654,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU061",
@@ -718,7 +687,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(33)(37)(131)",
    "adicional": 67524,
    "extras": 67524,
    "total_bruto": 7878146,
@@ -740,7 +708,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(37)(31)(01)",
    "bonos": 655186,
    "extras": 655186,
    "total_bruto": 10030064,
@@ -761,7 +728,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(151)(149)(35)(33)",
    "bonos": 2770176,
    "extras": 2770176,
    "total_bruto": 12531909,
@@ -783,7 +749,6 @@
     10
    ],
    "grado": "3",
-   "asignaciones_txt": "(131)(42)(37)(35)(33)",
    "bonos": 3261645,
    "extras": 3261645,
    "total_bruto": 14527418,
@@ -805,7 +770,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(35)(66)(36)(33)(37)",
    "total_bruto": 10284567,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU106",
@@ -825,7 +789,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(42)(150)(35)(43)(37)(07)",
    "bonos": 3143253,
    "viaticos": 286136,
    "extras": 3143253,
@@ -848,7 +811,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(42)(75)(76)(66)(37)(07)(78)",
    "total_bruto": 9696603,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU137",
@@ -868,7 +830,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(42)(42)(42)(35)(07)(37)(33)(05)(51)(44)",
    "bonos": 2770176,
    "extras": 2770176,
    "total_bruto": 12547968,
@@ -890,7 +851,6 @@
     10
    ],
    "grado": "2",
-   "asignaciones_txt": "(43)",
    "bonos": 3252657,
    "extras": 3252657,
    "total_bruto": 15107392,
@@ -912,7 +872,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(220)(253)(267)(153)(132)(131)(82)(78)(76)(66)(37)(07)",
    "bonos": 3143253,
    "extras": 3143253,
    "total_bruto": 13957367,
@@ -934,7 +893,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(32)(31)(02)(35)(37)(33)(07)",
    "bonos": 3143253,
    "extras": 3143253,
    "total_bruto": 13957367,
@@ -955,7 +913,6 @@
     10
    ],
    "grado": "6 E.M.R.",
-   "asignaciones_txt": "(42)(226)(37)(186)(76)(75)(07)(121)(132)(131)",
    "viaticos": 230298,
    "total_bruto": 9176026,
    "revisar": false,
@@ -976,7 +933,6 @@
     10
    ],
    "grado": "6",
-   "asignaciones_txt": "(01)",
    "bonos": 1816488,
    "extras": 1816488,
    "total_bruto": 10032078,
@@ -997,7 +953,6 @@
     10
    ],
    "grado": "3",
-   "asignaciones_txt": "(150)(35)(151)(149)(75)(76)(66)(37)(132)(07)",
    "bonos": 3261633,
    "extras": 3261633,
    "total_bruto": 14491574,
@@ -1037,7 +992,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(217)(75)(294)(66)(37)(132)(07)(131)",
    "viaticos": 250369,
    "total_bruto": 9875870,
    "revisar": false,
@@ -1057,7 +1011,6 @@
     10
    ],
    "grado": "2",
-   "asignaciones_txt": "(149)(151)(150)",
    "bonos": 3372863,
    "extras": 3372863,
    "total_bruto": 15746794,
@@ -1079,7 +1032,6 @@
     10
    ],
    "grado": "6",
-   "asignaciones_txt": "(131)(129)(82)(78)(76)(42)(37)(33)",
    "total_bruto": 8605245,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU321",
@@ -1098,7 +1050,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(01)",
    "bonos": 2342031,
    "extras": 2342031,
    "total_bruto": 12413656,
@@ -1120,7 +1071,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(42)(242)(33)(75)(76)(66)(37)(44)(07)(131)",
    "bonos": 3143253,
    "viaticos": 375552,
    "extras": 3143253,
@@ -1143,7 +1093,6 @@
     10
    ],
    "grado": "6",
-   "asignaciones_txt": "(35)(79)(82)(37)(78)(76)(75)(51)(44)(07)(131)",
    "total_bruto": 5761314,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU343",
@@ -1163,7 +1112,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(42)(37)",
    "bonos": 2770178,
    "viaticos": 178835,
    "extras": 2770178,
@@ -1205,7 +1153,6 @@
     10
    ],
    "grado": "6",
-   "asignaciones_txt": "(121)(82)(76)(75)(66)(37)(33)(07)",
    "adicional": 1860435,
    "extras": 1860435,
    "total_bruto": 7913754,
@@ -1227,7 +1174,6 @@
     10
    ],
    "grado": "2",
-   "asignaciones_txt": "(33)(138)(76)(75)(51)(132)(07)",
    "adicional": 3254115,
    "viaticos": 429198,
    "extras": 3254115,
@@ -1250,7 +1196,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(149)(75)(37)(33)(131)(153)",
    "bonos": 1893687,
    "viaticos": 643800,
    "extras": 1893687,
@@ -1272,7 +1217,6 @@
     10
    ],
    "grado": "6",
-   "asignaciones_txt": "(132)(131)(85)(82)(76)(75)(51)(37)(07)",
    "adicional": 2416719,
    "viaticos": 329000,
    "extras": 2416719,
@@ -1332,7 +1276,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(155)(35)(33)",
    "bonos": 1033284,
    "viaticos": 35767,
    "extras": 1033284,
@@ -1355,7 +1298,6 @@
     10
    ],
    "grado": "3",
-   "asignaciones_txt": "(37)(151)(149)(150)(35)",
    "bonos": 1287692,
    "viaticos": 339782,
    "extras": 1287692,
@@ -1378,7 +1320,6 @@
     10
    ],
    "grado": "6",
-   "asignaciones_txt": "(76)(75)(51)(44)(42)(37)(35)(33)(07)",
    "bonos": 1204367,
    "viaticos": 131600,
    "extras": 1204367,
@@ -1401,7 +1342,6 @@
     10
    ],
    "grado": "6",
-   "asignaciones_txt": "(149)",
    "bonos": 2336622,
    "extras": 2336622,
    "total_bruto": 10525933,
@@ -1423,7 +1363,6 @@
     10
    ],
    "grado": "06",
-   "asignaciones_txt": "(324)(33)(37)(78)(76)(75)(66)(44)(07)(131)",
    "total_bruto": 8500084,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU272",
@@ -1442,7 +1381,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(121)",
    "bonos": 2770176,
    "extras": 2770176,
    "total_bruto": 9585121,
@@ -1464,7 +1402,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(151)(150)(149)(132)(76)(75)(66)(37)(35)(07)",
    "bonos": 1195837,
    "viaticos": 35767,
    "extras": 1195837,
@@ -1487,7 +1424,6 @@
     10
    ],
    "grado": "3",
-   "asignaciones_txt": "(37)(35)(33)",
    "adicional": 3262353,
    "viaticos": 178835,
    "extras": 3262353,
@@ -1510,7 +1446,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(78)(76)(75)(66)(42)(37)(35)(07)",
    "bonos": 3143253,
    "extras": 3143253,
    "total_bruto": 13923606,
@@ -1532,7 +1467,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(132)(131)(76)(75)(51)(42)(37)(35)(07)",
    "viaticos": 125183,
    "total_bruto": 7003832,
    "revisar": false,
@@ -1553,7 +1487,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(129)(37)(76)(75)(51)(44)(07)(131)",
    "viaticos": 35767,
    "total_bruto": 10813763,
    "revisar": false,
@@ -1574,7 +1507,6 @@
     10
    ],
    "grado": "6",
-   "asignaciones_txt": "(150)(149)(132)(131)(82)(76)(75)(66)(37)(07)",
    "bonos": 1784898,
    "viaticos": 98700,
    "extras": 1784898,
@@ -1597,7 +1529,6 @@
     3
    ],
    "grado": "6",
-   "asignaciones_txt": "(01)",
    "total_bruto": 6021598,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU076",
@@ -1617,7 +1548,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(324)(150)(131)(76)(75)(42)(37)(35)",
    "bonos": 2770176,
    "extras": 2770176,
    "total_bruto": 9585121,
@@ -1639,7 +1569,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(150)(35)(155)(149)(37)(76)(75)",
    "bonos": 3143253,
    "extras": 3143253,
    "total_bruto": 13923604,
@@ -1661,7 +1590,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(149)(150)",
    "total_bruto": 9617018,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU097",
@@ -1681,7 +1609,6 @@
     10
    ],
    "grado": "6",
-   "asignaciones_txt": "(42)(32)(35)(132)(76)(75)(51)(37)(33)(07)",
    "bonos": 2416719,
    "viaticos": 11357,
    "extras": 2416719,
@@ -1704,7 +1631,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(31)(131)(78)(76)(75)(66)(44)(37)(33)(07)",
    "bonos": 1047751,
    "viaticos": 125183,
    "extras": 1047751,
@@ -1727,7 +1653,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(33)(31)",
    "viaticos": 536499,
    "total_bruto": 10887475,
    "revisar": false,
@@ -1748,7 +1673,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(03)(72)(82)(81)(80)(79)(33)(37)(35)",
    "viaticos": 268251,
    "total_bruto": 9306819,
    "revisar": false,
@@ -1769,7 +1693,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(132)(131)(78)(79)(75)(37)",
    "bonos": 2770176,
    "extras": 2770176,
    "total_bruto": 9585121,
@@ -1791,7 +1714,6 @@
     10
    ],
    "grado": "6",
-   "asignaciones_txt": "(132)(131)(121)(78)(77)(76)(75)(37)(33)(07)",
    "bonos": 2862363,
    "extras": 2862363,
    "total_bruto": 11808091,
@@ -1813,7 +1735,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(42)(76)(75)(51)(37)(33)(44)(131)(07)",
    "adicional": 3144658,
    "extras": 3144658,
    "total_bruto": 11051853,
@@ -1835,7 +1756,6 @@
     10
    ],
    "grado": "3",
-   "asignaciones_txt": "(151)(150)(149)(37)",
    "bonos": 2408919,
    "extras": 2408919,
    "total_bruto": 13645432,
@@ -1857,7 +1777,6 @@
     9
    ],
    "grado": "4",
-   "asignaciones_txt": "(102)(78)(76)(75)(44)(37)(33)(13)(12)",
    "bonos": 3143253,
    "extras": 3143253,
    "total_bruto": 10636864,
@@ -1879,7 +1798,6 @@
     10
    ],
    "grado": "6",
-   "asignaciones_txt": "(324)(132)(131)(78)(77)(76)(75)(66)(37)(33)(32)(07)",
    "bonos": 2416719,
    "extras": 2416719,
    "total_bruto": 10916804,
@@ -1901,7 +1819,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(76)(75)(44)(42)(35)",
    "bonos": 3143253,
    "viaticos": 304015,
    "extras": 3143253,
@@ -1924,7 +1841,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(151)(150)(149)(121)(37)(78)(76)(75)(66)(44)(07)(131)",
    "bonos": 2770176,
    "viaticos": 71534,
    "extras": 2770176,
@@ -1947,7 +1863,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(85)(32)(31)",
    "total_bruto": 9260451,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU277",
@@ -1967,7 +1882,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(01)",
    "total_bruto": 10388107,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU317",
@@ -1986,7 +1900,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(151)(150)(149)(131)(76)(75)(55)(51)(44)(37)(07)",
    "bonos": 2770176,
    "viaticos": 35767,
    "extras": 2770176,
@@ -2009,7 +1922,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(131)(37)(75)(76)(78)(132)",
    "bonos": 2770176,
    "extras": 2770176,
    "total_bruto": 12355297,
@@ -2031,7 +1943,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(150)(33)(151)(149)",
    "bonos": 3143253,
    "viaticos": 71534,
    "extras": 3143253,
@@ -2053,7 +1964,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(151)(149)(37)(35)(82)(07)(76)(75)(51)(132)(131)",
    "total_bruto": 9839940,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU336",
@@ -2072,7 +1982,6 @@
     10
    ],
    "grado": "3",
-   "asignaciones_txt": "(151)(150)(149)(132)(131)(82)(75)(66)(37)(07)",
    "bonos": 3261633,
    "extras": 3261633,
    "total_bruto": 14184175,
@@ -2094,7 +2003,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(42)(132)(131)(76)(75)(66)(37)(35)(07)",
    "bonos": 2713824,
    "extras": 2713824,
    "total_bruto": 13360164,
@@ -2116,7 +2024,6 @@
     6
    ],
    "grado": "4",
-   "asignaciones_txt": "(84)(64)",
    "adicional": 432735,
    "extras": 432735,
    "total_bruto": 8834725,
@@ -2138,7 +2045,6 @@
     9
    ],
    "grado": "6",
-   "asignaciones_txt": "(82)(76)(75)(66)(44)(37)(35)(33)(07)",
    "total_bruto": 6872072,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU036",
@@ -2158,7 +2064,6 @@
     10
    ],
    "grado": "6",
-   "asignaciones_txt": "(42)(37)(33)(121)",
    "total_bruto": 8695383,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU049",
@@ -2178,7 +2083,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(01)",
    "bonos": 2731932,
    "viaticos": 429201,
    "extras": 2731932,
@@ -2201,7 +2105,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(85)",
    "bonos": 2770176,
    "extras": 2770176,
    "total_bruto": 12667413,
@@ -2223,7 +2126,6 @@
     10
    ],
    "grado": "6",
-   "asignaciones_txt": "(42)(76)(75)(66)(37)(33)(07)(132)(131)",
    "bonos": 2416716,
    "extras": 2416716,
    "total_bruto": 10950211,
@@ -2244,7 +2146,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(132)(131)(78)(77)(76)(37)",
    "bonos": 214098,
    "viaticos": 247499,
    "extras": 214098,
@@ -2267,7 +2168,6 @@
     10
    ],
    "grado": "6",
-   "asignaciones_txt": "(23)(84)(64)(37)(33)",
    "total_bruto": 8641947,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU095",
@@ -2287,7 +2187,6 @@
     10
    ],
    "grado": "6",
-   "asignaciones_txt": "(82)(150)(149)(49)(33)",
    "bonos": 2416719,
    "extras": 2416719,
    "total_bruto": 11705510,
@@ -2308,7 +2207,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(55)(54)(54)(129)(75)(76)(51)(37)(07)(33)(102)",
    "total_bruto": 8191772,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU142",
@@ -2328,7 +2226,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(132)(131)(82)(76)(51)(37)",
    "adicional": 2321487,
    "extras": 2321487,
    "total_bruto": 10017669,
@@ -2350,7 +2247,6 @@
     10
    ],
    "grado": "6",
-   "asignaciones_txt": "(151)(150)(149)(132)(129)(75)(76)(66)(54)(37)(33)(07)",
    "bonos": 1784898,
    "extras": 1784898,
    "total_bruto": 9346133,
@@ -2372,7 +2268,6 @@
     10
    ],
    "grado": "2",
-   "asignaciones_txt": "(149)(82)(78)(75)(66)(37)(35)",
    "bonos": 3616149,
    "extras": 3616149,
    "total_bruto": 15567647,
@@ -2394,7 +2289,6 @@
     10
    ],
    "grado": "6",
-   "asignaciones_txt": "(03)",
    "total_bruto": 8690381,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU198",
@@ -2414,7 +2308,6 @@
     10
    ],
    "grado": "2",
-   "asignaciones_txt": "(151)(150)(149)(132)(131)(121)(82)(76)(75)(66)(37)(07)",
    "bonos": 3254122,
    "viaticos": 625915,
    "extras": 3254122,
@@ -2437,7 +2330,6 @@
     10
    ],
    "grado": "6",
-   "asignaciones_txt": "(02)(08)(37)",
    "bonos": 1784898,
    "viaticos": 32900,
    "extras": 1784898,
@@ -2460,7 +2352,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(132)(131)(82)(76)(75)(51)(37)(33)(07)",
    "bonos": 2321487,
    "extras": 2321487,
    "total_bruto": 12372919,
@@ -2482,7 +2373,6 @@
     9
    ],
    "grado": "6",
-   "asignaciones_txt": "(82)(37)(33)",
    "bonos": 704695,
    "viaticos": 493496,
    "extras": 704695,
@@ -2505,7 +2395,6 @@
     10
    ],
    "grado": "6",
-   "asignaciones_txt": "(82)(79)",
    "bonos": 2416719,
    "viaticos": 197398,
    "extras": 2416719,
@@ -2528,7 +2417,6 @@
     10
    ],
    "grado": "6",
-   "asignaciones_txt": "(40)(33)(03)",
    "viaticos": 65800,
    "total_bruto": 8530130,
    "revisar": false,
@@ -2549,7 +2437,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(85)(82)(76)(75)(66)(42)(37)(33)",
    "total_bruto": 9911604,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU246",
@@ -2569,7 +2456,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(42)(37)(35)(33)",
    "bonos": 3143253,
    "extras": 3143253,
    "total_bruto": 13904475,
@@ -2591,7 +2477,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(150)(02)(78)(75)(76)(66)(37)(132)(07)(34)(33)(131)",
    "total_bruto": 9173007,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU248",
@@ -2611,7 +2496,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(151)(150)(149)(132)(131)(82)(76)(75)(66)(37)(33)(07)",
    "adicional": 2770176,
    "extras": 2770176,
    "total_bruto": 10214198,
@@ -2633,7 +2517,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(92)(35)(33)",
    "total_bruto": 8926154,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU274",
@@ -2653,7 +2536,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(42)(131)(121)(76)(75)(51)(44)(37)(07)",
    "adicional": 3143253,
    "extras": 3143253,
    "total_bruto": 14041772,
@@ -2675,7 +2557,6 @@
     10
    ],
    "grado": "6",
-   "asignaciones_txt": "(129)(75)(76)(66)(37)(132)(07)(131)",
    "bonos": 1605345,
    "viaticos": 131600,
    "extras": 1605345,
@@ -2698,7 +2579,6 @@
     10
    ],
    "grado": "4º",
-   "asignaciones_txt": "(151)(149)(129)",
    "bonos": 2321487,
    "viaticos": 125183,
    "extras": 2321487,
@@ -2721,7 +2601,6 @@
     10
    ],
    "grado": "6",
-   "asignaciones_txt": "(42)(129)(78)(76)(75)(37)",
    "bonos": 1831574,
    "extras": 1831574,
    "total_bruto": 7884895,
@@ -2743,7 +2622,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(129)(151)(150)(149)",
    "total_bruto": 10780352,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU127",
@@ -2763,7 +2641,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(151)(150)(149)(32)(23)(132)(78)(76)(75)(66)(32)(07)(01)(131)(132)(33)(37)(82)",
    "adicional": 2750214,
    "extras": 2750214,
    "total_bruto": 9511385,
@@ -2785,7 +2662,6 @@
     9
    ],
    "grado": "6",
-   "asignaciones_txt": "(150)(151)(35)(33)",
    "total_bruto": 7910495,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU133",
@@ -2805,7 +2681,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(37)(07)",
    "bonos": 2744703,
    "extras": 2744703,
    "total_bruto": 12274600,
@@ -2827,7 +2702,6 @@
     9
    ],
    "grado": "5",
-   "asignaciones_txt": "(33)(31)(02)",
    "bonos": 916518,
    "viaticos": 71534,
    "extras": 916518,
@@ -2850,7 +2724,6 @@
     10
    ],
    "grado": "6",
-   "asignaciones_txt": "(153)(37)",
    "bonos": 794451,
    "viaticos": 16450,
    "extras": 794451,
@@ -2872,7 +2745,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(27)",
    "total_bruto": 9618531,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU196",
@@ -2911,7 +2783,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(150)(02)",
    "bonos": 2387566,
    "extras": 2387566,
    "total_bruto": 12379563,
@@ -2933,7 +2804,6 @@
     9
    ],
    "grado": "6",
-   "asignaciones_txt": "(64)(82)(37)(132)(07)",
    "bonos": 605511,
    "viaticos": 197398,
    "extras": 605511,
@@ -2956,7 +2826,6 @@
     10
    ],
    "grado": "6",
-   "asignaciones_txt": "(64)(84)(129)(132)(37)(33)(121)(78)(76)(75)(66)(07)(131)",
    "total_bruto": 9341371,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU130",
@@ -2976,7 +2845,6 @@
     10
    ],
    "grado": "6",
-   "asignaciones_txt": "(51)(37)(31)(07)",
    "total_bruto": 9236210,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU225",
@@ -2996,7 +2864,6 @@
     9
    ],
    "grado": "5",
-   "asignaciones_txt": "(64)(121)(82)(76)(75)(37)(131)(07)",
    "bonos": 613989,
    "viaticos": 320915,
    "extras": 613989,
@@ -3019,7 +2886,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(151)(150)(149)(32)(82)(37)(78)(76)(75)(51)(132)(131)(07)",
    "bonos": 1047750,
    "extras": 1047750,
    "total_bruto": 9512018,
@@ -3041,7 +2907,6 @@
     10
    ],
    "grado": "3",
-   "asignaciones_txt": "(151)(150)(149)(85)",
    "bonos": 1087211,
    "viaticos": 429198,
    "extras": 1087211,
@@ -3064,7 +2929,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(132)(131)(121)(76)(75)(51)(37)(33)(32)(31)(07)",
    "viaticos": 125183,
    "total_bruto": 10373458,
    "revisar": false,
@@ -3084,7 +2948,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(151)(150)(149)(85)(79)(82)(37)(78)(76)(75)(66)(132)(07)(131)",
    "bonos": 2770176,
    "extras": 2770176,
    "total_bruto": 13263079,
@@ -3106,7 +2969,6 @@
     9
    ],
    "grado": "5",
-   "asignaciones_txt": "(35)(82)(37)(76)(75)(66)(132)(07)(131)",
    "total_bruto": 8110213,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU320",
@@ -3125,7 +2987,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(151)(149)(131)(85)(82)(76)(75)(51)(44)(42)(37)(33)(07)",
    "total_bruto": 10397350,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU325",
@@ -3145,7 +3006,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(151)(150)(149)(132)(131)(76)(75)(66)(35)(07)",
    "bonos": 3143253,
    "extras": 3143253,
    "total_bruto": 10721269,
@@ -3167,7 +3027,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(294)(293)(240)(138)(129)(101)(79)(51)(07)",
    "bonos": 3143253,
    "viaticos": 107301,
    "extras": 3143253,
@@ -3190,7 +3049,6 @@
     10
    ],
    "grado": "6",
-   "asignaciones_txt": "(42)(33)",
    "viaticos": 32899,
    "total_bruto": 8342343,
    "revisar": false,
@@ -3211,7 +3069,6 @@
     10
    ],
    "grado": "3",
-   "asignaciones_txt": "(150)(150)(150)(151)(151)(151)(149)(149)(149)(121)(07)(76)(66)(75)(132)(131)",
    "viaticos": 143068,
    "total_bruto": 11122504,
    "revisar": false,
@@ -3232,7 +3089,6 @@
     10
    ],
    "grado": "3",
-   "asignaciones_txt": "(42)",
    "bonos": 3261633,
    "viaticos": 71534,
    "extras": 3261633,
@@ -3255,7 +3111,6 @@
     10
    ],
    "grado": "6",
-   "asignaciones_txt": "(266)(151)(150)(149)(132)(76)(75)(66)(37)",
    "bonos": 2043282,
    "extras": 2043282,
    "total_bruto": 8089090,
@@ -3277,7 +3132,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(07)(76)(75)(44)(131)",
    "bonos": 426581,
    "extras": 426581,
    "total_bruto": 7074303,
@@ -3299,7 +3153,6 @@
     10
    ],
    "grado": "3",
-   "asignaciones_txt": "(02)(35)",
    "bonos": 3261636,
    "extras": 3261636,
    "total_bruto": 14312646,
@@ -3321,7 +3174,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(42)",
    "adicional": 2193571,
    "bonos": 2770176,
    "extras": 4963747,
@@ -3344,7 +3196,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(264)(151)(150)(149)(132)(131)(76)(75)(66)(35)",
    "total_bruto": 10467740,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU169",
@@ -3364,7 +3215,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(264)(149)(131)(76)(75)(66)(02)",
    "bonos": 3092880,
    "extras": 3092880,
    "total_bruto": 11660514,
@@ -3386,7 +3236,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(151)(150)(149)(132)(131)(76)(75)(66)(34)(07)",
    "adicional": 3143253,
    "extras": 3143253,
    "total_bruto": 14363026,
@@ -3426,7 +3275,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(132)(131)(129)(79)(75)(66)(42)(37)(07)",
    "bonos": 1030961,
    "viaticos": 107301,
    "extras": 1030961,
@@ -3449,7 +3297,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(01)",
    "total_bruto": 6679574,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU209",
@@ -3469,7 +3316,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(151)(150)(149)(132)(131)(76)(75)(66)(35)(33)",
    "viaticos": 107301,
    "total_bruto": 9417900,
    "revisar": false,
@@ -3490,7 +3336,6 @@
     10
    ],
    "grado": "E06",
-   "asignaciones_txt": "(01)",
    "bonos": 1843840,
    "viaticos": 131600,
    "extras": 1843840,
@@ -3512,7 +3357,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(01)",
    "total_bruto": 7459849,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU276",
@@ -3532,7 +3376,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(42)(242)(33)",
    "bonos": 2731931,
    "viaticos": 107301,
    "extras": 2731931,
@@ -3555,7 +3398,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(33)(07)(42)",
    "total_bruto": 7476730,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU278",
@@ -3575,7 +3417,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(132)(131)(76)(75)(66)(34)(33)",
    "viaticos": 71534,
    "total_bruto": 10467736,
    "revisar": false,
@@ -3596,7 +3437,6 @@
     10
    ],
    "grado": "2",
-   "asignaciones_txt": "(150)(151)(35)(149)",
    "adicional": 3382183,
    "bonos": 4037457,
    "extras": 7419640,
@@ -3618,7 +3458,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(35)(31)",
    "total_bruto": 9376619,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU316",
@@ -3638,7 +3477,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(150)(149)(42)(35)(76)(75)(66)(44)(07)(33)(131)",
    "viaticos": 143068,
    "total_bruto": 9592818,
    "revisar": false,
@@ -3659,7 +3497,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(42)(121)(132)(131)(33)(07)(78)(76)(75)(51)",
    "bonos": 2770176,
    "viaticos": 35767,
    "extras": 2770176,
@@ -3700,7 +3537,6 @@
     10
    ],
    "grado": "6",
-   "asignaciones_txt": "(149)(358)(131)(07)(132)(75)(51)(78)(76)(33)(12)(149)",
    "adicional": 2416719,
    "bonos": 1860435,
    "extras": 4277154,
@@ -3723,7 +3559,6 @@
     10
    ],
    "grado": "3",
-   "asignaciones_txt": "(324)(151)(150)(149)(132)(131)(35)(33)",
    "bonos": 3261633,
    "extras": 3261633,
    "total_bruto": 14312641,
@@ -3745,7 +3580,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(76)(75)(07)(42)(33)(132)(131)",
    "total_bruto": 10636864,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU022",
@@ -3765,7 +3599,6 @@
     10
    ],
    "grado": "2",
-   "asignaciones_txt": "(151)(149)(132)(131)(76)(75)(51)(07)",
    "bonos": 3254115,
    "extras": 3254115,
    "total_bruto": 15238628,
@@ -3787,7 +3620,6 @@
     10
    ],
    "grado": "2",
-   "asignaciones_txt": "(76)",
    "bonos": 3189855,
    "extras": 3189855,
    "total_bruto": 11971094,
@@ -3809,7 +3641,6 @@
     10
    ],
    "grado": "2",
-   "asignaciones_txt": "(42)(33)(35)(78)(76)(75)(51)(132)(07)(131)",
    "bonos": 3254124,
    "extras": 3254124,
    "total_bruto": 12018416,
@@ -3831,7 +3662,6 @@
     10
    ],
    "grado": "2",
-   "asignaciones_txt": "(42)(33)",
    "bonos": 3254106,
    "extras": 3254106,
    "total_bruto": 15306398,
@@ -3853,7 +3683,6 @@
     10
    ],
    "grado": "2",
-   "asignaciones_txt": "(151)(149)(129)(79)(76)(75)(66)(07)",
    "bonos": 1109432,
    "extras": 1109432,
    "total_bruto": 13202022,
@@ -3875,7 +3704,6 @@
     7
    ],
    "grado": "5",
-   "asignaciones_txt": "(35)(33)(76)(75)(66)(44)(07)(131)",
    "bonos": 2744680,
    "extras": 2744680,
    "total_bruto": 9408328,
@@ -3897,7 +3725,6 @@
     10
    ],
    "grado": "2",
-   "asignaciones_txt": "(132)(131)(85)(78)(76)(75)(51)(42)(33)(07)",
    "bonos": 3543969,
    "extras": 3543969,
    "total_bruto": 12308261,
@@ -3919,7 +3746,6 @@
     10
    ],
    "grado": "2",
-   "asignaciones_txt": "(151)(150)(149)(132)(131)(76)(75)(66)(35)(07)",
    "bonos": 3254124,
    "extras": 3254124,
    "total_bruto": 15238646,
@@ -3977,7 +3803,6 @@
     10
    ],
    "grado": "2",
-   "asignaciones_txt": "(42)",
    "adicional": 3845588,
    "bonos": 3254121,
    "extras": 7099709,
@@ -4000,7 +3825,6 @@
     10
    ],
    "grado": "1",
-   "asignaciones_txt": "(150)(35)",
    "bonos": 3381930,
    "viaticos": 35766,
    "extras": 3381930,
@@ -4023,7 +3847,6 @@
     10
    ],
    "grado": "2",
-   "asignaciones_txt": "(121)(354)(07)(353)(33)(293)(51)(132)(131)",
    "total_bruto": 10751963,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU121",
@@ -4043,7 +3866,6 @@
     10
    ],
    "grado": "2",
-   "asignaciones_txt": "(121)(42)(33)",
    "bonos": 3731862,
    "extras": 3731862,
    "total_bruto": 16261910,
@@ -4064,7 +3886,6 @@
     10
    ],
    "grado": "3",
-   "asignaciones_txt": "(03)(02)",
    "bonos": 3261636,
    "extras": 3261636,
    "total_bruto": 14312648,
@@ -4104,7 +3925,6 @@
     10
    ],
    "grado": "1",
-   "asignaciones_txt": "(151)(150)(149)(132)(76)(75)(66)(35)(07)",
    "bonos": 3350859,
    "extras": 3350859,
    "total_bruto": 15819995,
@@ -4126,7 +3946,6 @@
     10
    ],
    "grado": "2",
-   "asignaciones_txt": "(151)(149)(150)(02)(54)(34)(33)",
    "bonos": 3080835,
    "extras": 3080835,
    "total_bruto": 14959373,
@@ -4166,7 +3985,6 @@
     10
    ],
    "grado": "1",
-   "asignaciones_txt": "(150)(55)(42)(33)",
    "bonos": 3910663,
    "extras": 3910663,
    "total_bruto": 16449115,
@@ -4188,7 +4006,6 @@
     10
    ],
    "grado": "6",
-   "asignaciones_txt": "(132)(131)(76)(75)(66)(07)",
    "bonos": 805574,
    "viaticos": 32900,
    "extras": 805574,
@@ -4229,7 +4046,6 @@
     10
    ],
    "grado": "3",
-   "asignaciones_txt": "(31)(35)(33)",
    "bonos": 3261633,
    "extras": 3261633,
    "total_bruto": 14276855,
@@ -4251,7 +4067,6 @@
     10
    ],
    "grado": "2",
-   "asignaciones_txt": "(07)(33)(66)(67)(75)(76)(131)(132)(149)(150)(151)",
    "bonos": 3254124,
    "extras": 3254124,
    "total_bruto": 15272540,
@@ -4273,7 +4088,6 @@
     10
    ],
    "grado": "3",
-   "asignaciones_txt": "(149)(131)(76)(75)(66)(31)(07)",
    "bonos": 3261633,
    "extras": 3261633,
    "total_bruto": 10979435,
@@ -4295,7 +4109,6 @@
     10
    ],
    "grado": "1",
-   "asignaciones_txt": "(151)(150)(149)(76)(75)(42)(35)",
    "bonos": 2694000,
    "extras": 2694000,
    "total_bruto": 14506277,
@@ -4317,7 +4130,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(33)",
    "total_bruto": 10636864,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU221",
@@ -4337,7 +4149,6 @@
     10
    ],
    "grado": "2",
-   "asignaciones_txt": "(155)(151)(150)(149)(42)(31)(02)(33)",
    "bonos": 3254112,
    "extras": 3254112,
    "total_bruto": 15272516,
@@ -4359,7 +4170,6 @@
     10
    ],
    "grado": "2",
-   "asignaciones_txt": "(150)(149)(33)",
    "bonos": 2408043,
    "extras": 2408043,
    "total_bruto": 11155388,
@@ -4381,7 +4191,6 @@
     10
    ],
    "grado": "2",
-   "asignaciones_txt": "(151)(150)(149)",
    "bonos": 3253359,
    "extras": 3253359,
    "total_bruto": 12017651,
@@ -4403,7 +4212,6 @@
     10
    ],
    "grado": "2",
-   "asignaciones_txt": "(132)(131)(76)(75)(51)(35)(33)(07)",
    "total_bruto": 8798186,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU265",
@@ -4423,7 +4231,6 @@
     10
    ],
    "grado": "2",
-   "asignaciones_txt": "(42)(33)",
    "bonos": 3260715,
    "extras": 3260715,
    "total_bruto": 15285722,
@@ -4445,7 +4252,6 @@
     10
    ],
    "grado": "2",
-   "asignaciones_txt": "(150)(149)(33)(121)",
    "bonos": 2278467,
    "extras": 2278467,
    "total_bruto": 13321228,
@@ -4467,7 +4273,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(42)",
    "bonos": 2184990,
    "extras": 2184990,
    "total_bruto": 12129132,
@@ -4489,7 +4294,6 @@
     10
    ],
    "grado": "2",
-   "asignaciones_txt": "(132)(66)(42)",
    "bonos": 3254124,
    "extras": 3254124,
    "total_bruto": 11984522,
@@ -4511,7 +4315,6 @@
     10
    ],
    "grado": "06",
-   "asignaciones_txt": "(32)(150)(149)(129)(76)(75)(66)(132)(07)(131)",
    "bonos": 1784898,
    "viaticos": 164500,
    "extras": 1784898,
@@ -4533,7 +4336,6 @@
     10
    ],
    "grado": "2",
-   "asignaciones_txt": "(31)(129)",
    "bonos": 1081467,
    "extras": 1081467,
    "total_bruto": 9845759,
@@ -4555,7 +4357,6 @@
     10
    ],
    "grado": "1",
-   "asignaciones_txt": "(31)(31)(31)(35)",
    "bonos": 3910665,
    "extras": 3910665,
    "total_bruto": 16836038,
@@ -4577,7 +4378,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(151)(149)(35)",
    "bonos": 3143253,
    "extras": 3143253,
    "total_bruto": 13779766,
@@ -4599,7 +4399,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(155)(150)(149)",
    "bonos": 3143253,
    "extras": 3143253,
    "total_bruto": 13746355,
@@ -4621,7 +4420,6 @@
     10
    ],
    "grado": "1",
-   "asignaciones_txt": "(242)(151)(150)(76)(75)(51)(33)",
    "bonos": 3237132,
    "extras": 3237132,
    "total_bruto": 15628452,
@@ -4643,7 +4441,6 @@
     10
    ],
    "grado": "2",
-   "asignaciones_txt": "(01)",
    "bonos": 3254115,
    "viaticos": 2061090,
    "extras": 3254115,
@@ -4666,7 +4463,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(151)(150)(149)(85)",
    "bonos": 2770176,
    "extras": 2770176,
    "total_bruto": 9481602,
@@ -4688,7 +4484,6 @@
     10
    ],
    "grado": "6",
-   "asignaciones_txt": "(42)(35)(76)(75)(51)(132)(33)(07)(131)",
    "adicional": 2416719,
    "extras": 2416719,
    "total_bruto": 8342343,
@@ -4710,7 +4505,6 @@
     10
    ],
    "grado": "6",
-   "asignaciones_txt": "(42)(07)(51)(75)(76)(78)(131)(132)",
    "bonos": 2416719,
    "extras": 2416719,
    "total_bruto": 10759062,
@@ -4732,7 +4526,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(151)(150)(149)(131)(129)(76)(75)(66)(35)(33)",
    "bonos": 2770176,
    "extras": 2770176,
    "total_bruto": 12219926,
@@ -4754,7 +4547,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(33)(42)",
    "viaticos": 178833,
    "total_bruto": 10619983,
    "revisar": false,
@@ -4775,7 +4567,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(132)(07)(75)(66)(76)",
    "bonos": 1624650,
    "viaticos": 214599,
    "extras": 1624650,
@@ -4798,7 +4589,6 @@
     10
    ],
    "grado": "6",
-   "asignaciones_txt": "(42)(129)(76)(75)(51)(44)(07)(131)",
    "total_bruto": 5895578,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU100",
@@ -4818,7 +4608,6 @@
     10
    ],
    "grado": "6",
-   "asignaciones_txt": "(31)",
    "bonos": 2416719,
    "extras": 2416719,
    "total_bruto": 8312297,
@@ -4840,7 +4629,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(42)(44)(75)(76)(78)(264)(131)",
    "total_bruto": 10170360,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU134",
@@ -4860,7 +4648,6 @@
     10
    ],
    "grado": "6",
-   "asignaciones_txt": "(09)(35)(78)(76)(75)(66)(44)(07)(131)",
    "bonos": 2065773,
    "extras": 2065773,
    "total_bruto": 8021443,
@@ -4882,7 +4669,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(42)(33)",
    "total_bruto": 9449750,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU147",
@@ -4901,7 +4687,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(42)(31)(78)(76)(75)(66)(35)(33)(07)",
    "bonos": 3143253,
    "extras": 3143253,
    "total_bruto": 13780117,
@@ -4922,7 +4707,6 @@
     9
    ],
    "grado": "5",
-   "asignaciones_txt": "(35)(33)",
    "total_bruto": 6679574,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU164",
@@ -4942,7 +4726,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(131)(76)(75)(66)(07)(02)",
    "bonos": 2770176,
    "extras": 2770176,
    "total_bruto": 9417898,
@@ -4982,7 +4765,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(132)(131)(78)(76)(75)(66)(44)(07)",
    "adicional": 3092949,
    "viaticos": 71534,
    "extras": 3092949,
@@ -5003,7 +4785,6 @@
     7
    ],
    "grado": "4",
-   "asignaciones_txt": "(42)(33)",
    "bonos": 2168554,
    "extras": 2168554,
    "total_bruto": 12776486,
@@ -5024,7 +4805,6 @@
     10
    ],
    "grado": "05",
-   "asignaciones_txt": "(42)(76)(75)(66)(131)(35)(33)",
    "total_bruto": 9449752,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU188",
@@ -5044,7 +4824,6 @@
     10
    ],
    "grado": "6",
-   "asignaciones_txt": "(42)(07)(44)(66)(35)",
    "adicional": 2416719,
    "extras": 2416719,
    "total_bruto": 8312297,
@@ -5066,7 +4845,6 @@
     10
    ],
    "grado": "6",
-   "asignaciones_txt": "(151)(150)(149)(132)(131)(78)(76)(75)(66)(35)(33)(32)(07)",
    "bonos": 2416719,
    "viaticos": 164500,
    "extras": 2416719,
@@ -5089,7 +4867,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(129)(33)(76)(75)(66)(132)(131)",
    "total_bruto": 9449750,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU213",
@@ -5109,7 +4886,6 @@
     10
    ],
    "grado": "6",
-   "asignaciones_txt": "(33)(44)(66)(75)(76)",
    "total_bruto": 8633559,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU216",
@@ -5165,7 +4941,6 @@
     10
    ],
    "grado": "6",
-   "asignaciones_txt": "(42)(35)(78)(76)(75)(66)(132)(07)(131)",
    "viaticos": 98700,
    "total_bruto": 8342343,
    "revisar": false,
@@ -5186,7 +4961,6 @@
     10
    ],
    "grado": "6",
-   "asignaciones_txt": "(07)",
    "total_bruto": 8695345,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU237",
@@ -5206,7 +4980,6 @@
     10
    ],
    "grado": "2",
-   "asignaciones_txt": "(42)(02)",
    "total_bruto": 11133767,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU260",
@@ -5245,7 +5018,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(51)(07)(01)",
    "bonos": 923392,
    "extras": 923392,
    "total_bruto": 7281238,
@@ -5267,7 +5039,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(42)(33)(129)(76)(75)(66)(132)(07)(131)",
    "bonos": 3143253,
    "viaticos": 375549,
    "extras": 3143253,
@@ -5289,7 +5060,6 @@
     10
    ],
    "grado": "04",
-   "asignaciones_txt": "(42)(131)(78)(76)(75)(66)(54)(07)",
    "bonos": 3178200,
    "viaticos": 214602,
    "extras": 3178200,
@@ -5312,7 +5082,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(51)(42)(07)",
    "bonos": 2078252,
    "extras": 2078252,
    "total_bruto": 12525456,
@@ -5334,7 +5103,6 @@
     10
    ],
    "grado": "6",
-   "asignaciones_txt": "(324)(79)(37)(78)(76)(75)(66)(132)(07)(131)",
    "viaticos": 855392,
    "total_bruto": 6766911,
    "revisar": false,
@@ -5355,7 +5123,6 @@
     10
    ],
    "grado": "6",
-   "asignaciones_txt": "(131)(78)(76)(75)(51)(44)",
    "total_bruto": 8348011,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU056",
@@ -5375,7 +5142,6 @@
     10
    ],
    "grado": "6",
-   "asignaciones_txt": "(04)(05)(03)(02)(06)(07)",
    "viaticos": 164500,
    "total_bruto": 6534055,
    "revisar": false,
@@ -5415,7 +5181,6 @@
     10
    ],
    "grado": "6",
-   "asignaciones_txt": "(32)(31)(129)(80)(37)(76)(75)(51)(44)(07)(131)",
    "viaticos": 164500,
    "total_bruto": 9471532,
    "revisar": false,
@@ -5436,7 +5201,6 @@
     10
    ],
    "grado": "6",
-   "asignaciones_txt": "(129)(151)(150)(149)(76)(75)(51)(44)(33)(07)(131)",
    "total_bruto": 8937149,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU226",
@@ -5456,7 +5220,6 @@
     10
    ],
    "grado": "6",
-   "asignaciones_txt": "(150)(151)(149)(33)",
    "total_bruto": 8327320,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU001",
@@ -5475,7 +5238,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(151)(150)(149)(129)",
    "bonos": 3143251,
    "extras": 3143251,
    "total_bruto": 13296451,
@@ -5497,7 +5259,6 @@
     10
    ],
    "grado": "6",
-   "asignaciones_txt": "(78)(76)(75)(51)(44)(33)",
    "total_bruto": 6129006,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU023",
@@ -5517,7 +5278,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(20)(129)",
    "adicional": 3143253,
    "extras": 3143253,
    "total_bruto": 10603102,
@@ -5539,7 +5299,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(42)(78)(76)(75)(51)(44)(131)",
    "viaticos": 35767,
    "total_bruto": 11182719,
    "revisar": false,
@@ -5560,7 +5319,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(121)(33)",
    "total_bruto": 7493611,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU032",
@@ -5580,7 +5338,6 @@
     10
    ],
    "grado": "3",
-   "asignaciones_txt": "(35)(76)(75)(51)(44)(07)(131)",
    "bonos": 3215100,
    "viaticos": 429198,
    "extras": 3215100,
@@ -5602,7 +5359,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(42)(13)(12)(78)(76)(75)(66)(132)(07)(131)",
    "bonos": 3143253,
    "extras": 3143253,
    "total_bruto": 10603102,
@@ -5624,7 +5380,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(42)(34)",
    "total_bruto": 10603102,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU102",
@@ -5644,7 +5399,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(42)(129)(37)",
    "bonos": 3143253,
    "extras": 3143253,
    "total_bruto": 15400692,
@@ -5666,7 +5420,6 @@
     10
    ],
    "grado": "6",
-   "asignaciones_txt": "(42)(220)(33)(37)(76)(75)(66)(132)(07)(131)",
    "total_bruto": 9078469,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU115",
@@ -5686,7 +5439,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(23)(42)(32)(02)(35)(33)",
    "bonos": 3143253,
    "extras": 3143253,
    "total_bruto": 13780117,
@@ -5708,7 +5460,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(31)(31)(31)",
    "total_bruto": 10670274,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU118",
@@ -5728,7 +5479,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(42)(07)(121)(338)(78)(66)(76)(75)(132)(131)",
    "total_bruto": 9864131,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU123",
@@ -5748,7 +5498,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(51)(35)(07)",
    "bonos": 2257926,
    "extras": 2257926,
    "total_bruto": 10759209,
@@ -5770,7 +5519,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(129)(76)(75)(66)(33)",
    "bonos": 2770176,
    "extras": 2770176,
    "total_bruto": 9481602,
@@ -5791,7 +5539,6 @@
     9
    ],
    "grado": "3",
-   "asignaciones_txt": "(33)(76)(75)(51)(132)(131)",
    "viaticos": 70546,
    "total_bruto": 7860948,
    "revisar": false,
@@ -5812,7 +5559,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(42)(131)(76)(75)(66)(35)(07)",
    "adicional": 2613594,
    "bonos": 923393,
    "extras": 3536987,
@@ -5835,7 +5581,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(33)(01)",
    "bonos": 2770178,
    "extras": 2770178,
    "total_bruto": 9465678,
@@ -5857,7 +5602,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(49)(76)(78)(75)(51)(07)",
    "viaticos": 71534,
    "total_bruto": 10419750,
    "revisar": false,
@@ -5878,7 +5622,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(132)(131)(76)(75)(66)(35)(33)(07)",
    "bonos": 2770176,
    "extras": 2770176,
    "total_bruto": 12204000,
@@ -5900,7 +5643,6 @@
     10
    ],
    "grado": "6",
-   "asignaciones_txt": "(42)",
    "bonos": 2416782,
    "extras": 2416782,
    "total_bruto": 10729291,
@@ -5922,7 +5664,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(242)(155)(150)(149)(132)(76)(75)(14)(07)",
    "bonos": 3143253,
    "extras": 3143253,
    "total_bruto": 13746355,
@@ -5944,7 +5685,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(42)(35)(33)",
    "bonos": 3143253,
    "extras": 3143253,
    "total_bruto": 13780117,
@@ -5966,7 +5706,6 @@
     10
    ],
    "grado": "3",
-   "asignaciones_txt": "(31)(132)(131)(78)(76)(75)(51)(07)",
    "bonos": 3261636,
    "extras": 3261636,
    "total_bruto": 10715847,
@@ -5988,7 +5727,6 @@
     10
    ],
    "grado": "3",
-   "asignaciones_txt": "(42)(01)",
    "bonos": 3296586,
    "extras": 3296586,
    "total_bruto": 14349045,
@@ -6010,7 +5748,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(01)",
    "bonos": 763144,
    "extras": 763144,
    "total_bruto": 10544480,
@@ -6050,7 +5787,6 @@
     9
    ],
    "grado": "4",
-   "asignaciones_txt": "(23)(13)(12)",
    "total_bruto": 7459849,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU280",
@@ -6070,7 +5806,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(42)(35)(33)",
    "bonos": 3143251,
    "extras": 3143251,
    "total_bruto": 13763232,
@@ -6092,7 +5827,6 @@
     10
    ],
    "grado": "3",
-   "asignaciones_txt": "(151)(150)(149)(132)(131)(76)(75)(51)(33)(07)",
    "bonos": 3261633,
    "extras": 3261633,
    "total_bruto": 14276944,
@@ -6114,7 +5848,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(242)(76)(75)(51)(07)",
    "bonos": 3143253,
    "extras": 3143253,
    "total_bruto": 13746355,
@@ -6136,7 +5869,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(78)(76)(75)(66)(132)",
    "total_bruto": 10603100,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU309",
@@ -6156,7 +5888,6 @@
     10
    ],
    "grado": "3",
-   "asignaciones_txt": "(42)(01)",
    "bonos": 1087211,
    "viaticos": 35767,
    "extras": 1087211,
@@ -6178,7 +5909,6 @@
     10
    ],
    "grado": "1",
-   "asignaciones_txt": "(129)(42)(33)",
    "total_bruto": 12538316,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU340",
@@ -6197,7 +5927,6 @@
     10
    ],
    "grado": "3",
-   "asignaciones_txt": "(42)(03)(31)(121)(33)(07)(66)(76)(75)(132)(131)",
    "bonos": 3261636,
    "extras": 3261636,
    "total_bruto": 14312649,
@@ -6219,7 +5948,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(76)(75)(66)(44)(37)",
    "bonos": 792952,
    "viaticos": 160948,
    "extras": 792952,
@@ -6242,7 +5970,6 @@
     10
    ],
    "grado": "2",
-   "asignaciones_txt": "(66)(42)(37)(33)(31)",
    "bonos": 3252657,
    "extras": 3252657,
    "total_bruto": 12194893,
@@ -6264,7 +5991,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(76)(75)(42)(37)(33)",
    "total_bruto": 6846797,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU043",
@@ -6284,7 +6010,6 @@
     10
    ],
    "grado": "6",
-   "asignaciones_txt": "(151)(150)(149)(78)(76)(75)(66)(44)(37)(33)(32)(31)(07)",
    "bonos": 2234523,
    "viaticos": 65800,
    "extras": 2234523,
@@ -6307,7 +6032,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(153)(149)(131)(78)(76)(75)(54)(51)(44)(37)(33)",
    "bonos": 1956055,
    "extras": 1956055,
    "total_bruto": 10855930,
@@ -6329,7 +6053,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(264)(227)(226)(131)(76)(75)(66)(44)(42)(37)",
    "bonos": 2473311,
    "extras": 2473311,
    "total_bruto": 11031247,
@@ -6351,7 +6074,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(151)(150)(149)(35)",
    "bonos": 2770176,
    "viaticos": 125184,
    "extras": 2770176,
@@ -6374,7 +6096,6 @@
     10
    ],
    "grado": "6",
-   "asignaciones_txt": "(42)(35)(37)",
    "bonos": 2416719,
    "extras": 2416719,
    "total_bruto": 11021964,
@@ -6395,7 +6116,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(51)(37)(33)(07)",
    "total_bruto": 9760309,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU208",
@@ -6415,7 +6135,6 @@
     10
    ],
    "grado": "6",
-   "asignaciones_txt": "(01)",
    "total_bruto": 8470041,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU220",
@@ -6435,7 +6154,6 @@
     10
    ],
    "grado": "6",
-   "asignaciones_txt": "(01)",
    "total_bruto": 8575199,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU224",
@@ -6455,7 +6173,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(150)(149)",
    "viaticos": 71534,
    "total_bruto": 9618532,
    "revisar": false,
@@ -6476,7 +6193,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(01)",
    "total_bruto": 6926427,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU259",
@@ -6496,7 +6212,6 @@
     9
    ],
    "grado": "5",
-   "asignaciones_txt": "(78)(07)(132)(131)(82)(76)(75)(66)(37)(35)(33)",
    "viaticos": 178835,
    "total_bruto": 6868201,
    "revisar": false,
@@ -6517,7 +6232,6 @@
     10
    ],
    "grado": "4",
-   "asignaciones_txt": "(136)(41)(82)(37)(78)(76)(75)(66)(132)",
    "adicional": 3143253,
    "extras": 3143253,
    "total_bruto": 10898519,
@@ -6539,7 +6253,6 @@
     10
    ],
    "grado": "6",
-   "asignaciones_txt": "(42)",
    "bonos": 2416719,
    "viaticos": 230298,
    "extras": 2416719,
@@ -6561,7 +6274,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(44)(37)(33)",
    "total_bruto": 6240794,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU289",
@@ -6581,7 +6293,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(131)",
    "total_bruto": 9696605,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU295",
@@ -6600,7 +6311,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(37)(33)",
    "total_bruto": 6266866,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU328",
@@ -6620,7 +6330,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(51)(37)(33)(07)",
    "bonos": 2112880,
    "viaticos": 107301,
    "extras": 2112880,
@@ -6643,7 +6352,6 @@
     10
    ],
    "grado": "5",
-   "asignaciones_txt": "(42)(66)(07)",
    "bonos": 2770178,
    "extras": 2770178,
    "total_bruto": 9736420,
