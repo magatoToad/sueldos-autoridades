@@ -79,3 +79,5 @@ td.enlaces a:hover { text-decoration: underline; }
 td.enlaces a::after { content: " ↗"; font-size: .75em; }
 thead th.sin-orden { cursor: default; }
 .actualizado a { color: #d6dce5; }
+td.izq { white-space: normal; }
+td.enlaces { white-space: nowrap; }
