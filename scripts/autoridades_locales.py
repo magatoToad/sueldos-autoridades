@@ -10,7 +10,7 @@ su reutilización:
     mayoría de los alcaldes. Se lee en streaming y solo se guardan las filas
     de alcaldes de municipalidades.
 
-Escribe data/alcaldes.json y data/consejeros.json.
+Escribe data/alcaldes.json, data/consejeros.json y data/concejales.json.
 """
 from __future__ import annotations
 
@@ -146,6 +146,7 @@ def mejor(actual, nuevo):
 def main():
     alcaldes: dict[str, dict] = {}
     consejeros: dict[tuple, dict] = {}
+    concejales: dict[tuple, dict] = {}
     cargos_alcalde = Counter()
 
     # 1) Otras autoridades: consejeros regionales y algunos alcaldes
@@ -175,12 +176,26 @@ def main():
                 "liquida": numero(f.get("renta_liquida")),
                 "periodo": list(per),
             })
+        elif plano(org).startswith(("municipalidad", "ilustre municipalidad")) and "concejal" in plano(est):
+            if not bruta:
+                continue
+            k = (f.get("organismo_codigo"), plano(nombre))
+            concejales[k] = mejor(concejales.get(k), {
+                "codigo": f.get("organismo_codigo"),
+                "comuna": comuna_de(org),
+                "region": region(f.get("region")),
+                "nombre": nombre,
+                "cargo": "Concejala" if "concejala" in plano(est) else "Concejal",
+                "bruta": bruta,
+                "liquida": numero(f.get("renta_liquida")),
+                "periodo": list(per),
+            })
         elif plano(org).startswith(("municipalidad", "ilustre municipalidad")) and es_alcalde(est):
             if bruta:
                 cargos_alcalde["otras:" + est] += 1
                 r = registro_alcalde(f, est, nombre, bruta, numero(f.get("renta_liquida")), per, 2)
                 alcaldes[r["codigo"]] = mejor(alcaldes.get(r["codigo"]), r)
-    log(f"  {n} filas; {len(consejeros)} consejeros, {len(alcaldes)} alcaldes")
+    log(f"  {n} filas; {len(consejeros)} consejeros, {len(concejales)} concejales, {len(alcaldes)} alcaldes")
 
     # 2) Personal de planta: la mayoría de los alcaldes (archivo de ~9 GB)
     log("Leyendo TA_PersonalPlanta.csv en streaming (puede tardar)")
@@ -218,20 +233,23 @@ def main():
         a.pop("_prio", None)
         # bajo el mínimo legal de un alcalde grado 6: probable pago parcial o error de carga
         a["revisar"] = a["bruta"] < 3_000_000
-    # Consejeros: solo el mes más reciente informado por cada gobierno regional
-    # (el mes más reciente con al menos 5 consejeros, para no quedarse con una carga parcial)
-    conteo = Counter((c["codigo"], tuple(c["periodo"])) for c in consejeros.values())
-    ultimo = {}
-    for (cod, per), k in conteo.items():
-        if k >= 5:
-            ultimo[cod] = max(ultimo.get(cod, (0, 0)), per)
-    lista_c = sorted((c for c in consejeros.values()
-                      if tuple(c["periodo"]) == ultimo.get(c["codigo"]) and tuple(c["periodo"]) >= limite),
-                     key=lambda x: (x["region"], x["nombre"]))
-    for x in lista_a + lista_c:
+    # Consejeros y concejales: solo el mes más reciente informado por cada organismo
+    # (el mes más reciente con un mínimo de personas, para no quedarse con una carga parcial)
+    def ultimo_mes(personas: dict, minimo: int) -> list[dict]:
+        conteo = Counter((c["codigo"], tuple(c["periodo"])) for c in personas.values())
+        ultimo = {}
+        for (cod, per), k in conteo.items():
+            if k >= minimo:
+                ultimo[cod] = max(ultimo.get(cod, (0, 0)), per)
+        return [c for c in personas.values()
+                if tuple(c["periodo"]) == ultimo.get(c["codigo"]) and tuple(c["periodo"]) >= limite]
+
+    lista_c = sorted(ultimo_mes(consejeros, 5), key=lambda x: (x["region"], x["nombre"]))
+    lista_k = sorted(ultimo_mes(concejales, 3), key=lambda x: (x["region"], x["comuna"], x["nombre"]))
+    for x in lista_a + lista_c + lista_k:
         x["fuente"] = FICHA.format(codigo=x["codigo"])
-    log(f"Resultado: {len(lista_a)} alcaldes, {len(lista_c)} consejeros regionales")
-    if len(lista_a) < 50 or len(lista_c) < 50:
+    log(f"Resultado: {len(lista_a)} alcaldes, {len(lista_c)} consejeros regionales, {len(lista_k)} concejales")
+    if len(lista_a) < 50 or len(lista_c) < 50 or len(lista_k) < 300:
         raise RuntimeError("muy pocos registros; no se publica")
 
     ahora = dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat()
@@ -242,6 +260,10 @@ def main():
     (DATA / "consejeros.json").write_text(json.dumps(
         {"generado": ahora, "fuente": fuente, "consejeros": lista_c},
         ensure_ascii=False, indent=1), encoding="utf-8")
+    (DATA / "concejales.json").write_text(json.dumps(
+        {"generado": ahora, "fuente": fuente,
+         "comunas": len({k["codigo"] for k in lista_k}), "concejales": lista_k},
+        ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     log("OK")
 
 

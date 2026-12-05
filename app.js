@@ -96,6 +96,43 @@
         <li>Los datos vienen de lo que cada municipalidad publica por Ley de Transparencia y se actualizan cada mes. Si ves un error, la fuente enlazada es la referencia oficial.</li>`,
     },
 
+    concejales: {
+      archivo: "concejales.json",
+      cifra: (j) => `${j.concejales.length} concejales en ${j.comunas} comunas`,
+      filas: (j) => j.concejales,
+      orden: { campo: "comuna", asc: true },
+      buscarEn: (p) => `${p.comuna} ${p.nombre}`,
+      filtros: () => [
+        { id: "region", etiqueta: "Región", valor: (p) => p.region },
+        { id: "comuna", etiqueta: "Comuna", valor: (p) => p.comuna, depende: "region" },
+      ],
+      encabezado: (j) => `
+        <h2>Concejales</h2>
+        <p class="vista-intro">Los concejales no tienen sueldo: reciben una dieta mensual que fija cada concejo municipal dentro del rango que permite la Ley 18.695.</p>
+        <p class="actualizado">Datos revisados el <strong>${fecha(j.generado)}</strong> ·
+        Fuente: ${enlace(j.fuente, "datos abiertos del Portal de Transparencia")}</p>`,
+      resumen: (j) => {
+        const v = j.concejales.map((a) => a.bruta).filter(Boolean);
+        return [
+          ["Concejales con datos", j.concejales.length, `${j.comunas} de 345 comunas`],
+          ["Dieta bruta promedio", CLP.format(promedio(v)), "Mensual"],
+          ["Más alta", CLP.format(Math.max(...v)), "Mensual"],
+          ["Más baja", CLP.format(Math.min(...v)), "Mensual"],
+        ];
+      },
+      columnas: [
+        { t: "Nombre", campo: "nombre", izq: true, html: (p) => `<strong>${esc(p.nombre)}</strong><span class="sub">${esc(p.cargo)}</span>` },
+        { t: "Comuna", campo: "comuna", izq: true, html: (p) => `${esc(p.comuna)}<span class="sub">${esc(p.region)}</span>` },
+        { t: "Dieta bruta", campo: "bruta", html: (p) => `${plata(p.bruta)}<span class="sub">${mes(p.periodo)}</span>` },
+        { t: "Líquido", campo: "liquida", movil: false, html: (p) => plata(p.liquida) },
+        { t: "Fuente", izq: true, clase: "enlaces", html: (p) => enlace(p.fuente, "Transparencia del municipio") },
+      ],
+      notas: `
+        <li><strong>Dieta:</strong> según el artículo 88 de la Ley 18.695, los concejales reciben una dieta mensual de entre 7,8 y 15,6 UTM, que fija cada concejo. Además, en enero reciben 7,8 UTM adicionales si asistieron al menos al 75% de las sesiones del año anterior.</li>
+        <li>Por eso la dieta varía entre comunas y, en algunos casos, de un mes a otro. Cada fila muestra el mes más reciente que publicó la municipalidad.</li>
+        <li>Si una comuna o un concejal no aparece, es porque la municipalidad no lo informó en los datos abiertos del Portal de Transparencia.</li>`,
+    },
+
     consejeros: {
       archivo: "consejeros.json",
       cifra: (j) => `${j.consejeros.length} consejeros con datos`,
@@ -181,7 +218,7 @@
       <div class="vista-encabezado">${v.encabezado(j)}</div>
       <div class="resumen">${v.resumen(j).map(tarjeta).join("")}</div>
       <div class="filtros">
-        <label class="buscar"><span>Buscar</span><input id="f-buscar" type="search" placeholder="Escribe un nombre${v === VISTAS.alcaldes ? " o una comuna" : ""}" autocomplete="off"></label>
+        <label class="buscar"><span>Buscar</span><input id="f-buscar" type="search" placeholder="Escribe un nombre${v === VISTAS.alcaldes || v === VISTAS.concejales ? " o una comuna" : ""}" autocomplete="off"></label>
         ${filtros.map((f) => `<label><span>${f.etiqueta}</span><select id="f-${f.id}"><option value="">Todas</option>${f.opciones.map((o) => `<option>${esc(o)}</option>`).join("")}</select></label>`).join("")}
       </div>
       <p class="conteo" id="conteo"></p>
@@ -214,7 +251,15 @@
     };
 
     $("f-buscar").addEventListener("input", pintarFilas);
-    filtros.forEach((f) => $(`f-${f.id}`).addEventListener("input", pintarFilas));
+    filtros.forEach((f) => $(`f-${f.id}`).addEventListener("input", () => {
+      // un filtro dependiente (comuna) solo ofrece opciones del filtro padre (región)
+      filtros.filter((h) => h.depende === f.id).forEach((h) => {
+        const padre = $(`f-${f.id}`).value;
+        const ops = [...new Set(filas.filter((p) => !padre || f.valor(p) === padre).map(h.valor))].sort((a, b) => a.localeCompare(b, "es"));
+        $(`f-${h.id}`).innerHTML = `<option value="">Todas</option>` + ops.map((o) => `<option>${esc(o)}</option>`).join("");
+      });
+      pintarFilas();
+    }));
     document.querySelectorAll("#vista th.ordenable").forEach((th) => th.addEventListener("click", () => {
       const c = v.columnas[th.dataset.i];
       orden = orden.campo === c.campo ? { campo: c.campo, asc: !orden.asc } : { campo: c.campo, asc: typeof filas[0]?.[c.campo] !== "number" };

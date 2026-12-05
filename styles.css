@@ -24,7 +24,7 @@ a { color: var(--acento); }
 /* ---------- selector de autoridades ---------- */
 .selector { margin-top: -48px; }
 .selector-titulo { font-size: .95rem; font-weight: 600; color: #fff; margin: 0 0 10px; }
-.opciones { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.opciones { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
 .opcion {
   display: grid; grid-template-columns: auto 1fr; grid-template-rows: auto auto auto; column-gap: 12px;
   background: var(--papel); border: 2px solid var(--linea); border-radius: var(--radio);
@@ -88,6 +88,9 @@ td.enlaces a::after { content: " ↗"; font-size: .75em; }
 .notas h3 { font-size: 1.05rem; margin: 0 0 8px; }
 .pie { border-top: 1px solid var(--linea); padding: 20px 0 40px; font-size: .82rem; color: var(--suave); }
 
+@media (max-width: 1000px) {
+  .opciones { grid-template-columns: repeat(2, 1fr); }
+}
 @media (max-width: 760px) {
   .opciones { grid-template-columns: 1fr; gap: 10px; }
   .opcion { padding: 14px; }
