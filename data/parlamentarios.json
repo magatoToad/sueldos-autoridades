@@ -1,0 +1,2570 @@
+{
+ "generado": "2026-12-05T00:49:33+00:00",
+ "dieta": {
+  "monto": 8239091,
+  "vigente_desde": "2026-03-11",
+  "fuente": "https://www.senado.cl/transparencia/dietas"
+ },
+ "parlamentarios": [
+  {
+   "id": "S1",
+   "camara": "Senado",
+   "nombre": "Pedro Araya Guerrero",
+   "apellidos": "Araya Guerrero",
+   "partido": "Partido por la Democracia",
+   "territorio": "Circunscripción 3 · Antofagasta",
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Dieta mensual (bruta y líquida)": "https://www.senado.cl/transparencia/dietas",
+    "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
+    "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
+   }
+  },
+  {
+   "id": "S2",
+   "camara": "Senado",
+   "nombre": "Danisa Astudillo Peiretti",
+   "apellidos": "Astudillo Peiretti",
+   "partido": "Partido Socialista",
+   "territorio": "Circunscripción 2 · Tarapacá",
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Dieta mensual (bruta y líquida)": "https://www.senado.cl/transparencia/dietas",
+    "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
+    "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
+   }
+  },
+  {
+   "id": "S3",
+   "camara": "Senado",
+   "nombre": "Andrea Balladares Letelier",
+   "apellidos": "Balladares Letelier",
+   "partido": "Renovación Nacional",
+   "territorio": "Circunscripción 9 · Maule",
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Dieta mensual (bruta y líquida)": "https://www.senado.cl/transparencia/dietas",
+    "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
+    "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
+   }
+  },
+  {
+   "id": "S4",
+   "camara": "Senado",
+   "nombre": "Miguel Ángel Becker Alvear",
+   "apellidos": "Becker Alvear",
+   "partido": "Renovación Nacional",
+   "territorio": "Circunscripción 11 · La Araucanía",
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Dieta mensual (bruta y líquida)": "https://www.senado.cl/transparencia/dietas",
+    "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
+    "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
+   }
+  },
+  {
+   "id": "S5",
+   "camara": "Senado",
+   "nombre": "Karim Bianchi Retamales",
+   "apellidos": "Bianchi Retamales",
+   "partido": "Independiente",
+   "territorio": "Circunscripción 15 · Magallanes y la Antártica Chilena",
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Dieta mensual (bruta y líquida)": "https://www.senado.cl/transparencia/dietas",
+    "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
+    "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
+   }
+  },
+  {
+   "id": "S6",
+   "camara": "Senado",
+   "nombre": "Miguel Ángel Calisto Águila",
+   "apellidos": "Calisto Águila",
+   "partido": "Independiente",
+   "territorio": "Circunscripción 14 · Aysén del General Carlos Ibáñez del Campo",
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Dieta mensual (bruta y líquida)": "https://www.senado.cl/transparencia/dietas",
+    "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
+    "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
+   }
+  },
+  {
+   "id": "S7",
+   "camara": "Senado",
+   "nombre": "Fabiola Campillai Rojas",
+   "apellidos": "Campillai Rojas",
+   "partido": "Independiente",
+   "territorio": "Circunscripción 7 · Metropolitana de Santiago",
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Dieta mensual (bruta y líquida)": "https://www.senado.cl/transparencia/dietas",
+    "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
+    "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
+   }
+  },
+  {
+   "id": "S8",
+   "camara": "Senado",
+   "nombre": "Karol Cariola Oliva",
+   "apellidos": "Cariola Oliva",
+   "partido": "Partido Comunista",
+   "territorio": "Circunscripción 6 · Valparaíso",
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Dieta mensual (bruta y líquida)": "https://www.senado.cl/transparencia/dietas",
+    "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
+    "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
+   }
+  },
+  {
+   "id": "S9",
+   "camara": "Senado",
+   "nombre": "Rodolfo Carter Fernández",
+   "apellidos": "Carter Fernández",
+   "partido": "Independiente",
+   "territorio": "Circunscripción 11 · La Araucanía",
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Dieta mensual (bruta y líquida)": "https://www.senado.cl/transparencia/dietas",
+    "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
+    "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
+   }
+  },
+  {
+   "id": "S10",
+   "camara": "Senado",
+   "nombre": "Loreto Carvajal Ambiado",
+   "apellidos": "Carvajal Ambiado",
+   "partido": "Partido por la Democracia",
+   "territorio": "Circunscripción 16 · Ñuble",
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Dieta mensual (bruta y líquida)": "https://www.senado.cl/transparencia/dietas",
+    "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
+    "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
+   }
+  },
+  {
+   "id": "S11",
+   "camara": "Senado",
+   "nombre": "Juan Luis Castro González",
+   "apellidos": "Castro González",
+   "partido": "Partido Socialista",
+   "territorio": "Circunscripción 8 · Libertador General Bernardo O'Higgins",
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Dieta mensual (bruta y líquida)": "https://www.senado.cl/transparencia/dietas",
+    "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
+    "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
+   }
+  },
+  {
+   "id": "S12",
+   "camara": "Senado",
+   "nombre": "Ricardo Celis Araya",
+   "apellidos": "Celis Araya",
+   "partido": "Partido por la Democracia",
+   "territorio": "Circunscripción 11 · La Araucanía",
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Dieta mensual (bruta y líquida)": "https://www.senado.cl/transparencia/dietas",
+    "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
+    "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
+   }
+  },
+  {
+   "id": "S13",
+   "camara": "Senado",
+   "nombre": "Daniella Cicardini Milla",
+   "apellidos": "Cicardini Milla",
+   "partido": "Partido Socialista",
+   "territorio": "Circunscripción 4 · Atacama",
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Dieta mensual (bruta y líquida)": "https://www.senado.cl/transparencia/dietas",
+    "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
+    "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
+   }
+  },
+  {
+   "id": "S14",
+   "camara": "Senado",
+   "nombre": "Luciano Cruz-Coke Carvallo",
+   "apellidos": "Cruz-Coke Carvallo",
+   "partido": "Evópoli",
+   "territorio": "Circunscripción 7 · Metropolitana de Santiago",
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Dieta mensual (bruta y líquida)": "https://www.senado.cl/transparencia/dietas",
+    "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
+    "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
+   }
+  },
+  {
+   "id": "S15",
+   "camara": "Senado",
+   "nombre": "Alfonso De Urresti Longton",
+   "apellidos": "Urresti Longton",
+   "partido": "Partido Socialista",
+   "territorio": "Circunscripción 12 · Los Ríos",
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Dieta mensual (bruta y líquida)": "https://www.senado.cl/transparencia/dietas",
+    "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
+    "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
+   }
+  },
+  {
+   "id": "S16",
+   "camara": "Senado",
+   "nombre": "Rojo Edwards",
+   "apellidos": "Rojo Edwards",
+   "partido": "Independiente",
+   "territorio": "Circunscripción 7 · Metropolitana de Santiago",
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Dieta mensual (bruta y líquida)": "https://www.senado.cl/transparencia/dietas",
+    "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
+    "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
+   }
+  },
+  {
+   "id": "S17",
+   "camara": "Senado",
+   "nombre": "Fidel Espinoza Sandoval",
+   "apellidos": "Espinoza Sandoval",
+   "partido": "Partido Socialista",
+   "territorio": "Circunscripción 13 · Los Lagos",
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Dieta mensual (bruta y líquida)": "https://www.senado.cl/transparencia/dietas",
+    "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
+    "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
+   }
+  },
+  {
+   "id": "S18",
+   "camara": "Senado",
+   "nombre": "Iván Flores García",
+   "apellidos": "Flores García",
+   "partido": "Partido Demócrata Cristiano",
+   "territorio": "Circunscripción 12 · Los Ríos",
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Dieta mensual (bruta y líquida)": "https://www.senado.cl/transparencia/dietas",
+    "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
+    "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
+   }
+  },
+  {
+   "id": "S19",
+   "camara": "Senado",
+   "nombre": "Camila Flores Oporto",
+   "apellidos": "Flores Oporto",
+   "partido": "Renovación Nacional",
+   "territorio": "Circunscripción 6 · Valparaíso",
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Dieta mensual (bruta y líquida)": "https://www.senado.cl/transparencia/dietas",
+    "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
+    "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
+   }
+  },
+  {
+   "id": "S20",
+   "camara": "Senado",
+   "nombre": "Sergio Gahona Salazar",
+   "apellidos": "Gahona Salazar",
+   "partido": "Unión Demócrata Independiente",
+   "territorio": "Circunscripción 5 · Coquimbo",
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Dieta mensual (bruta y líquida)": "https://www.senado.cl/transparencia/dietas",
+    "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
+    "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
+   }
+  },
+  {
+   "id": "S21",
+   "camara": "Senado",
+   "nombre": "María José Gatica Bertin",
+   "apellidos": "Gatica Bertin",
+   "partido": "Renovación Nacional",
+   "territorio": "Circunscripción 12 · Los Ríos",
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Dieta mensual (bruta y líquida)": "https://www.senado.cl/transparencia/dietas",
+    "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
+    "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
+   }
+  },
+  {
+   "id": "S22",
+   "camara": "Senado",
+   "nombre": "Francisco Huenchumilla Jaramillo",
+   "apellidos": "Huenchumilla Jaramillo",
+   "partido": "Partido Demócrata Cristiano",
+   "territorio": "Circunscripción 11 · La Araucanía",
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Dieta mensual (bruta y líquida)": "https://www.senado.cl/transparencia/dietas",
+    "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
+    "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
+   }
+  },
+  {
+   "id": "S23",
+   "camara": "Senado",
+   "nombre": "Diego Ibáñez Cotroneo",
+   "apellidos": "Ibáñez Cotroneo",
+   "partido": "Frente Amplio",
+   "territorio": "Circunscripción 6 · Valparaíso",
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Dieta mensual (bruta y líquida)": "https://www.senado.cl/transparencia/dietas",
+    "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
+    "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
+   }
+  },
+  {
+   "id": "S24",
+   "camara": "Senado",
+   "nombre": "Vanessa Kaiser Barents-Von Hohenhagen",
+   "apellidos": "Barents-Von Hohenhagen",
+   "partido": "Partido Nacional Libertario",
+   "territorio": "Circunscripción 11 · La Araucanía",
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Dieta mensual (bruta y líquida)": "https://www.senado.cl/transparencia/dietas",
+    "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
+    "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
+   }
+  },
+  {
+   "id": "S25",
+   "camara": "Senado",
+   "nombre": "Sebastián Keitel Bianchi",
+   "apellidos": "Keitel Bianchi",
+   "partido": "Evópoli",
+   "territorio": "Circunscripción 10 · Biobío",
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Dieta mensual (bruta y líquida)": "https://www.senado.cl/transparencia/dietas",
+    "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
+    "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
+   }
+  },
+  {
+   "id": "S26",
+   "camara": "Senado",
+   "nombre": "Alejandro Kusanovic Glusevic",
+   "apellidos": "Kusanovic Glusevic",
+   "partido": "Independiente",
+   "territorio": "Circunscripción 15 · Magallanes y la Antártica Chilena",
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Dieta mensual (bruta y líquida)": "https://www.senado.cl/transparencia/dietas",
+    "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
+    "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
+   }
+  },
+  {
+   "id": "S27",
+   "camara": "Senado",
+   "nombre": "Carlos Ignacio Kuschel Silva",
+   "apellidos": "Kuschel Silva",
+   "partido": "Renovación Nacional",
+   "territorio": "Circunscripción 13 · Los Lagos",
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Dieta mensual (bruta y líquida)": "https://www.senado.cl/transparencia/dietas",
+    "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
+    "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
+   }
+  },
+  {
+   "id": "S28",
+   "camara": "Senado",
+   "nombre": "Enrique Lee Flores",
+   "apellidos": "Lee Flores",
+   "partido": "Independiente",
+   "territorio": "Circunscripción 1 · Arica y Parinacota",
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Dieta mensual (bruta y líquida)": "https://www.senado.cl/transparencia/dietas",
+    "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
+    "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
+   }
+  },
+  {
+   "id": "S29",
+   "camara": "Senado",
+   "nombre": "Andrés Longton Herrera",
+   "apellidos": "Longton Herrera",
+   "partido": "Renovación Nacional",
+   "territorio": "Circunscripción 6 · Valparaíso",
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Dieta mensual (bruta y líquida)": "https://www.senado.cl/transparencia/dietas",
+    "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
+    "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
+   }
+  },
+  {
+   "id": "S30",
+   "camara": "Senado",
+   "nombre": "Javier Macaya Danús",
+   "apellidos": "Macaya Danús",
+   "partido": "Unión Demócrata Independiente",
+   "territorio": "Circunscripción 8 · Libertador General Bernardo O'Higgins",
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Dieta mensual (bruta y líquida)": "https://www.senado.cl/transparencia/dietas",
+    "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
+    "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
+   }
+  },
+  {
+   "id": "S31",
+   "camara": "Senado",
+   "nombre": "Vlado Mirosevic Verdugo",
+   "apellidos": "Mirosevic Verdugo",
+   "partido": "Partido Liberal",
+   "territorio": "Circunscripción 1 · Arica y Parinacota",
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Dieta mensual (bruta y líquida)": "https://www.senado.cl/transparencia/dietas",
+    "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
+    "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
+   }
+  },
+  {
+   "id": "S32",
+   "camara": "Senado",
+   "nombre": "Iván Moreira Barros",
+   "apellidos": "Moreira Barros",
+   "partido": "Unión Demócrata Independiente",
+   "territorio": "Circunscripción 13 · Los Lagos",
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Dieta mensual (bruta y líquida)": "https://www.senado.cl/transparencia/dietas",
+    "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
+    "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
+   }
+  },
+  {
+   "id": "S33",
+   "camara": "Senado",
+   "nombre": "Daniel Núñez Arancibia",
+   "apellidos": "Núñez Arancibia",
+   "partido": "Partido Comunista",
+   "territorio": "Circunscripción 5 · Coquimbo",
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Dieta mensual (bruta y líquida)": "https://www.senado.cl/transparencia/dietas",
+    "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
+    "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
+   }
+  },
+  {
+   "id": "S34",
+   "camara": "Senado",
+   "nombre": "Paulina Núñez Urrutia",
+   "apellidos": "Núñez Urrutia",
+   "partido": "Renovación Nacional",
+   "territorio": "Circunscripción 3 · Antofagasta",
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Dieta mensual (bruta y líquida)": "https://www.senado.cl/transparencia/dietas",
+    "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
+    "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
+   }
+  },
+  {
+   "id": "S35",
+   "camara": "Senado",
+   "nombre": "Ximena Ordenes Neira",
+   "apellidos": "Ordenes Neira",
+   "partido": "Independiente",
+   "territorio": "Circunscripción 14 · Aysén del General Carlos Ibáñez del Campo",
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Dieta mensual (bruta y líquida)": "https://www.senado.cl/transparencia/dietas",
+    "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
+    "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
+   }
+  },
+  {
+   "id": "S36",
+   "camara": "Senado",
+   "nombre": "Manuel José Ossandón Irarrázabal",
+   "apellidos": "Ossandón Irarrázabal",
+   "partido": "Renovación Nacional",
+   "territorio": "Circunscripción 7 · Metropolitana de Santiago",
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Dieta mensual (bruta y líquida)": "https://www.senado.cl/transparencia/dietas",
+    "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
+    "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
+   }
+  },
+  {
+   "id": "S37",
+   "camara": "Senado",
+   "nombre": "Claudia Pascual Grau",
+   "apellidos": "Pascual Grau",
+   "partido": "Partido Comunista",
+   "territorio": "Circunscripción 7 · Metropolitana de Santiago",
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Dieta mensual (bruta y líquida)": "https://www.senado.cl/transparencia/dietas",
+    "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
+    "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
+   }
+  },
+  {
+   "id": "S38",
+   "camara": "Senado",
+   "nombre": "Yasna Provoste Campillay",
+   "apellidos": "Provoste Campillay",
+   "partido": "Partido Demócrata Cristiano",
+   "territorio": "Circunscripción 4 · Atacama",
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Dieta mensual (bruta y líquida)": "https://www.senado.cl/transparencia/dietas",
+    "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
+    "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
+   }
+  },
+  {
+   "id": "S39",
+   "camara": "Senado",
+   "nombre": "Gastón Saavedra Chandía",
+   "apellidos": "Saavedra Chandía",
+   "partido": "Partido Socialista",
+   "territorio": "Circunscripción 10 · Biobío",
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Dieta mensual (bruta y líquida)": "https://www.senado.cl/transparencia/dietas",
+    "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
+    "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
+   }
+  },
+  {
+   "id": "S40",
+   "camara": "Senado",
+   "nombre": "Beatriz Sánchez Muñoz",
+   "apellidos": "Sánchez Muñoz",
+   "partido": "Frente Amplio",
+   "territorio": "Circunscripción 9 · Maule",
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Dieta mensual (bruta y líquida)": "https://www.senado.cl/transparencia/dietas",
+    "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
+    "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
+   }
+  },
+  {
+   "id": "S41",
+   "camara": "Senado",
+   "nombre": "Gustavo Sanhueza Dueñas",
+   "apellidos": "Sanhueza Dueñas",
+   "partido": "Unión Demócrata Independiente",
+   "territorio": "Circunscripción 16 · Ñuble",
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Dieta mensual (bruta y líquida)": "https://www.senado.cl/transparencia/dietas",
+    "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
+    "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
+   }
+  },
+  {
+   "id": "S42",
+   "camara": "Senado",
+   "nombre": "Alejandra Sepúlveda Orbenes",
+   "apellidos": "Sepúlveda Orbenes",
+   "partido": "Independiente",
+   "territorio": "Circunscripción 8 · Libertador General Bernardo O'Higgins",
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Dieta mensual (bruta y líquida)": "https://www.senado.cl/transparencia/dietas",
+    "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
+    "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
+   }
+  },
+  {
+   "id": "S43",
+   "camara": "Senado",
+   "nombre": "Arturo Squella Ovalle",
+   "apellidos": "Squella Ovalle",
+   "partido": "Partido Republicano",
+   "territorio": "Circunscripción 6 · Valparaíso",
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Dieta mensual (bruta y líquida)": "https://www.senado.cl/transparencia/dietas",
+    "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
+    "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
+   }
+  },
+  {
+   "id": "S44",
+   "camara": "Senado",
+   "nombre": "Renzo Trisotti Martínez",
+   "apellidos": "Trisotti Martínez",
+   "partido": "Partido Republicano",
+   "territorio": "Circunscripción 2 · Tarapacá",
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Dieta mensual (bruta y líquida)": "https://www.senado.cl/transparencia/dietas",
+    "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
+    "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
+   }
+  },
+  {
+   "id": "S45",
+   "camara": "Senado",
+   "nombre": "Ignacio Urrutia Bonilla",
+   "apellidos": "Urrutia Bonilla",
+   "partido": "Partido Republicano",
+   "territorio": "Circunscripción 9 · Maule",
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Dieta mensual (bruta y líquida)": "https://www.senado.cl/transparencia/dietas",
+    "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
+    "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
+   }
+  },
+  {
+   "id": "S46",
+   "camara": "Senado",
+   "nombre": "Enrique Van Rysselberghe Herrera",
+   "apellidos": "Rysselberghe Herrera",
+   "partido": "Unión Demócrata Independiente",
+   "territorio": "Circunscripción 10 · Biobío",
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Dieta mensual (bruta y líquida)": "https://www.senado.cl/transparencia/dietas",
+    "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
+    "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
+   }
+  },
+  {
+   "id": "S47",
+   "camara": "Senado",
+   "nombre": "Esteban Velásquez Núñez",
+   "apellidos": "Velásquez Núñez",
+   "partido": "Federación Regionalista Verde Social",
+   "territorio": "Circunscripción 3 · Antofagasta",
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Dieta mensual (bruta y líquida)": "https://www.senado.cl/transparencia/dietas",
+    "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
+    "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
+   }
+  },
+  {
+   "id": "S48",
+   "camara": "Senado",
+   "nombre": "Cristian Vial Maceratta",
+   "apellidos": "Vial Maceratta",
+   "partido": "Independiente",
+   "territorio": "Circunscripción 9 · Maule",
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Dieta mensual (bruta y líquida)": "https://www.senado.cl/transparencia/dietas",
+    "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
+    "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
+   }
+  },
+  {
+   "id": "S49",
+   "camara": "Senado",
+   "nombre": "Paulina Vodanovic Rojas",
+   "apellidos": "Vodanovic Rojas",
+   "partido": "Partido Socialista",
+   "territorio": "Circunscripción 9 · Maule",
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Dieta mensual (bruta y líquida)": "https://www.senado.cl/transparencia/dietas",
+    "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
+    "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
+   }
+  },
+  {
+   "id": "S50",
+   "camara": "Senado",
+   "nombre": "Matías Walker Prieto",
+   "apellidos": "Walker Prieto",
+   "partido": "Demócratas",
+   "territorio": "Circunscripción 5 · Coquimbo",
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Dieta mensual (bruta y líquida)": "https://www.senado.cl/transparencia/dietas",
+    "Gastos operacionales": "https://www.senado.cl/transparencia/gastos-operacionales-senadores",
+    "Personal de apoyo": "https://www.senado.cl/personal-de-apoyo"
+   }
+  },
+  {
+   "id": "D843",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "RENÉ MANUEL GARCÍA GARCÍA",
+   "apellidos": "GARCÍA GARCÍA",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=843"
+   }
+  },
+  {
+   "id": "D915",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "Germán Verdugo Soto",
+   "apellidos": "Verdugo Soto",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=915"
+   }
+  },
+  {
+   "id": "D1009",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "JORGE ALESSANDRI VERGARA",
+   "apellidos": "ALESSANDRI VERGARA",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1009"
+   }
+  },
+  {
+   "id": "D1012",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "BORIS BARRERA MORENO",
+   "apellidos": "BARRERA MORENO",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1012"
+   }
+  },
+  {
+   "id": "D1015",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "JORGE BRITO HASBÚN",
+   "apellidos": "BRITO HASBÚN",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1015"
+   }
+  },
+  {
+   "id": "D1017",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "ÁLVARO CARTER FERNÁNDEZ",
+   "apellidos": "CARTER FERNÁNDEZ",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1017"
+   }
+  },
+  {
+   "id": "D1025",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "CATALINA DEL REAL MIHOVILOVIC",
+   "apellidos": "DEL REAL MIHOVILOVIC",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1025"
+   }
+  },
+  {
+   "id": "D1038",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "MARCOS ILABACA CERDA",
+   "apellidos": "ILABACA CERDA",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1038"
+   }
+  },
+  {
+   "id": "D1044",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "RAÚL LEIVA CARVAJAL",
+   "apellidos": "LEIVA CARVAJAL",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1044"
+   }
+  },
+  {
+   "id": "D1056",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "EMILIA NUYADO ANCAPICHÚN",
+   "apellidos": "NUYADO ANCAPICHÚN",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1056"
+   }
+  },
+  {
+   "id": "D1065",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "GUILLERMO RAMÍREZ DIEZ",
+   "apellidos": "RAMÍREZ DIEZ",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1065"
+   }
+  },
+  {
+   "id": "D1073",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "JUAN SANTANA CASTILLO",
+   "apellidos": "SANTANA CASTILLO",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1073"
+   }
+  },
+  {
+   "id": "D1074",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "MARISELA SANTIBÁÑEZ NOVOA",
+   "apellidos": "SANTIBÁÑEZ NOVOA",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1074"
+   }
+  },
+  {
+   "id": "D1075",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "DIEGO SCHALPER SEPÚLVEDA",
+   "apellidos": "SCHALPER SEPÚLVEDA",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1075"
+   }
+  },
+  {
+   "id": "D1086",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "GONZALO WINTER ETCHEBERRY",
+   "apellidos": "WINTER ETCHEBERRY",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1086"
+   }
+  },
+  {
+   "id": "D1099",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "JAIME RAFAEL RICARDO ARAYA GUERRERO",
+   "apellidos": "ARAYA GUERRERO",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1099"
+   }
+  },
+  {
+   "id": "D1102",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "ROBERTO ARROYO MUÑOZ",
+   "apellidos": "ARROYO MUÑOZ",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1102"
+   }
+  },
+  {
+   "id": "D1104",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "CHIARA BARCHIESI CHÁVEZ",
+   "apellidos": "BARCHIESI CHÁVEZ",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1104"
+   }
+  },
+  {
+   "id": "D1105",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "HECTOR ALEJANDRO BARRÍA ÁNGULO",
+   "apellidos": "BARRÍA ÁNGULO",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1105"
+   }
+  },
+  {
+   "id": "D1110",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "CARLOS BIANCHI CHELECH",
+   "apellidos": "BIANCHI CHELECH",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1110"
+   }
+  },
+  {
+   "id": "D1116",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "FELIPE CAMAÑO CÁRDENAS",
+   "apellidos": "CAMAÑO CÁRDENAS",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1116"
+   }
+  },
+  {
+   "id": "D1119",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "SARA CONCHA SMITH",
+   "apellidos": "CONCHA SMITH",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1119"
+   }
+  },
+  {
+   "id": "D1122",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "LUIS ALBERTO CUELLO PEÑA Y LILLO",
+   "apellidos": "CUELLO PEÑA Y LILLO",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1122"
+   }
+  },
+  {
+   "id": "D1131",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "MAURO GONZÁLEZ VILLARROEL",
+   "apellidos": "GONZÁLEZ VILLARROEL",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1131"
+   }
+  },
+  {
+   "id": "D1132",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "JORGE GUZMÁN ZEPEDA",
+   "apellidos": "GUZMÁN ZEPEDA",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1132"
+   }
+  },
+  {
+   "id": "D1140",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "DANIEL LILAYU VIVANCO",
+   "apellidos": "LILAYU VIVANCO",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1140"
+   }
+  },
+  {
+   "id": "D1141",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "LUIS MALLA VALENZUELA",
+   "apellidos": "MALLA VALENZUELA",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1141"
+   }
+  },
+  {
+   "id": "D1148",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "JAVIERA MORALES ALVARADO",
+   "apellidos": "MORALES ALVARADO",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1148"
+   }
+  },
+  {
+   "id": "D1152",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "GLORIA NAVEILLAN ARRIAGADA",
+   "apellidos": "NAVEILLAN ARRIAGADA",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1152"
+   }
+  },
+  {
+   "id": "D1159",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "LORENA PIZARRO SIERRA",
+   "apellidos": "PIZARRO SIERRA",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1159"
+   }
+  },
+  {
+   "id": "D1165",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "AGUSTÍN ROMERO LEIVA",
+   "apellidos": "ROMERO LEIVA",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1165"
+   }
+  },
+  {
+   "id": "D1171",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "EMILIA SCHNEIDER VIDELA",
+   "apellidos": "SCHNEIDER VIDELA",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1171"
+   }
+  },
+  {
+   "id": "D1172",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "STEPHAN SCHUBERT RUBIO",
+   "apellidos": "SCHUBERT RUBIO",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1172"
+   }
+  },
+  {
+   "id": "D1174",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "MARCO ANTONIO SULANTAY OLIVARES",
+   "apellidos": "SULANTAY OLIVARES",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1174"
+   }
+  },
+  {
+   "id": "D1175",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "CRISTIÁN TAPIA RAMOS",
+   "apellidos": "TAPIA RAMOS",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1175"
+   }
+  },
+  {
+   "id": "D1183",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "FLOR WEISSE NOVOA",
+   "apellidos": "WEISSE NOVOA",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1183"
+   }
+  },
+  {
+   "id": "D1184",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "Roberto Celedón Fernández",
+   "apellidos": "Celedón Fernández",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1184"
+   }
+  },
+  {
+   "id": "D1186",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "IGNACIO JAIME ACHURRA DIAZ",
+   "apellidos": "ACHURRA DIAZ",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1186"
+   }
+  },
+  {
+   "id": "D1190",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "ENRIQUE ALEJANDRO BASSALETTI RIESS",
+   "apellidos": "BASSALETTI RIESS",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1190"
+   }
+  },
+  {
+   "id": "D1191",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "VALENTINA JULIET BECERRA PEÑA",
+   "apellidos": "BECERRA PEÑA",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1191"
+   }
+  },
+  {
+   "id": "D1195",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "CARLOS JOSÉ CARVAJAL GALLARDO",
+   "apellidos": "CARVAJAL GALLARDO",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1195"
+   }
+  },
+  {
+   "id": "D1199",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "JAIME COLOMA ÁLAMOS",
+   "apellidos": "COLOMA ÁLAMOS",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1199"
+   }
+  },
+  {
+   "id": "D1204",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "FRANCISCO JAVIER CRISÓSTOMO LLANOS",
+   "apellidos": "CRISÓSTOMO LLANOS",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1204"
+   }
+  },
+  {
+   "id": "D1203",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "SEBASTIÁN CRISTOFFANINI JARAQUEMADA",
+   "apellidos": "CRISTOFFANINI JARAQUEMADA",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1203"
+   }
+  },
+  {
+   "id": "D1208",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "JORGE ELÍAS GREGORIO DÍAZ IBARRA",
+   "apellidos": "DÍAZ IBARRA",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1208"
+   }
+  },
+  {
+   "id": "D1211",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "SOFÍA ALEJANDRA GONZÁLEZ CORTÉS",
+   "apellidos": "GONZÁLEZ CORTÉS",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1211"
+   }
+  },
+  {
+   "id": "D1212",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "ERICH CHRIST GROHS MARÍN",
+   "apellidos": "GROHS MARÍN",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1212"
+   }
+  },
+  {
+   "id": "D1217",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "PIER GIUSEPPE KARLEZI HAZLEBY",
+   "apellidos": "KARLEZI HAZLEBY",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1217"
+   }
+  },
+  {
+   "id": "D1220",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "LEANDRO JORGE KUNSTMANN COLLADO",
+   "apellidos": "KUNSTMANN COLLADO",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1220"
+   }
+  },
+  {
+   "id": "D1222",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "ANDREA JACQUELINE MACÍAS PALMA",
+   "apellidos": "MACÍAS PALMA",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1222"
+   }
+  },
+  {
+   "id": "D1223",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "HANS ALBERTO MAROWSKI CUEVAS",
+   "apellidos": "MAROWSKI CUEVAS",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1223"
+   }
+  },
+  {
+   "id": "D1225",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "CRISTIAN ENRIQUE MENCHACA PINOCHET",
+   "apellidos": "MENCHACA PINOCHET",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1225"
+   }
+  },
+  {
+   "id": "D1230",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "ALEX MANUEL NAHUELQUIN NAHUELQUIN",
+   "apellidos": "NAHUELQUIN NAHUELQUIN",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1230"
+   }
+  },
+  {
+   "id": "D1236",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "PAULA ANDREA OLMOS CONTRERAS",
+   "apellidos": "OLMOS CONTRERAS",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1236"
+   }
+  },
+  {
+   "id": "D1241",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "PATRICIO ALFONSO PINILLA VALENCIA",
+   "apellidos": "PINILLA VALENCIA",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1241"
+   }
+  },
+  {
+   "id": "D1242",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "RODRIGO ALBERTO RAMÍREZ PARRA",
+   "apellidos": "RAMÍREZ PARRA",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1242"
+   }
+  },
+  {
+   "id": "D1232",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "CRISTIAN ANDRÉS NEIRA MARTÍNEZ",
+   "apellidos": "NEIRA MARTÍNEZ",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1232"
+   }
+  },
+  {
+   "id": "D1243",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "TAMARA ALEJANDRA RAMÍREZ RAMÍREZ",
+   "apellidos": "RAMÍREZ RAMÍREZ",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1243"
+   }
+  },
+  {
+   "id": "D1061",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "ANDREA PARRA SAUTEREL",
+   "apellidos": "PARRA SAUTEREL",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1061"
+   }
+  },
+  {
+   "id": "D1213",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "IRACÍ LUIZA HASSLER JACOB",
+   "apellidos": "HASSLER JACOB",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1213"
+   }
+  },
+  {
+   "id": "D1193",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "PATRICIO ANTONIO BRIONES MOLLER",
+   "apellidos": "BRIONES MOLLER",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1193"
+   }
+  },
+  {
+   "id": "D1259",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "JUAN MARCELO VALENZUELA HENRIQUEZ",
+   "apellidos": "VALENZUELA HENRIQUEZ",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1259"
+   }
+  },
+  {
+   "id": "D803",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "RENÉ ALINCO BUSTOS",
+   "apellidos": "ALINCO BUSTOS",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=803"
+   }
+  },
+  {
+   "id": "D1021",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "ANDRÉS CELIS MONTT",
+   "apellidos": "CELIS MONTT",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1021"
+   }
+  },
+  {
+   "id": "D1059",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "XIMENA OSSANDÓN IRARRÁZABAL",
+   "apellidos": "OSSANDÓN IRARRÁZABAL",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1059"
+   }
+  },
+  {
+   "id": "D1087",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "GAEL YEOMANS ARAYA",
+   "apellidos": "YEOMANS ARAYA",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1087"
+   }
+  },
+  {
+   "id": "D1114",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "FELIX ELLIOT BUGUEÑO SOTELO",
+   "apellidos": "BUGUEÑO SOTELO",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1114"
+   }
+  },
+  {
+   "id": "D1133",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "JUAN IRARRÁZAVAL ROSSEL",
+   "apellidos": "IRARRÁZAVAL ROSSEL",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1133"
+   }
+  },
+  {
+   "id": "D1153",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "COCA ERICKA ÑANCO VÁSQUEZ",
+   "apellidos": "ÑANCO VÁSQUEZ",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1153"
+   }
+  },
+  {
+   "id": "D1177",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "CAROLINA TELLO ROJAS",
+   "apellidos": "TELLO ROJAS",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1177"
+   }
+  },
+  {
+   "id": "D1194",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "DANIEL EDUARDO BUSTOS LEAL",
+   "apellidos": "BUSTOS LEAL",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1194"
+   }
+  },
+  {
+   "id": "D1240",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "ZANDRA ESTHER PARISI FERNÁNDEZ",
+   "apellidos": "PARISI FERNÁNDEZ",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1240"
+   }
+  },
+  {
+   "id": "D1107",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "MARIA FRANCISCA BELLO CAMPOS",
+   "apellidos": "BELLO CAMPOS",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1107"
+   }
+  },
+  {
+   "id": "D1205",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "CARLOS CÉSAR LUIS CUADRADO PRATS",
+   "apellidos": "CUADRADO PRATS",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1205"
+   }
+  },
+  {
+   "id": "D1250",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "BERNARDO ANTONIO SALINAS MAYA",
+   "apellidos": "SALINAS MAYA",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1250"
+   }
+  },
+  {
+   "id": "D1216",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "STEPHANIE JÉLDREZ ORTIZ",
+   "apellidos": "JÉLDREZ ORTIZ",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1216"
+   }
+  },
+  {
+   "id": "D1150",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "BENJAMÍN MORENO BASCUR",
+   "apellidos": "MORENO BASCUR",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1150"
+   }
+  },
+  {
+   "id": "D1256",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "TATIANA KARINA URRUTIA HERRERA",
+   "apellidos": "URRUTIA HERRERA",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1256"
+   }
+  },
+  {
+   "id": "D986",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "MARCELA HERNANDO PÉREZ",
+   "apellidos": "HERNANDO PÉREZ",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=986"
+   }
+  },
+  {
+   "id": "D1077",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "RAÚL SOTO MARDONES",
+   "apellidos": "SOTO MARDONES",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1077"
+   }
+  },
+  {
+   "id": "D1170",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "LUIS SÁNCHEZ OSSA",
+   "apellidos": "SÁNCHEZ OSSA",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1170"
+   }
+  },
+  {
+   "id": "D1028",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "EDUARDO DURÁN SALINAS",
+   "apellidos": "DURÁN SALINAS",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1028"
+   }
+  },
+  {
+   "id": "D1117",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "IRENE NATHALIE CASTILLO ROJAS",
+   "apellidos": "CASTILLO ROJAS",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1117"
+   }
+  },
+  {
+   "id": "D1181",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "NELSON VENEGAS SALAZAR",
+   "apellidos": "VENEGAS SALAZAR",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1181"
+   }
+  },
+  {
+   "id": "D1229",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "JAVIER ANTONIO MUÑOZ RIQUELME",
+   "apellidos": "MUÑOZ RIQUELME",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1229"
+   }
+  },
+  {
+   "id": "D1214",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "CONSTANZA VERÓNICA HUBE PORTUS",
+   "apellidos": "HUBE PORTUS",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1214"
+   }
+  },
+  {
+   "id": "D872",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "JAIME MULET MARTÍNEZ",
+   "apellidos": "MULET MARTÍNEZ",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=872"
+   }
+  },
+  {
+   "id": "D1054",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "FRANCESCA MUÑOZ GONZÁLEZ",
+   "apellidos": "MUÑOZ GONZÁLEZ",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1054"
+   }
+  },
+  {
+   "id": "D1100",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "CRISTIÁN ARAYA LERDO DE TEJADA",
+   "apellidos": "ARAYA LERDO DE TEJADA",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1100"
+   }
+  },
+  {
+   "id": "D1142",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "DANIEL MANOUCHEHRI LOBOS",
+   "apellidos": "MANOUCHEHRI LOBOS",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1142"
+   }
+  },
+  {
+   "id": "D1178",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "HÉCTOR ULLOA AGUILERA",
+   "apellidos": "ULLOA AGUILERA",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1178"
+   }
+  },
+  {
+   "id": "D1202",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "EDUARDO ANDRÉS CRETTON REBOLLEDO",
+   "apellidos": "CRETTON REBOLLEDO",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1202"
+   }
+  },
+  {
+   "id": "D1233",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "RICARDO ANDRÉS NEUMANN BERTÍN",
+   "apellidos": "NEUMANN BERTÍN",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1233"
+   }
+  },
+  {
+   "id": "D815",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "SERGIO BOBADILLA MUÑOZ",
+   "apellidos": "BOBADILLA MUÑOZ",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=815"
+   }
+  },
+  {
+   "id": "D1013",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "ALEJANDRO BERNALES MALDONADO",
+   "apellidos": "BERNALES MALDONADO",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1013"
+   }
+  },
+  {
+   "id": "D1039",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "PAMELA JILES MORENO",
+   "apellidos": "JILES MORENO",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1039"
+   }
+  },
+  {
+   "id": "D1062",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "JOANNA PÉREZ OLEA",
+   "apellidos": "PÉREZ OLEA",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1062"
+   }
+  },
+  {
+   "id": "D1082",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "CRISTÓBAL URRUTICOECHEA RÍOS",
+   "apellidos": "URRUTICOECHEA RÍOS",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1082"
+   }
+  },
+  {
+   "id": "D1108",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "JUAN CARLOS BELTRAN SILVA",
+   "apellidos": "BELTRAN SILVA",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1108"
+   }
+  },
+  {
+   "id": "D1128",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "ANA MARÍA GAZMURI VIEIRA",
+   "apellidos": "GAZMURI VIEIRA",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1128"
+   }
+  },
+  {
+   "id": "D1146",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "JOSE CARLOS MEZA PEREIRA",
+   "apellidos": "MEZA PEREIRA",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1146"
+   }
+  },
+  {
+   "id": "D1166",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "NATALIA ANGELICA ROMERO TALGUIA",
+   "apellidos": "ROMERO TALGUIA",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1166"
+   }
+  },
+  {
+   "id": "D1176",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "HOTUITI TEAO DRAGO",
+   "apellidos": "TEAO DRAGO",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1176"
+   }
+  },
+  {
+   "id": "D1188",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "MARCOS PATRICIO BARRAZA GOMEZ",
+   "apellidos": "BARRAZA GOMEZ",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1188"
+   }
+  },
+  {
+   "id": "D1197",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "CARLOS LUIS CHANDÍA ALARCÓN",
+   "apellidos": "CHANDÍA ALARCÓN",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1197"
+   }
+  },
+  {
+   "id": "D1206",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "CAROLINA ELSA ICELA CUCUMIDES CALDERÓN",
+   "apellidos": "CUCUMIDES CALDERÓN",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1206"
+   }
+  },
+  {
+   "id": "D1218",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "JOSÉ ANTONIO KAST ADRIASOLA",
+   "apellidos": "KAST ADRIASOLA",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1218"
+   }
+  },
+  {
+   "id": "D1228",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "PAULINA ANDREA MUÑOZ MINTE",
+   "apellidos": "MUÑOZ MINTE",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1228"
+   }
+  },
+  {
+   "id": "D1238",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "ÁLVARO ÁNDRÉS ORTIZ VERA",
+   "apellidos": "ORTIZ VERA",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1238"
+   }
+  },
+  {
+   "id": "D1198",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "PAZ CHARPENTIER RAJCEVICH",
+   "apellidos": "CHARPENTIER RAJCEVICH",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1198"
+   }
+  },
+  {
+   "id": "D1234",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "MARIO ANTONIO OLAVARRÍA RODRÍGUEZ",
+   "apellidos": "OLAVARRÍA RODRÍGUEZ",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1234"
+   }
+  },
+  {
+   "id": "D1127",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "LORENA FRIES MONLEÓN",
+   "apellidos": "FRIES MONLEÓN",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1127"
+   }
+  },
+  {
+   "id": "D1143",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "CRISTÓBAL MARTÍNEZ RAMÍREZ",
+   "apellidos": "MARTÍNEZ RAMÍREZ",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1143"
+   }
+  },
+  {
+   "id": "D1157",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "MARLENE PÉREZ CARTES",
+   "apellidos": "PÉREZ CARTES",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1157"
+   }
+  },
+  {
+   "id": "D1173",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "DANIELA SERRANO SALAZAR",
+   "apellidos": "SERRANO SALAZAR",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1173"
+   }
+  },
+  {
+   "id": "D1180",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "CONSUELO VELOSO ÁVILA",
+   "apellidos": "VELOSO ÁVILA",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1180"
+   }
+  },
+  {
+   "id": "D1187",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "CARLO ALEJANDRO ANTONIO ARQUEROS PIZARRO",
+   "apellidos": "ARQUEROS PIZARRO",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1187"
+   }
+  },
+  {
+   "id": "D1192",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "LILIAN ALEJANDRA BETANCURT DELGADO",
+   "apellidos": "BETANCURT DELGADO",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1192"
+   }
+  },
+  {
+   "id": "D1196",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "PRISCILLA ELENA CASTILLO GERLI",
+   "apellidos": "CASTILLO GERLI",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1196"
+   }
+  },
+  {
+   "id": "D1201",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "FLOR ROSSANY CONTRERAS VIVALLO",
+   "apellidos": "CONTRERAS VIVALLO",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1201"
+   }
+  },
+  {
+   "id": "D1210",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "GUSTAVO ADOLFO GATICA VILLARROEL",
+   "apellidos": "GATICA VILLARROEL",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1210"
+   }
+  },
+  {
+   "id": "D1219",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "TOMÁS WALTER RAFAEL KAST SOMMERHOFF",
+   "apellidos": "KAST SOMMERHOFF",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1219"
+   }
+  },
+  {
+   "id": "D1224",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "CRISTIAN ANDRÉS MELLA ANDAUR",
+   "apellidos": "MELLA ANDAUR",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1224"
+   }
+  },
+  {
+   "id": "D1227",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "CLAUDIA PATRICIA MORA VEGA",
+   "apellidos": "MORA VEGA",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1227"
+   }
+  },
+  {
+   "id": "D1231",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "XIMENA ANDREA NARANJO PINTO",
+   "apellidos": "NARANJO PINTO",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1231"
+   }
+  },
+  {
+   "id": "D1235",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "JAVIER IGNACIO OLIVARES AVENDAÑO",
+   "apellidos": "OLIVARES AVENDAÑO",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1235"
+   }
+  },
+  {
+   "id": "D1239",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "FABIÁN MAURICIO OSSANDÓN BRICEÑO",
+   "apellidos": "OSSANDÓN BRICEÑO",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1239"
+   }
+  },
+  {
+   "id": "D1189",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "JAIME ANDRÉS BASSA MERCADO",
+   "apellidos": "BASSA MERCADO",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1189"
+   }
+  },
+  {
+   "id": "D1200",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "CRISTIAN ALEJANDRO CONTRERAS RADOVIC",
+   "apellidos": "CONTRERAS RADOVIC",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1200"
+   }
+  },
+  {
+   "id": "D1244",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "CLAUDIA ELENA REYES LARENAS",
+   "apellidos": "REYES LARENAS",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1244"
+   }
+  },
+  {
+   "id": "D1245",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "ALEJANDRO GABRIEL RIQUELME DUCCI",
+   "apellidos": "RIQUELME DUCCI",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1245"
+   }
+  },
+  {
+   "id": "D1246",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "JOSÉ ANTONIO RIVAS VILLALOBOS",
+   "apellidos": "RIVAS VILLALOBOS",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1246"
+   }
+  },
+  {
+   "id": "D1247",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "JAVIERA VALENTINA RODRÍGUEZ PASCUAL",
+   "apellidos": "RODRÍGUEZ PASCUAL",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1247"
+   }
+  },
+  {
+   "id": "D1248",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "FELIPE ROSS CORREA",
+   "apellidos": "ROSS CORREA",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1248"
+   }
+  },
+  {
+   "id": "D1249",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "OMAR RASHID SABAT GUZMÁN",
+   "apellidos": "SABAT GUZMÁN",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1249"
+   }
+  },
+  {
+   "id": "D1251",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "MACARENA EUGENIA SANTELICES CAÑAS",
+   "apellidos": "SANTELICES CAÑAS",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1251"
+   }
+  },
+  {
+   "id": "D1252",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "CONSTANZA GABRIELA SCHONHAUT SOTO",
+   "apellidos": "SCHONHAUT SOTO",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1252"
+   }
+  },
+  {
+   "id": "D1253",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "FERNANDO UGARTE TEJEDA",
+   "apellidos": "UGARTE TEJEDA",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1253"
+   }
+  },
+  {
+   "id": "D1254",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "IGNACIO JOSÉ URCULLÚ CLÈMENT-LUND",
+   "apellidos": "URCULLÚ CLÈMENT-LUND",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1254"
+   }
+  },
+  {
+   "id": "D1255",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "EILEEN PATRICIA URQUETA ROJAS",
+   "apellidos": "URQUETA ROJAS",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1255"
+   }
+  },
+  {
+   "id": "D1257",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "ALEJANDRA VALDEBENITO TORRES",
+   "apellidos": "VALDEBENITO TORRES",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1257"
+   }
+  },
+  {
+   "id": "D1258",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "GUILLERMO VICTORIANO VALDÉS CARMONA",
+   "apellidos": "VALDÉS CARMONA",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1258"
+   }
+  },
+  {
+   "id": "D1260",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "CÉSAR IGNACIO VALENZUELA MAASS",
+   "apellidos": "VALENZUELA MAASS",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1260"
+   }
+  },
+  {
+   "id": "D1261",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "DANIEL ELÍAS VALENZUELA SALAZAR",
+   "apellidos": "VALENZUELA SALAZAR",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1261"
+   }
+  },
+  {
+   "id": "D1262",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "DIEGO ALFONSO VERGARA RODRÍGUEZ",
+   "apellidos": "VERGARA RODRÍGUEZ",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1262"
+   }
+  },
+  {
+   "id": "D1182",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "SEBASTIÁN VIDELA CASTILLO",
+   "apellidos": "VIDELA CASTILLO",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1182"
+   }
+  },
+  {
+   "id": "D1263",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "SEBASTIÁN NICOLÁS ZAMORA SOTO",
+   "apellidos": "ZAMORA SOTO",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1263"
+   }
+  },
+  {
+   "id": "D1264",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "FERNANDO JORGE ZAMORANO PERALTA",
+   "apellidos": "ZAMORANO PERALTA",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1264"
+   }
+  },
+  {
+   "id": "D1209",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "MATÍAS JOSÉ FERNÁNDEZ HARTWIG",
+   "apellidos": "FERNÁNDEZ HARTWIG",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1209"
+   }
+  },
+  {
+   "id": "D1221",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "BENJAMÍN ISRAEL LORCA INZUNZA",
+   "apellidos": "LORCA INZUNZA",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1221"
+   }
+  },
+  {
+   "id": "D1226",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "JOSÉ FRANCISCO JUAN DIEGO MONTALVA FEUERHAKE",
+   "apellidos": "MONTALVA FEUERHAKE",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1226"
+   }
+  },
+  {
+   "id": "D1237",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "FRANCISCO JAVIER ORREGO GUTIÉRREZ",
+   "apellidos": "ORREGO GUTIÉRREZ",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1237"
+   }
+  },
+  {
+   "id": "D1060",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "LUIS PARDO SÁINZ",
+   "apellidos": "PARDO SÁINZ",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1060"
+   }
+  },
+  {
+   "id": "D1207",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "VALENTINA BELÉN CÁCERES MONSÁLVEZ",
+   "apellidos": "CÁCERES MONSÁLVEZ",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1207"
+   }
+  },
+  {
+   "id": "D1215",
+   "camara": "Cámara de Diputadas y Diputados",
+   "nombre": "ALVARO ARTURO JOFRÉ CACERES",
+   "apellidos": "JOFRÉ CACERES",
+   "partido": "Independiente",
+   "territorio": null,
+   "dieta_bruta": 8239091,
+   "enlaces": {
+    "Gastos operacionales, personal de apoyo y asesorías": "https://www.camara.cl/diputados/detalle/gastosoperacionales.aspx?prmId=1215"
+   }
+  }
+ ]
+}
