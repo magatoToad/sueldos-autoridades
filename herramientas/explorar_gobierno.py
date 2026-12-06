@@ -18,7 +18,7 @@ from autoridades_locales import filas_csv, log, numero, periodo, plano, titulo  
 
 SALIDA = Path(__file__).resolve().parent.parent / "explorar"
 CLAVES = ("ministr", "subsecretari", "secretario regional", "secretaria regional", "seremi",
-          "delegad", "gobernador", "gobernadora", "jefe de servicio", "jefa de servicio")
+          "delegad", "gobernador", "gobernadora")
 ARCHIVOS = ("TA_PersonalPlanta.csv", "TA_PersonalContrata.csv", "TA_Otras_autoridades.csv")
 
 
@@ -36,22 +36,26 @@ def main():
                 n += 1
                 if cabecera is None:
                     cabecera = list(f.keys())
+                    cols = [k for k in cabecera if k and re.search(r"cargo|estamento|funci|calificaci", k, re.I)]
                     log(f"  columnas: {cabecera}")
+                    log(f"  columnas de cargo: {cols}")
                 if n % 2_000_000 == 0:
                     log(f"  {n:,} filas, {time.time() - t0:.0f} s")
+                todo = " | ".join(f.get(k) or "" for k in cols).lower()
+                # filtro rápido sin normalizar; luego se confirma con el texto normalizado
+                if not ("minist" in todo or "subsecret" in todo or "seremi" in todo or "regional" in todo
+                        or "delegad" in todo or "gobernad" in todo):
+                    continue
+                todo = plano(todo)
+                if not any(c in todo for c in CLAVES) or "ministro de fe" in todo:
+                    continue
                 org = f.get("organismo_nombre") or ""
                 if plano(org).startswith(("municipalidad", "ilustre municipalidad", "corporacion", "servicio de salud")):
-                    continue
-                textos = [v for k, v in f.items() if k and isinstance(v, str)
-                          and re.search(r"cargo|estamento|funci|calificaci", k, re.I)]
-                todo = plano(" | ".join(textos))
-                if not any(c in todo for c in CLAVES) or "ministro de fe" in todo:
                     continue
                 per = periodo(f)
                 if not per:
                     continue
-                clave = " || ".join([org] + [f"{k}={v}" for k, v in f.items()
-                                             if k and re.search(r"cargo|estamento|funci|calificaci", k, re.I)])
+                clave = " || ".join([org] + [f"{k}={f.get(k)}" for k in cols])
                 cuenta[clave] += 1
                 if len(muestras[clave]) < 3:
                     muestras[clave].append({
