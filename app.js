@@ -101,6 +101,8 @@
     },
 
     alcaldes: {
+      grupo: "municipales",
+      pestana: "Alcaldes",
       archivo: "alcaldes.json",
       cifra: (j) => `${j.alcaldes.length} comunas con datos`,
       filas: (j) => j.alcaldes,
@@ -108,6 +110,7 @@
       buscarEn: (p) => `${p.comuna} ${p.nombre} ${p.partido || ""}`,
       filtros: () => [
         { id: "region", etiqueta: "Región", valor: (p) => p.region },
+        { id: "comuna", etiqueta: "Comuna", valor: (p) => p.comuna, depende: "region" },
         { id: "partido", etiqueta: "Partido", valor: (p) => p.partido || "Sin dato" },
       ],
       encabezado: (j) => `
@@ -148,6 +151,8 @@
     },
 
     concejales: {
+      grupo: "municipales",
+      pestana: "Concejales",
       archivo: "concejales.json",
       cifra: (j) => `${j.concejales.length} concejales en ${j.comunas} comunas`,
       filas: (j) => j.concejales,
@@ -230,9 +235,18 @@
 
   // ------------------------------------------------------------------ cifras del selector
 
-  Object.entries(VISTAS).forEach(([clave, v]) => cargar(v.archivo).then((j) => {
+  // alcaldes y concejales comparten una sola opción («municipales»)
+  const enGrupo = (g) => Object.entries(VISTAS).filter(([, v]) => v.grupo === g);
+  Object.entries(VISTAS).filter(([, v]) => !v.grupo).forEach(([clave, v]) => cargar(v.archivo).then((j) => {
     $(`cifra-${clave}`).textContent = j ? v.cifra(j) : "Datos en preparación";
   }));
+  Promise.all(enGrupo("municipales").map(([, v]) => cargar(v.archivo))).then(([a, c]) => {
+    $("cifra-municipales").textContent = [a && `${a.alcaldes.length} alcaldes`, c && `${c.concejales.length} concejales`]
+      .filter(Boolean).join(" · ") || "Datos en preparación";
+  });
+
+  // filtros que se conservan al cambiar entre alcaldes y concejales
+  const memoria = { grupo: null, valores: {} };
 
   // ------------------------------------------------------------------ navegación
 
@@ -245,7 +259,7 @@
   function mostrar() {
     const clave = location.hash.slice(1);
     document.querySelectorAll(".opcion").forEach((a) => {
-      const activa = a.dataset.vista === clave;
+      const activa = a.dataset.vista.split(" ").includes(clave);
       a.classList.toggle("activa", activa);
       a.setAttribute("aria-selected", activa);
     });
@@ -274,12 +288,17 @@
     let orden = { ...v.orden };
     v._j = j;
 
-    $("vista").innerHTML = `
+    const pestanas = v.grupo ? `
+      <div class="subopciones" role="tablist" aria-label="Qué autoridad municipal ver">
+        ${enGrupo(v.grupo).map(([clave, h]) => `<a class="subopcion ${h === v ? "activa" : ""}" href="#${clave}" role="tab" aria-selected="${h === v}">${h.pestana}</a>`).join("")}
+      </div>` : "";
+
+    $("vista").innerHTML = `${pestanas}
       <div class="vista-encabezado">${v.encabezado(j)}</div>
       <div class="resumen">${v.resumen(j).map(tarjeta).join("")}</div>
       ${v.extra ? v.extra(j) : ""}
       <div class="filtros">
-        <label class="buscar"><span>Buscar</span><input id="f-buscar" type="search" placeholder="Escribe un nombre${v === VISTAS.alcaldes || v === VISTAS.concejales ? ", comuna o partido" : " o partido"}" autocomplete="off"></label>
+        <label class="buscar"><span>Buscar</span><input id="f-buscar" type="search" placeholder="Escribe un nombre${v.grupo ? ", comuna o partido" : " o partido"}" autocomplete="off"></label>
         ${filtros.map((f) => `<label><span>${f.etiqueta}</span><select id="f-${f.id}"><option value="">Todas</option>${f.opciones.map((o) => `<option>${esc(o)}</option>`).join("")}</select></label>`).join("")}
         <label><span>Ordenar por</span><select id="f-orden">${v.columnas.map((c, i) => c.campo
           ? `<option value="${i}" ${c.campo === orden.campo ? "selected" : ""}>${esc(c.t)}</option>` : "").join("")}</select></label>
@@ -313,14 +332,33 @@
         || `<tr><td colspan="${v.columnas.length}" class="izq sin-dato">No hay resultados con esos filtros.</td></tr>`;
     };
 
-    $("f-buscar").addEventListener("input", pintarFilas);
-    filtros.forEach((f) => $(`f-${f.id}`).addEventListener("input", () => {
-      // un filtro dependiente (comuna) solo ofrece opciones del filtro padre (región)
-      filtros.filter((h) => h.depende === f.id).forEach((h) => {
-        const padre = $(`f-${f.id}`).value;
-        const ops = [...new Set(filas.filter((p) => !padre || f.valor(p) === padre).map(h.valor))].sort((a, b) => a.localeCompare(b, "es"));
-        $(`f-${h.id}`).innerHTML = `<option value="">Todas</option>` + ops.map((o) => `<option>${esc(o)}</option>`).join("");
+    // un filtro dependiente (comuna) solo ofrece opciones del filtro padre (región)
+    const actualizarDependientes = (f) => filtros.filter((h) => h.depende === f.id).forEach((h) => {
+      const padre = $(`f-${f.id}`).value;
+      const ops = [...new Set(filas.filter((p) => !padre || f.valor(p) === padre).map(h.valor))].sort((a, b) => a.localeCompare(b, "es"));
+      $(`f-${h.id}`).innerHTML = `<option value="">Todas</option>` + ops.map((o) => `<option>${esc(o)}</option>`).join("");
+    });
+    const recordar = () => {
+      if (!v.grupo) return;
+      memoria.grupo = v.grupo;
+      memoria.valores.buscar = $("f-buscar").value;
+      filtros.forEach((f) => { memoria.valores[f.id] = $(`f-${f.id}`).value; });
+    };
+
+    // al pasar de alcaldes a concejales (o al revés) se mantiene lo que se había elegido
+    if (v.grupo && memoria.grupo === v.grupo) {
+      $("f-buscar").value = memoria.valores.buscar || "";
+      filtros.forEach((f) => {
+        const el = $(`f-${f.id}`), val = memoria.valores[f.id];
+        if (val && [...el.options].some((o) => o.value === val)) el.value = val;
+        actualizarDependientes(f);
       });
+    }
+
+    $("f-buscar").addEventListener("input", () => { recordar(); pintarFilas(); });
+    filtros.forEach((f) => $(`f-${f.id}`).addEventListener("input", () => {
+      actualizarDependientes(f);
+      recordar();
       pintarFilas();
     }));
     const numerico = (campo) => filas.some((p) => typeof p[campo] === "number");

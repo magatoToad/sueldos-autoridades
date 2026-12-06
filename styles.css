@@ -24,7 +24,7 @@ a { color: var(--acento); }
 /* ---------- selector de autoridades ---------- */
 .selector { margin-top: -48px; }
 .selector-titulo { font-size: .95rem; font-weight: 600; color: #fff; margin: 0 0 10px; }
-.opciones { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.opciones { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
 .opcion {
   display: grid; grid-template-columns: auto 1fr; grid-template-rows: auto auto auto; column-gap: 12px;
   background: var(--papel); border: 2px solid var(--linea); border-radius: var(--radio);
@@ -90,6 +90,7 @@ td.enlaces a::after { content: " ↗"; font-size: .75em; }
 
 @media (max-width: 1000px) {
   .opciones { grid-template-columns: repeat(2, 1fr); }
+  .opciones .opcion:last-child { grid-column: 1 / -1; }
 }
 @media (max-width: 760px) {
   .opciones { grid-template-columns: 1fr; gap: 10px; }
@@ -155,3 +156,20 @@ tbody tr:hover td.fija { background: #fafbfd; }
   .desglose summary { text-align: right; }
 }
 .aviso { display: block; font-size: .72rem; color: #9a5b00; }
+
+/* cambio entre alcaldes y concejales dentro de la misma opción */
+.subopciones {
+  display: inline-flex; gap: 4px; padding: 4px; margin-bottom: 18px;
+  background: var(--papel); border: 1px solid var(--linea); border-radius: 999px;
+}
+.subopcion {
+  padding: 8px 20px; border-radius: 999px; text-decoration: none; font-weight: 600; font-size: .95rem;
+  color: var(--suave); transition: background .15s, color .15s;
+}
+.subopcion:hover { color: var(--tinta); background: var(--acento-claro); }
+.subopcion:focus-visible { outline: 3px solid var(--acento); outline-offset: 2px; }
+.subopcion.activa { background: var(--acento); color: #fff; }
+@media (max-width: 760px) {
+  .subopciones { display: flex; }
+  .subopcion { flex: 1; text-align: center; padding: 10px 12px; }
+}
