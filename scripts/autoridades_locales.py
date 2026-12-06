@@ -10,7 +10,12 @@ su reutilización:
     mayoría de los alcaldes. Se lee en streaming y solo se guardan las filas
     de alcaldes de municipalidades.
 
-Escribe data/alcaldes.json, data/consejeros.json y data/concejales.json.
+En la misma lectura del archivo de planta se extraen las autoridades de gobierno
+central y regional (ministros, subsecretarios, SEREMIs, delegados presidenciales
+y gobernadores regionales; ver gobierno.py).
+
+Escribe data/alcaldes.json, data/consejeros.json, data/concejales.json,
+data/gobierno.json y data/regionales.json.
 """
 from __future__ import annotations
 
@@ -168,6 +173,9 @@ def mejor(actual, nuevo):
 
 
 def main():
+    import gobierno  # aquí y no arriba: gobierno.py usa funciones de este módulo
+    autoridades: dict[tuple, dict] = {}
+    rapido = ("minist", "subsecret", "seremi", "secretari", "delegad", "gobernad")
     alcaldes: dict[str, dict] = {}
     consejeros: dict[tuple, dict] = {}
     concejales: dict[tuple, dict] = {}
@@ -232,9 +240,14 @@ def main():
         if n % 2_000_000 == 0:
             log(f"  {n:,} filas, {len(alcaldes)} alcaldes, {time.time() - t0:.0f} s")
         org = f.get("organismo_nombre") or ""
-        if not org.lower().lstrip().startswith(("municipalidad", "ilustre municipalidad")):
-            continue
         est, cargo = f.get("Tipo Estamento") or "", f.get("Tipo cargo") or ""
+        if not org.lower().lstrip().startswith(("municipalidad", "ilustre municipalidad")):
+            bajo = (cargo + " " + est).lower()
+            if any(x in bajo for x in rapido) and (cat := gobierno.clasificar(f)):
+                if r := gobierno.registro(f, cat):
+                    k = gobierno.clave(r)
+                    autoridades[k] = gobierno.mejor(autoridades.get(k), r)
+            continue
         if not es_alcalde(cargo, est):
             continue
         per = periodo(f)
@@ -252,8 +265,30 @@ def main():
     for c, k in cargos_alcalde.most_common(15):
         log(f"  {k:6d}  {c}")
 
-    # Solo datos de los últimos 12 meses (evita mostrar autoridades de periodos anteriores)
+    # Gobierno central y regional: se publica aunque falle lo municipal
     hoy = dt.date.today()
+    ahora = dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat()
+    fuente = "https://opendata.portaltransparencia.cl/dataset/transparencia-activa-publicada-en-el-portal"
+    # solo quien aparece en los últimos 8 meses
+    m = hoy.year * 12 + hoy.month - 1 - 8
+    gob = gobierno.procesar(autoridades, (m // 12, m % 12 + 1))
+    log("Gobierno: " + ", ".join(f"{len(v)} {k}" for k, v in gob.items()))
+    # se publican por separado: si un grupo viene incompleto se conservan los datos del mes anterior
+    if len(gob["ministros"]) >= 10 and len(gob["subsecretarios"]) >= 15:
+        (DATA / "gobierno.json").write_text(json.dumps(
+            {"generado": ahora, "fuente": fuente, "ministros": gob["ministros"], "subsecretarios": gob["subsecretarios"]},
+            ensure_ascii=False, indent=1), encoding="utf-8")
+    else:
+        log("AVISO: pocos ministros o subsecretarios; no se actualiza gobierno.json")
+    if len(gob["seremis"]) >= 80 and len(gob["gobernadores"]) >= 8:
+        (DATA / "regionales.json").write_text(json.dumps(
+            {"generado": ahora, "fuente": fuente, "gobernadores": gob["gobernadores"],
+             "delegados": gob["delegados"], "seremis": gob["seremis"]},
+            ensure_ascii=False, indent=1), encoding="utf-8")
+    else:
+        log("AVISO: pocos SEREMIs o gobernadores; no se actualiza regionales.json")
+
+    # Solo datos de los últimos 12 meses (evita mostrar autoridades de periodos anteriores)
     limite = (hoy.year - 1, hoy.month)
     lista_a = sorted((a for a in alcaldes.values() if tuple(a["periodo"]) >= limite),
                      key=lambda x: (x["region"], x["comuna"]))
@@ -283,11 +318,10 @@ def main():
             x.pop(k)  # sin campos vacíos para aligerar los archivos
         x["fuente"] = FICHA.format(codigo=x["codigo"])
     log(f"Resultado: {len(lista_a)} alcaldes, {len(lista_c)} consejeros regionales, {len(lista_k)} concejales")
+
     if len(lista_a) < 50 or len(lista_c) < 50 or len(lista_k) < 300:
         raise RuntimeError("muy pocos registros; no se publica")
 
-    ahora = dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat()
-    fuente = "https://opendata.portaltransparencia.cl/dataset/transparencia-activa-publicada-en-el-portal"
     (DATA / "alcaldes.json").write_text(json.dumps(
         {"generado": ahora, "fuente": fuente, "total_comunas": 345, "alcaldes": lista_a},
         ensure_ascii=False, indent=1), encoding="utf-8")

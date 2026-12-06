@@ -29,6 +29,106 @@
       ${/[a-záéíóúñ]{4}/i.test(p.asignaciones_txt || "") ? `<li class="txt">El bruto incluye: ${esc(p.asignaciones_txt)}</li>` : ""}</ul></details>`;
   };
 
+
+  // ------------------------------------------------------------------ gobierno central y regional
+  // Todas salen del personal de planta informado por cada organismo y comparten forma.
+
+  function vistasGobierno() {
+    const resumenMontos = (lista, plural) => {
+      const ok = lista.filter((a) => a.bruta);
+      const max = ok.reduce((a, b) => (b.bruta > (a?.bruta || 0) ? b : a), null);
+      const min = ok.reduce((a, b) => (b.bruta < (a?.bruta || Infinity) ? b : a), null);
+      return [
+        [`${plural} con datos`, lista.length, "Según lo informado este año"],
+        ["Promedio bruto mensual", ok.length ? CLP.format(promedio(ok.map((a) => a.bruta))) : "—", "Incluye asignaciones del cargo"],
+        ["Más alto", max ? CLP.format(max.bruta) : "—", max ? esc(max.nombre) : ""],
+        ["Más bajo", min ? CLP.format(min.bruta) : "—", min ? esc(min.nombre) : ""],
+      ];
+    };
+    const encabezado = (titulo, intro) => (j) => `
+      <h2>${titulo}</h2>
+      <p class="vista-intro">${intro}</p>
+      <p class="actualizado">Datos revisados el <strong>${fecha(j.generado)}</strong> ·
+      Fuente: ${enlace(j.fuente, "datos abiertos del Portal de Transparencia")}</p>`;
+    const columnas = (segunda) => [
+      { t: "Nombre", campo: "nombre", izq: true, fija: true, html: (p) => `<strong>${esc(p.nombre)}</strong><span class="sub">${esc(p.cargo)}</span>` },
+      segunda,
+      { t: "Bruto mensual", campo: "bruta", html: (p) => `${plata(p.bruta)}<span class="sub">${mes(p.periodo)}${p.grado ? ` · grado ${esc(p.grado)}` : ""}</span>` },
+      { t: "Líquido", campo: "liquida", html: (p) => `<strong>${plata(p.liquida)}</strong>` },
+      { t: "Bonos y extras", campo: "extras", html: (p) => (p.extras ? plata(p.extras) : `<span class="sin-dato">—</span>`) },
+      { t: "Total bruto del mes", campo: "total_bruto", html: (p) => `${plata(p.total_bruto ?? p.bruta)}${desgloseAlcalde(p)}` },
+      { t: "Fuente", izq: true, clase: "enlaces", html: (p) => enlace(p.fuente, "Transparencia del organismo") },
+    ];
+    const colOrganismo = { t: "Organismo", campo: "organismo", izq: true, html: (p) => esc(p.organismo) };
+    const colRegion = (sub) => ({ t: "Región", campo: "region", izq: true, html: (p) => `${esc(p.region)}${sub && sub(p) ? `<span class="sub">${esc(sub(p))}</span>` : ""}` });
+    const notasComunes = `
+      <li><strong>Remuneración bruta:</strong> total antes de impuestos y cotizaciones, con las asignaciones del cargo incluidas. El <strong>líquido</strong> es lo que efectivamente se recibe, según lo informa el organismo. En «ver detalle» se ven los bonos, horas extra y viáticos informados aparte.</li>
+      <li>Se muestra a quien ocupa el cargo como titular. Las subrogancias (cargos marcados «(S)» o «subrogante») no se incluyen.</li>
+      <li>Cada fila muestra el mes más reciente que publicó el organismo, por eso los meses pueden diferir.</li>
+      <li>Si una autoridad no aparece, es porque su organismo no la informó como personal de planta en los datos abiertos del Portal de Transparencia, o la informó con un nombre de cargo distinto. La fuente enlazada es la referencia oficial.</li>`;
+    const base = (grupo, pestana, coleccion, singular, plural, corto = plural.toLowerCase()) => ({
+      grupo, pestana,
+      archivo: grupo === "gobierno" ? "gobierno.json" : "regionales.json",
+      filas: (j) => j[coleccion] || [],
+      corto: (j) => `${(j[coleccion] || []).length} ${(j[coleccion] || []).length === 1 ? singular : corto}`,
+      cifra: (j) => `${(j[coleccion] || []).length} ${corto}`,
+      orden: { campo: "bruta", asc: false },
+      resumen: (j) => resumenMontos(j[coleccion] || [], plural),
+    });
+
+    return {
+      ministros: {
+        ...base("gobierno", "Ministros", "ministros", "ministro", "Ministros"),
+        buscarEn: (p) => `${p.nombre} ${p.organismo}`,
+        filtros: () => [],
+        encabezado: encabezado("Ministros y ministras", "Remuneración mensual de quienes encabezan cada ministerio, según lo que informa el propio ministerio por Ley de Transparencia."),
+        columnas: columnas({ ...colOrganismo, t: "Informado por" }),
+        notas: notasComunes,
+      },
+      subsecretarios: {
+        ...base("gobierno", "Subsecretarios", "subsecretarios", "subsecretario", "Subsecretarios"),
+        buscarEn: (p) => `${p.nombre} ${p.organismo}`,
+        filtros: () => [],
+        encabezado: encabezado("Subsecretarios y subsecretarias", "Remuneración mensual de quienes dirigen cada subsecretaría, la segunda autoridad de cada ministerio."),
+        columnas: columnas({ ...colOrganismo, t: "Subsecretaría" }),
+        notas: notasComunes,
+      },
+      gobernadores: {
+        ...base("regionales", "Gobernadores", "gobernadores", "gobernador", "Gobernadores"),
+        orden: { campo: "region", asc: true },
+        buscarEn: (p) => `${p.nombre} ${p.region}`,
+        filtros: () => [{ id: "region", etiqueta: "Región", valor: (p) => p.region }],
+        encabezado: encabezado("Gobernadores regionales", "Remuneración mensual de los gobernadores regionales, electos por votación popular, según lo informa cada gobierno regional."),
+        columnas: columnas(colRegion()),
+        notas: notasComunes,
+      },
+      delegados: {
+        ...base("regionales", "Delegados presidenciales", "delegados", "delegado presidencial", "Delegados", "delegados presidenciales"),
+        orden: { campo: "region", asc: true },
+        buscarEn: (p) => `${p.nombre} ${p.region} ${p.cargo}`,
+        filtros: () => [
+          { id: "region", etiqueta: "Región", valor: (p) => p.region },
+          { id: "tipo", etiqueta: "Tipo", valor: (p) => p.tipo, opciones: ["Regional", "Provincial"] },
+        ],
+        encabezado: encabezado("Delegados presidenciales", "Los delegados presidenciales representan al Presidente de la República en cada región y provincia. Son designados, no electos."),
+        columnas: columnas(colRegion((p) => p.tipo && `Delegación ${p.tipo.toLowerCase()}`)),
+        notas: notasComunes,
+      },
+      seremis: {
+        ...base("regionales", "SEREMIs", "seremis", "SEREMI", "SEREMIs", "SEREMIs"),
+        orden: { campo: "region", asc: true },
+        buscarEn: (p) => `${p.nombre} ${p.region} ${p.organismo} ${p.cargo}`,
+        filtros: () => [
+          { id: "region", etiqueta: "Región", valor: (p) => p.region },
+          { id: "organismo", etiqueta: "Organismo", valor: (p) => p.organismo },
+        ],
+        encabezado: encabezado("Secretarios regionales ministeriales (SEREMIs)", "Cada ministerio tiene un secretario regional ministerial en cada región. Los informa la subsecretaría o el ministerio del que dependen."),
+        columnas: columnas(colRegion((p) => p.organismo)),
+        notas: notasComunes,
+      },
+    };
+  }
+
   // ------------------------------------------------------------------ vistas
 
   const VISTAS = {
@@ -105,6 +205,7 @@
       pestana: "Alcaldes",
       archivo: "alcaldes.json",
       cifra: (j) => `${j.alcaldes.length} comunas con datos`,
+      corto: (j) => `${j.alcaldes.length} alcaldes`,
       filas: (j) => j.alcaldes,
       orden: { campo: "bruta", asc: false },
       buscarEn: (p) => `${p.comuna} ${p.nombre} ${p.partido || ""}`,
@@ -155,6 +256,7 @@
       pestana: "Concejales",
       archivo: "concejales.json",
       cifra: (j) => `${j.concejales.length} concejales en ${j.comunas} comunas`,
+      corto: (j) => `${j.concejales.length} concejales`,
       filas: (j) => j.concejales,
       orden: { campo: "comuna", asc: true },
       buscarEn: (p) => `${p.comuna} ${p.nombre} ${p.partido || ""}`,
@@ -198,11 +300,15 @@
     },
 
     consejeros: {
+      grupo: "regionales",
+      pestana: "Consejeros regionales",
+      posicion: 9,
       archivo: "consejeros.json",
       cifra: (j) => `${j.consejeros.length} consejeros con datos`,
+      corto: (j) => `${j.consejeros.length} consejeros`,
       filas: (j) => j.consejeros,
       orden: { campo: "region", asc: true },
-      buscarEn: (p) => p.nombre,
+      buscarEn: (p) => `${p.nombre} ${p.region}`,
       filtros: () => [{ id: "region", etiqueta: "Región", valor: (p) => p.region }],
       encabezado: (j) => `
         <h2>Consejeros regionales</h2>
@@ -231,18 +337,23 @@
         <li>Por eso la dieta cambia de un mes a otro según la asistencia. Cada fila muestra el mes más reciente que publicó el gobierno regional.</li>
         <li>Si falta algún consejero, es porque su gobierno regional no lo informó en los datos abiertos del Portal de Transparencia.</li>`,
     },
+    ...vistasGobierno(),
   };
 
   // ------------------------------------------------------------------ cifras del selector
 
   // alcaldes y concejales comparten una sola opción («municipales»)
-  const enGrupo = (g) => Object.entries(VISTAS).filter(([, v]) => v.grupo === g);
+  const enGrupo = (g) => Object.entries(VISTAS).filter(([, v]) => v.grupo === g)
+    .sort(([, a], [, b]) => (a.posicion || 0) - (b.posicion || 0));
   Object.entries(VISTAS).filter(([, v]) => !v.grupo).forEach(([clave, v]) => cargar(v.archivo).then((j) => {
     $(`cifra-${clave}`).textContent = j ? v.cifra(j) : "Datos en preparación";
   }));
-  Promise.all(enGrupo("municipales").map(([, v]) => cargar(v.archivo))).then(([a, c]) => {
-    $("cifra-municipales").textContent = [a && `${a.alcaldes.length} alcaldes`, c && `${c.concejales.length} concejales`]
-      .filter(Boolean).join(" · ") || "Datos en preparación";
+  [...new Set(Object.values(VISTAS).map((v) => v.grupo).filter(Boolean))].forEach((g) => {
+    const vistas = enGrupo(g).map(([, v]) => v);
+    Promise.all(vistas.map((v) => cargar(v.archivo))).then((js) => {
+      $(`cifra-${g}`).textContent = js.map((j, i) => j && (vistas[i].filas(j) || []).length && vistas[i].corto(j))
+        .filter(Boolean).join(" · ") || "Datos en preparación";
+    });
   });
 
   // filtros que se conservan al cambiar entre alcaldes y concejales
@@ -298,7 +409,7 @@
       <div class="resumen">${v.resumen(j).map(tarjeta).join("")}</div>
       ${v.extra ? v.extra(j) : ""}
       <div class="filtros">
-        <label class="buscar"><span>Buscar</span><input id="f-buscar" type="search" placeholder="Escribe un nombre${v.grupo ? ", comuna o partido" : " o partido"}" autocomplete="off"></label>
+        <label class="buscar"><span>Buscar</span><input id="f-buscar" type="search" placeholder="Escribe un nombre${v.grupo === "municipales" ? ", comuna o partido" : v.grupo ? ", región u organismo" : " o partido"}" autocomplete="off"></label>
         ${filtros.map((f) => `<label><span>${f.etiqueta}</span><select id="f-${f.id}"><option value="">Todas</option>${f.opciones.map((o) => `<option>${esc(o)}</option>`).join("")}</select></label>`).join("")}
         <label><span>Ordenar por</span><select id="f-orden">${v.columnas.map((c, i) => c.campo
           ? `<option value="${i}" ${c.campo === orden.campo ? "selected" : ""}>${esc(c.t)}</option>` : "").join("")}</select></label>
@@ -350,7 +461,11 @@
       $("f-buscar").value = memoria.valores.buscar || "";
       filtros.forEach((f) => {
         const el = $(`f-${f.id}`), val = memoria.valores[f.id];
-        if (val && [...el.options].some((o) => o.value === val)) el.value = val;
+        if (val && ![...el.options].some((o) => o.value === val)) {
+          // sin datos para esa opción en esta pestaña: se mantiene y la tabla lo dice
+          el.insertAdjacentHTML("beforeend", `<option>${esc(val)}</option>`);
+        }
+        if (val) el.value = val;
         actualizarDependientes(f);
       });
     }
