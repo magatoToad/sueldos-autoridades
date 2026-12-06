@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-06T13:19:26+00:00",
+ "generado": "2026-12-06T13:25:36+00:00",
  "fuente": "https://opendata.portaltransparencia.cl/dataset/transparencia-activa-publicada-en-el-portal",
  "ministros": [
   {
@@ -16,6 +16,7 @@
     5
    ],
    "total_bruto": 5097951,
+   "revisar": true,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AG001"
   },
   {
@@ -31,6 +32,7 @@
     10
    ],
    "total_bruto": 9371632,
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AF001"
   },
   {
@@ -47,6 +49,7 @@
     10
    ],
    "total_bruto": 8500189,
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AR001"
   },
   {
@@ -63,6 +66,7 @@
     10
    ],
    "total_bruto": 8500189,
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/BD001"
   },
   {
@@ -78,6 +82,7 @@
     10
    ],
    "total_bruto": 8500189,
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AH001"
   },
   {
@@ -93,6 +98,7 @@
     10
    ],
    "total_bruto": 8500189,
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AJ001"
   },
   {
@@ -108,6 +114,7 @@
     10
    ],
    "total_bruto": 8500189,
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AU002"
   },
   {
@@ -124,6 +131,7 @@
     10
    ],
    "total_bruto": 9371632,
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AE001"
   },
   {
@@ -140,23 +148,8 @@
     10
    ],
    "total_bruto": 8500189,
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AK001"
-  },
-  {
-   "codigo": "AM001",
-   "organismo": "Subsecretaría de Obras Públicas",
-   "region": "Metropolitana de Santiago",
-   "nombre": "Carlos Martin Arrau Garciahuidobro",
-   "cargo": "Ministro",
-   "grado": "B",
-   "bruta": 5381170,
-   "liquida": 4348113,
-   "periodo": [
-    2026,
-    5
-   ],
-   "total_bruto": 5381170,
-   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AM001"
   },
   {
    "codigo": "AB091",
@@ -171,6 +164,7 @@
     10
    ],
    "total_bruto": 8500189,
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB091"
   },
   {
@@ -187,6 +181,7 @@
     10
    ],
    "total_bruto": 8500189,
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AO001"
   },
   {
@@ -202,6 +197,7 @@
     10
    ],
    "total_bruto": 8500189,
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AN001"
   },
   {
@@ -217,6 +213,7 @@
     10
    ],
    "total_bruto": 8500189,
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AP001"
   },
   {
@@ -234,6 +231,7 @@
    ],
    "viaticos": 196714,
    "total_bruto": 8500189,
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/BB001"
   },
   {
@@ -251,6 +249,7 @@
    ],
    "viaticos": 105819,
    "total_bruto": 8496584,
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/BA001"
   },
   {
@@ -266,6 +265,7 @@
     10
    ],
    "total_bruto": 9371632,
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB001"
   },
   {
@@ -282,6 +282,7 @@
    ],
    "viaticos": 2722976,
    "total_bruto": 8500189,
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AW002"
   },
   {
@@ -297,6 +298,7 @@
     10
    ],
    "total_bruto": 8500189,
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AL001"
   },
   {
@@ -313,6 +315,7 @@
     10
    ],
    "total_bruto": 9371632,
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AD022"
   },
   {
@@ -328,6 +331,7 @@
     4
    ],
    "total_bruto": 8496584,
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/BC001"
   }
  ],
@@ -346,6 +350,7 @@
     10
    ],
    "total_bruto": 5011897,
+   "revisar": true,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AG001"
   },
   {
@@ -361,6 +366,7 @@
     10
    ],
    "total_bruto": 8325480,
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AF001"
   },
   {
@@ -377,6 +383,7 @@
     10
    ],
    "total_bruto": 7913526,
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AR001"
   },
   {
@@ -393,6 +400,7 @@
     10
    ],
    "total_bruto": 7913526,
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/BD001"
   },
   {
@@ -409,6 +417,7 @@
     10
    ],
    "total_bruto": 8325480,
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AD021"
   },
   {
@@ -426,6 +435,7 @@
    ],
    "viaticos": 47594,
    "total_bruto": 7910058,
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AK012"
   },
   {
@@ -442,6 +452,7 @@
    ],
    "viaticos": 393428,
    "total_bruto": 8325480,
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB002"
   },
   {
@@ -458,6 +469,7 @@
    ],
    "viaticos": 214598,
    "total_bruto": 7913526,
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AH001"
   },
   {
@@ -473,6 +485,7 @@
     10
    ],
    "total_bruto": 7913526,
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AJ001"
   },
   {
@@ -488,6 +501,7 @@
     10
    ],
    "total_bruto": 7913526,
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AJ014"
   },
   {
@@ -505,6 +519,7 @@
    ],
    "viaticos": 214602,
    "total_bruto": 7913526,
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AJ025"
   },
   {
@@ -520,6 +535,7 @@
     10
    ],
    "total_bruto": 7913526,
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AU002"
   },
   {
@@ -536,6 +552,7 @@
     10
    ],
    "total_bruto": 8325480,
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AE001"
   },
   {
@@ -552,6 +569,7 @@
     10
    ],
    "total_bruto": 7913526,
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AK001"
   },
   {
@@ -568,6 +586,7 @@
     10
    ],
    "total_bruto": 4554112,
+   "revisar": true,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AS001"
   },
   {
@@ -584,6 +603,7 @@
     10
    ],
    "total_bruto": 7913526,
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AM001"
   },
   {
@@ -599,6 +619,7 @@
     10
    ],
    "total_bruto": 7913526,
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB091"
   },
   {
@@ -615,6 +636,7 @@
     10
    ],
    "total_bruto": 7913526,
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AO002"
   },
   {
@@ -631,6 +653,7 @@
     10
    ],
    "total_bruto": 7913526,
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AO001"
   },
   {
@@ -647,6 +670,7 @@
     10
    ],
    "total_bruto": 8325480,
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/BE001"
   },
   {
@@ -663,6 +687,7 @@
     10
    ],
    "total_bruto": 7913526,
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AI008"
   },
   {
@@ -680,6 +705,7 @@
    ],
    "viaticos": 143064,
    "total_bruto": 7913526,
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AN002"
   },
   {
@@ -695,6 +721,7 @@
     10
    ],
    "total_bruto": 7913526,
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AN001"
   },
   {
@@ -711,6 +738,7 @@
    ],
    "viaticos": 768976,
    "total_bruto": 7913526,
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AH011"
   },
   {
@@ -726,6 +754,7 @@
     10
    ],
    "total_bruto": 7913525,
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AP001"
   },
   {
@@ -743,6 +772,7 @@
    ],
    "viaticos": 35766,
    "total_bruto": 7913526,
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/BB001"
   },
   {
@@ -760,6 +790,7 @@
    ],
    "viaticos": 464962,
    "total_bruto": 7848339,
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AI009"
   },
   {
@@ -776,6 +807,7 @@
    ],
    "viaticos": 125182,
    "total_bruto": 8325480,
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB001"
   },
   {
@@ -792,6 +824,7 @@
    ],
    "viaticos": 160948,
    "total_bruto": 7913526,
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AW002"
   },
   {
@@ -808,6 +841,7 @@
     10
    ],
    "total_bruto": 7910058,
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/BC002"
   },
   {
@@ -823,6 +857,7 @@
     10
    ],
    "total_bruto": 7913526,
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AL001"
   },
   {
@@ -840,6 +875,7 @@
    ],
    "viaticos": 232485,
    "total_bruto": 8325480,
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AD022"
   },
   {
@@ -855,6 +891,7 @@
     10
    ],
    "total_bruto": 7913526,
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AH002"
   },
   {
@@ -870,6 +907,7 @@
     4
    ],
    "total_bruto": 7910058,
+   "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/BC001"
   }
  ]
