@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05T02:45:39+00:00",
+ "generado": "2026-12-06T13:19:26+00:00",
  "fuente": "https://opendata.portaltransparencia.cl/dataset/transparencia-activa-publicada-en-el-portal",
  "total_comunas": 345,
  "alcaldes": [
@@ -3592,16 +3592,13 @@
    "region": "Metropolitana de Santiago",
    "nombre": "Johnny Hernan Yañez Diaz",
    "cargo": "Alcalde",
-   "bruta": 11984513,
-   "liquida": 8415915,
+   "bruta": 8730398,
+   "liquida": 6224281,
    "periodo": [
     2026,
-    10
+    11
    ],
-   "grado": "2",
-   "bonos": 3254115,
-   "extras": 3254115,
-   "total_bruto": 15238628,
+   "total_bruto": 8730398,
    "revisar": false,
    "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU034",
    "partido": "Independiente",

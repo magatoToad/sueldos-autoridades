@@ -1,0 +1,3038 @@
+{
+ "generado": "2026-12-06T13:19:26+00:00",
+ "fuente": "https://opendata.portaltransparencia.cl/dataset/transparencia-activa-publicada-en-el-portal",
+ "gobernadores": [
+  {
+   "codigo": "AB077",
+   "organismo": "Gobierno Regional de Antofagasta",
+   "region": "Antofagasta",
+   "nombre": "Ricardo Heriberto Diaz Cortes",
+   "cargo": "Gobernador regional",
+   "grado": "1A",
+   "bruta": 9326708,
+   "liquida": 7271612,
+   "periodo": [
+    2026,
+    10
+   ],
+   "viaticos": 1008194,
+   "total_bruto": 9326708,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB077"
+  },
+  {
+   "codigo": "AB075",
+   "organismo": "Gobierno Regional de Arica y Parinacota",
+   "region": "Arica y Parinacota",
+   "nombre": "Diego Jovany Paco Mamani",
+   "cargo": "Gobernador regional",
+   "grado": "1A",
+   "bruta": 9422179,
+   "liquida": 7531349,
+   "periodo": [
+    2026,
+    5
+   ],
+   "viaticos": 459040,
+   "total_bruto": 9422179,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB075"
+  },
+  {
+   "codigo": "AB078",
+   "organismo": "Gobierno Regional de Atacama",
+   "region": "Atacama",
+   "nombre": "Miguel Eduardo Vargas Correa",
+   "cargo": "Gobernador regional",
+   "grado": "1",
+   "bruta": 9274549,
+   "liquida": 7402434,
+   "periodo": [
+    2026,
+    10
+   ],
+   "viaticos": 464962,
+   "total_bruto": 9274549,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB078"
+  },
+  {
+   "codigo": "AB088",
+   "organismo": "Gobierno Regional de Aysén",
+   "region": "Aysén",
+   "nombre": "Marcelo Orlando Santana Vargas",
+   "cargo": "Gobernador regional",
+   "grado": "1A",
+   "bruta": 10109101,
+   "liquida": 8087281,
+   "periodo": [
+    2026,
+    10
+   ],
+   "viaticos": 715324,
+   "total_bruto": 10109101,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB088"
+  },
+  {
+   "codigo": "AB084",
+   "organismo": "Gobierno Regional del Bío Bío",
+   "region": "Biobío",
+   "nombre": "Sergio Giacaman García",
+   "cargo": "Gobernador regional",
+   "grado": "1",
+   "bruta": 9222389,
+   "liquida": 7198876,
+   "periodo": [
+    2026,
+    10
+   ],
+   "viaticos": 143064,
+   "total_bruto": 9222389,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB084"
+  },
+  {
+   "codigo": "AB085",
+   "organismo": "Gobierno Regional de La Araucanía",
+   "region": "La Araucanía",
+   "nombre": "René Fernando Saffirio Espinoza",
+   "cargo": "Gobernador regional",
+   "grado": "1A",
+   "bruta": 9170230,
+   "liquida": 6825685,
+   "periodo": [
+    2026,
+    10
+   ],
+   "viaticos": 214596,
+   "total_bruto": 9170230,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB085"
+  },
+  {
+   "codigo": "AB087",
+   "organismo": "Gobierno Regional de Los Lagos",
+   "region": "Los Lagos",
+   "nombre": "Juan Alejandro Santana Tirachini",
+   "cargo": "Gobernador regional",
+   "grado": "1A",
+   "bruta": 9170228,
+   "liquida": 6977929,
+   "periodo": [
+    2026,
+    10
+   ],
+   "viaticos": 286130,
+   "total_bruto": 9170228,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB087"
+  },
+  {
+   "codigo": "AB086",
+   "organismo": "Gobierno Regional de Los Ríos",
+   "region": "Los Ríos",
+   "nombre": "Luis Alfonso Cuvertino Gómez",
+   "cargo": "Gobernador regional",
+   "grado": "1",
+   "bruta": 9170106,
+   "liquida": 7594138,
+   "periodo": [
+    2026,
+    10
+   ],
+   "bonos": 1560540,
+   "viaticos": 375544,
+   "extras": 1560540,
+   "total_bruto": 10730646,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB086"
+  },
+  {
+   "codigo": "AB089",
+   "organismo": "Gobierno Regional de Magallanes y de la Antártica Chilena",
+   "region": "Magallanes y la Antártica Chilena",
+   "nombre": "Jorge Mauricio Flies Añon",
+   "cargo": "Gobernador regional",
+   "grado": "1A",
+   "bruta": 9743984,
+   "periodo": [
+    2026,
+    10
+   ],
+   "viaticos": 643794,
+   "total_bruto": 9743984,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB089"
+  },
+  {
+   "codigo": "AB083",
+   "organismo": "Gobierno Regional del Maule",
+   "region": "Maule",
+   "nombre": "Pedro Pablo Alvarezsalamanca Ramirez",
+   "cargo": "Gobernador regional",
+   "grado": "1A",
+   "bruta": 9013751,
+   "liquida": 7149371,
+   "periodo": [
+    2026,
+    10
+   ],
+   "viaticos": 178830,
+   "total_bruto": 9013751,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB083"
+  },
+  {
+   "codigo": "AB081",
+   "organismo": "Gobierno Regional Metropolitano de Santiago",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Claudio Benjamin Orrego Larrain",
+   "cargo": "Gobernador regional",
+   "grado": "1A",
+   "bruta": 9010664,
+   "liquida": 6929187,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 9010664,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB081"
+  },
+  {
+   "codigo": "AB082",
+   "organismo": "Gobierno Regional de OHiggins",
+   "region": "O'Higgins",
+   "nombre": "Pablo Manuel Silva Amaya",
+   "cargo": "Gobernador regional",
+   "grado": "No Asimilado a Grado",
+   "bruta": 9013751,
+   "liquida": 6513745,
+   "periodo": [
+    2026,
+    10
+   ],
+   "viaticos": 107298,
+   "total_bruto": 9013751,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB082"
+  },
+  {
+   "codigo": "AB076",
+   "organismo": "Gobierno Regional de Tarapacá",
+   "region": "Tarapacá",
+   "nombre": "José Miguel Carvajal Gallardo",
+   "cargo": "Gobernador regional",
+   "grado": "1A",
+   "bruta": 9431027,
+   "liquida": 7357589,
+   "periodo": [
+    2026,
+    10
+   ],
+   "bonos": 105915,
+   "viaticos": 608026,
+   "extras": 105915,
+   "total_bruto": 9536942,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB076"
+  },
+  {
+   "codigo": "AB098",
+   "organismo": "Gobierno Regional de Ñuble",
+   "region": "Ñuble",
+   "nombre": "Oscar Crisóstomo Llanos",
+   "cargo": "Gobernador regional",
+   "grado": "1A",
+   "bruta": 9170230,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 9170230,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB098"
+  }
+ ],
+ "delegados": [
+  {
+   "codigo": "AB045",
+   "organismo": "Delegación Presidencial Provincial de Curicó",
+   "region": "Maule",
+   "nombre": "Oscar Arturo Aguila Galdames",
+   "cargo": "Delegado presidencial",
+   "grado": "3",
+   "bruta": 4669956,
+   "periodo": [
+    2026,
+    10
+   ],
+   "tipo": "Provincial",
+   "viaticos": 282183,
+   "total_bruto": 4669956,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB045"
+  },
+  {
+   "codigo": "AB021",
+   "organismo": "Delegación Presidencial Regional Metropolitana",
+   "region": "Metropolitana de Santiago",
+   "nombre": "German Codina Powers",
+   "cargo": "Delegado presidencial",
+   "grado": "1A",
+   "bruta": 7754571,
+   "periodo": [
+    2026,
+    8
+   ],
+   "tipo": "Regional",
+   "total_bruto": 7754571,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB021"
+  },
+  {
+   "codigo": "AB044",
+   "organismo": "Delegación Presidencial Provincial de Cardenal Caro",
+   "region": "O'Higgins",
+   "nombre": "Patricio Rodrigo Arenas Roman",
+   "cargo": "Delegado presidencial",
+   "grado": "3",
+   "bruta": 4669956,
+   "periodo": [
+    2026,
+    7
+   ],
+   "tipo": "Provincial",
+   "total_bruto": 4669956,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB044"
+  }
+ ],
+ "seremis": [
+  {
+   "codigo": "AO041",
+   "organismo": "SEREMI de Salud",
+   "region": "Antofagasta",
+   "nombre": "Rodrigo Alejandro Medina Vera",
+   "cargo": "Secretario regional ministerial",
+   "grado": "2",
+   "bruta": 5863219,
+   "liquida": 4792539,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 5863219,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AO041"
+  },
+  {
+   "codigo": "AG001",
+   "organismo": "Subsecretaría General de Gobierno",
+   "region": "Antofagasta",
+   "nombre": "Catalina Paz Gonzalez Gonzalez",
+   "cargo": "Secretario regional ministerial",
+   "grado": "5",
+   "bruta": 4899558,
+   "liquida": 4025570,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4899558,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AG001"
+  },
+  {
+   "codigo": "AR001",
+   "organismo": "Subsecretaría de Agricultura",
+   "region": "Antofagasta",
+   "nombre": "Harry Jensen Pallero Muñoz",
+   "cargo": "Secretario regional ministerial",
+   "grado": "5",
+   "bruta": 4899558,
+   "liquida": 3869614,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4899558,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AR001"
+  },
+  {
+   "codigo": "AQ001",
+   "organismo": "Subsecretaría de Bienes Nacionales",
+   "region": "Antofagasta",
+   "nombre": "Patricio Gustavo Martinez Quinzacara",
+   "cargo": "Secretario regional ministerial",
+   "grado": "5",
+   "bruta": 4899558,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4899558,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AQ001"
+  },
+  {
+   "codigo": "AH001",
+   "organismo": "Subsecretaría de Economía",
+   "region": "Antofagasta",
+   "nombre": "Pablo Felipe Pomareda Echeverría",
+   "cargo": "Secretario regional ministerial",
+   "grado": "5",
+   "bruta": 4747755,
+   "periodo": [
+    2026,
+    10
+   ],
+   "viaticos": 71532,
+   "total_bruto": 4747755,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AH001"
+  },
+  {
+   "codigo": "AU002",
+   "organismo": "Subsecretaría de Energía",
+   "region": "Antofagasta",
+   "nombre": "Alfredo Christopher Hernandez Collao",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 4913506,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4913506,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AU002"
+  },
+  {
+   "codigo": "AS001",
+   "organismo": "Subsecretaría de Minería",
+   "region": "Antofagasta",
+   "nombre": "Jorge Alex Astudillo Godoy",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 5020404,
+   "liquida": 4057797,
+   "periodo": [
+    2026,
+    10
+   ],
+   "viaticos": 143064,
+   "total_bruto": 5020404,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AS001"
+  },
+  {
+   "codigo": "BE001",
+   "organismo": "Subsecretaría de Seguridad Pública",
+   "region": "Antofagasta",
+   "nombre": "Juan Emilio Fernandez Valenzuela",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 7690054,
+   "periodo": [
+    2026,
+    5
+   ],
+   "total_bruto": 7690054,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/BE001"
+  },
+  {
+   "codigo": "AI008",
+   "organismo": "Subsecretaría de Servicios Sociales",
+   "region": "Antofagasta",
+   "nombre": "Carlos Alejandro Figueroa Barrera",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 4913506,
+   "liquida": 4030527,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4913506,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AI008"
+  },
+  {
+   "codigo": "AW002",
+   "organismo": "Subsecretaría del Medio Ambiente",
+   "region": "Antofagasta",
+   "nombre": "Veronica Cecilia Araneda Gomez",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 5475816,
+   "periodo": [
+    2026,
+    10
+   ],
+   "viaticos": 143065,
+   "total_bruto": 5475816,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AW002"
+  },
+  {
+   "codigo": "AL001",
+   "organismo": "Subsecretaría del Trabajo",
+   "region": "Antofagasta",
+   "nombre": "Paola Adriana Solari Montenegro",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 4913506,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4913506,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AL001"
+  },
+  {
+   "codigo": "AO039",
+   "organismo": "SEREMI de Salud",
+   "region": "Arica y Parinacota",
+   "nombre": "Beatriz Oriana Chavez Vicentelo",
+   "cargo": "Secretario regional ministerial",
+   "grado": "2",
+   "bruta": 5085158,
+   "liquida": 4131306,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 5085158,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AO039"
+  },
+  {
+   "codigo": "AG001",
+   "organismo": "Subsecretaría General de Gobierno",
+   "region": "Arica y Parinacota",
+   "nombre": "Pollyana Duendy Alejandra Rivera Bigas",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 5033305,
+   "liquida": 4155785,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 5033305,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AG001"
+  },
+  {
+   "codigo": "AR001",
+   "organismo": "Subsecretaría de Agricultura",
+   "region": "Arica y Parinacota",
+   "nombre": "Christopher Christian Pizarro Schmauck",
+   "cargo": "Secretario regional ministerial",
+   "grado": "5",
+   "bruta": 5014707,
+   "liquida": 4110719,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 5014707,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AR001"
+  },
+  {
+   "codigo": "AQ001",
+   "organismo": "Subsecretaría de Bienes Nacionales",
+   "region": "Arica y Parinacota",
+   "nombre": "Cristian Manuel Pradenas Soto",
+   "cargo": "Secretario regional ministerial",
+   "grado": "5",
+   "bruta": 3677452,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 3677452,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AQ001"
+  },
+  {
+   "codigo": "AH001",
+   "organismo": "Subsecretaría de Economía",
+   "region": "Arica y Parinacota",
+   "nombre": "Romina Cecilia Cifuentes González",
+   "cargo": "Secretario regional ministerial",
+   "grado": "5",
+   "bruta": 5014707,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 5014707,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AH001"
+  },
+  {
+   "codigo": "AU002",
+   "organismo": "Subsecretaría de Energía",
+   "region": "Arica y Parinacota",
+   "nombre": "Carlos Alfredo Ferrada Cabrera",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 5033305,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 5033305,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AU002"
+  },
+  {
+   "codigo": "AE001",
+   "organismo": "Subsecretaría de Hacienda",
+   "region": "Arica y Parinacota",
+   "nombre": "Marcelo Hernán Vergara Albarracin",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 3187758,
+   "liquida": 2622813,
+   "periodo": [
+    2026,
+    7
+   ],
+   "total_bruto": 3187758,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AE001"
+  },
+  {
+   "codigo": "AS001",
+   "organismo": "Subsecretaría de Minería",
+   "region": "Arica y Parinacota",
+   "nombre": "Mauro Sebastian Hidalgo Morales",
+   "cargo": "Secretario regional ministerial",
+   "grado": "5",
+   "bruta": 4726835,
+   "liquida": 3785449,
+   "periodo": [
+    2026,
+    10
+   ],
+   "viaticos": 35766,
+   "total_bruto": 4726835,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AS001"
+  },
+  {
+   "codigo": "BE001",
+   "organismo": "Subsecretaría de Seguridad Pública",
+   "region": "Arica y Parinacota",
+   "nombre": "Pedro Alvarez Ortega",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 5026689,
+   "periodo": [
+    2026,
+    5
+   ],
+   "total_bruto": 5026689,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/BE001"
+  },
+  {
+   "codigo": "AI008",
+   "organismo": "Subsecretaría de Servicios Sociales",
+   "region": "Arica y Parinacota",
+   "nombre": "Paulina Camila Gálvez Melgar",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 5033305,
+   "liquida": 4150005,
+   "periodo": [
+    2026,
+    10
+   ],
+   "viaticos": 35766,
+   "total_bruto": 5033305,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AI008"
+  },
+  {
+   "codigo": "AW002",
+   "organismo": "Subsecretaría del Medio Ambiente",
+   "region": "Arica y Parinacota",
+   "nombre": "Raul Daniel Gil Gonzalez",
+   "cargo": "Secretario regional ministerial",
+   "grado": "5",
+   "bruta": 5577017,
+   "periodo": [
+    2026,
+    10
+   ],
+   "viaticos": 148049,
+   "total_bruto": 5577017,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AW002"
+  },
+  {
+   "codigo": "AL001",
+   "organismo": "Subsecretaría del Trabajo",
+   "region": "Arica y Parinacota",
+   "nombre": "Belen Alejandra Nuñez Ormeño",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 5033305,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 5033305,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AL001"
+  },
+  {
+   "codigo": "AO042",
+   "organismo": "SEREMI de Salud",
+   "region": "Atacama",
+   "nombre": "Silvana Alexis Flores Molina",
+   "cargo": "Secretario regional ministerial",
+   "grado": "2",
+   "bruta": 5796838,
+   "liquida": 4744051,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 5796838,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AO042"
+  },
+  {
+   "codigo": "AG001",
+   "organismo": "Subsecretaría General de Gobierno",
+   "region": "Atacama",
+   "nombre": "Jorge Vicente Diaz Jopia",
+   "cargo": "Secretario regional ministerial",
+   "grado": "6",
+   "bruta": 4825668,
+   "liquida": 3974158,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4825668,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AG001"
+  },
+  {
+   "codigo": "AR001",
+   "organismo": "Subsecretaría de Agricultura",
+   "region": "Atacama",
+   "nombre": "Guillermo Alberto Procuriza Naim",
+   "cargo": "Secretario regional ministerial",
+   "grado": "5",
+   "bruta": 4841984,
+   "liquida": 3959005,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4841984,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AR001"
+  },
+  {
+   "codigo": "AQ001",
+   "organismo": "Subsecretaría de Bienes Nacionales",
+   "region": "Atacama",
+   "nombre": "Joaquín Ignacio Rodriguez Droguett",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 4841984,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4841984,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AQ001"
+  },
+  {
+   "codigo": "AH001",
+   "organismo": "Subsecretaría de Economía",
+   "region": "Atacama",
+   "nombre": "Makarena Isabel Arias Vargas",
+   "cargo": "Secretario regional ministerial",
+   "grado": "5",
+   "bruta": 4841984,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4841984,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AH001"
+  },
+  {
+   "codigo": "AU002",
+   "organismo": "Subsecretaría de Energía",
+   "region": "Atacama",
+   "nombre": "Manuel Humberto Gregorio Nanjari Contreras",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 4853607,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4853607,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AU002"
+  },
+  {
+   "codigo": "AS001",
+   "organismo": "Subsecretaría de Minería",
+   "region": "Atacama",
+   "nombre": "Jonathan Alfredo Carmona Díaz",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 4554112,
+   "liquida": 3676592,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4554112,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AS001"
+  },
+  {
+   "codigo": "BE001",
+   "organismo": "Subsecretaría de Seguridad Pública",
+   "region": "Atacama",
+   "nombre": "Gabriel Ortega Urra",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 4849473,
+   "periodo": [
+    2026,
+    5
+   ],
+   "total_bruto": 4849473,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/BE001"
+  },
+  {
+   "codigo": "AI008",
+   "organismo": "Subsecretaría de Servicios Sociales",
+   "region": "Atacama",
+   "nombre": "Jessica Andrea Gómez Poblete",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 4853607,
+   "liquida": 3970628,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4853607,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AI008"
+  },
+  {
+   "codigo": "AW002",
+   "organismo": "Subsecretaría del Medio Ambiente",
+   "region": "Atacama",
+   "nombre": "David Patricio Olivares Calvo",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 5309018,
+   "periodo": [
+    2026,
+    10
+   ],
+   "viaticos": 356682,
+   "total_bruto": 5309018,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AW002"
+  },
+  {
+   "codigo": "AL001",
+   "organismo": "Subsecretaría del Trabajo",
+   "region": "Atacama",
+   "nombre": "Cristina Alejandra Bravo Bassi",
+   "cargo": "Secretario regional ministerial",
+   "grado": "5",
+   "bruta": 4841984,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4841984,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AL001"
+  },
+  {
+   "codigo": "AO052",
+   "organismo": "SEREMI de Salud",
+   "region": "Aysén",
+   "nombre": "Jorge Alejandro Perez Urra",
+   "cargo": "Secretario regional ministerial",
+   "grado": "2",
+   "bruta": 6858931,
+   "liquida": 5881459,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 6858931,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AO052"
+  },
+  {
+   "codigo": "AG001",
+   "organismo": "Subsecretaría General de Gobierno",
+   "region": "Aysén",
+   "nombre": "Barbara Elena Ortuzar Candia",
+   "cargo": "Secretario regional ministerial",
+   "grado": "6",
+   "bruta": 5694647,
+   "liquida": 4839284,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 5694647,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AG001"
+  },
+  {
+   "codigo": "AR001",
+   "organismo": "Subsecretaría de Agricultura",
+   "region": "Aysén",
+   "nombre": "Yordy Iván Cea España",
+   "cargo": "Secretario regional ministerial",
+   "grado": "5",
+   "bruta": 5763174,
+   "liquida": 4880195,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 5763174,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AR001"
+  },
+  {
+   "codigo": "AQ001",
+   "organismo": "Subsecretaría de Bienes Nacionales",
+   "region": "Aysén",
+   "nombre": "Geoconda Elvira Navarrete Arratia",
+   "cargo": "Secretario regional ministerial",
+   "grado": "5",
+   "bruta": 5763174,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 5763174,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AQ001"
+  },
+  {
+   "codigo": "AH001",
+   "organismo": "Subsecretaría de Economía",
+   "region": "Aysén",
+   "nombre": "Rodrigo Hernán Aguilera Silva",
+   "cargo": "Secretario regional ministerial",
+   "grado": "5",
+   "bruta": 5763174,
+   "periodo": [
+    2026,
+    10
+   ],
+   "viaticos": 35766,
+   "total_bruto": 5763174,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AH001"
+  },
+  {
+   "codigo": "AU002",
+   "organismo": "Subsecretaría de Energía",
+   "region": "Aysén",
+   "nombre": "Juan Luis Amenabar Granella",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 5811992,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 5811992,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AU002"
+  },
+  {
+   "codigo": "AS001",
+   "organismo": "Subsecretaría de Minería",
+   "region": "Aysén",
+   "nombre": "Jose Luis Osorio Moncada",
+   "cargo": "Secretario regional ministerial",
+   "grado": "5",
+   "bruta": 5121605,
+   "liquida": 4140024,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 5121605,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AS001"
+  },
+  {
+   "codigo": "BE001",
+   "organismo": "Subsecretaría de Seguridad Pública",
+   "region": "Aysén",
+   "nombre": "Jean Paul Zimmermann Mussiett",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 5794626,
+   "periodo": [
+    2026,
+    5
+   ],
+   "total_bruto": 5794626,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/BE001"
+  },
+  {
+   "codigo": "AI008",
+   "organismo": "Subsecretaría de Servicios Sociales",
+   "region": "Aysén",
+   "nombre": "Luz Valeria Villegas Ojeda",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 5811992,
+   "liquida": 4886197,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 5811992,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AI008"
+  },
+  {
+   "codigo": "AW002",
+   "organismo": "Subsecretaría del Medio Ambiente",
+   "region": "Aysén",
+   "nombre": "Eugenio Alejandro Canales Canales",
+   "cargo": "Secretario regional ministerial",
+   "grado": "5",
+   "bruta": 6376018,
+   "periodo": [
+    2026,
+    10
+   ],
+   "viaticos": 98700,
+   "total_bruto": 6376018,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AW002"
+  },
+  {
+   "codigo": "AL001",
+   "organismo": "Subsecretaría del Trabajo",
+   "region": "Aysén",
+   "nombre": "Norberto Sebastian Solis Chacano",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 5811992,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 5811992,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AL001"
+  },
+  {
+   "codigo": "AO048",
+   "organismo": "SEREMI de Salud",
+   "region": "Biobío",
+   "nombre": "Isabel Angela Gabriela Rojas Salfate",
+   "cargo": "Secretario regional ministerial",
+   "grado": "2",
+   "bruta": 5730457,
+   "liquida": 4725320,
+   "periodo": [
+    2026,
+    9
+   ],
+   "total_bruto": 5730457,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AO048"
+  },
+  {
+   "codigo": "AG001",
+   "organismo": "Subsecretaría General de Gobierno",
+   "region": "Biobío",
+   "nombre": "Daniel Alberto Pacheco Ponce",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 4793708,
+   "liquida": 3916188,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4793708,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AG001"
+  },
+  {
+   "codigo": "AR001",
+   "organismo": "Subsecretaría de Agricultura",
+   "region": "Biobío",
+   "nombre": "Francisco Javier Lagos Arriagada",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 4793708,
+   "liquida": 3910408,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4793708,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AR001"
+  },
+  {
+   "codigo": "AQ001",
+   "organismo": "Subsecretaría de Bienes Nacionales",
+   "region": "Biobío",
+   "nombre": "Matías Andrés Ruiz Fernandez",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 4793708,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4793708,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AQ001"
+  },
+  {
+   "codigo": "AH001",
+   "organismo": "Subsecretaría de Economía",
+   "region": "Biobío",
+   "nombre": "Christian Andrés Cifuentes Bastías",
+   "cargo": "Secretario regional ministerial",
+   "grado": "5",
+   "bruta": 4781230,
+   "periodo": [
+    2026,
+    10
+   ],
+   "viaticos": 35766,
+   "total_bruto": 4781230,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AH001"
+  },
+  {
+   "codigo": "AU002",
+   "organismo": "Subsecretaría de Energía",
+   "region": "Biobío",
+   "nombre": "Javier Ignacio Salamanca Monge",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 4793708,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4793708,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AU002"
+  },
+  {
+   "codigo": "AE001",
+   "organismo": "Subsecretaría de Hacienda",
+   "region": "Biobío",
+   "nombre": "Ronald Egon Ruf Wilkomirsky",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 4793708,
+   "liquida": 4278082,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4793708,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AE001"
+  },
+  {
+   "codigo": "AS001",
+   "organismo": "Subsecretaría de Minería",
+   "region": "Biobío",
+   "nombre": "Daniel Eduardo Escobar Palma",
+   "cargo": "Secretario regional ministerial",
+   "grado": "5",
+   "bruta": 7041975,
+   "liquida": 5697638,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 7041975,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AS001"
+  },
+  {
+   "codigo": "BE001",
+   "organismo": "Subsecretaría de Seguridad Pública",
+   "region": "Biobío",
+   "nombre": "Richard Ringo Soto Salamanca",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 4790400,
+   "periodo": [
+    2026,
+    5
+   ],
+   "total_bruto": 4790400,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/BE001"
+  },
+  {
+   "codigo": "AI008",
+   "organismo": "Subsecretaría de Servicios Sociales",
+   "region": "Biobío",
+   "nombre": "Daniel Alexis Manchileo Zeballos",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 4793708,
+   "liquida": 3906563,
+   "periodo": [
+    2026,
+    10
+   ],
+   "viaticos": 107298,
+   "total_bruto": 4793708,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AI008"
+  },
+  {
+   "codigo": "AW002",
+   "organismo": "Subsecretaría del Medio Ambiente",
+   "region": "Biobío",
+   "nombre": "Mario Mauricio Delannays Araya",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 5249119,
+   "periodo": [
+    2026,
+    10
+   ],
+   "viaticos": 71532,
+   "total_bruto": 5249119,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AW002"
+  },
+  {
+   "codigo": "AL001",
+   "organismo": "Subsecretaría del Trabajo",
+   "region": "Biobío",
+   "nombre": "Camila Francisca Alvarez Sanhueza",
+   "cargo": "Secretario regional ministerial",
+   "grado": "5",
+   "bruta": 4784409,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4784409,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AL001"
+  },
+  {
+   "codigo": "AO043",
+   "organismo": "SEREMI de Salud",
+   "region": "Coquimbo",
+   "nombre": "Karen Andrea Irribarra Vergara",
+   "cargo": "Secretario regional ministerial",
+   "grado": "2",
+   "bruta": 5597696,
+   "liquida": 4045858,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 5597696,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AO043"
+  },
+  {
+   "codigo": "AG001",
+   "organismo": "Subsecretaría General de Gobierno",
+   "region": "Coquimbo",
+   "nombre": "Darwin Enrique Cortes Palma",
+   "cargo": "Secretario regional ministerial",
+   "grado": "5",
+   "bruta": 4669261,
+   "liquida": 3795273,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4669261,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AG001"
+  },
+  {
+   "codigo": "AR001",
+   "organismo": "Subsecretaría de Agricultura",
+   "region": "Coquimbo",
+   "nombre": "Vicente Ignacio Cortés Varela",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 4673910,
+   "liquida": 3790931,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4673910,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AR001"
+  },
+  {
+   "codigo": "AQ001",
+   "organismo": "Subsecretaría de Bienes Nacionales",
+   "region": "Coquimbo",
+   "nombre": "Gloria Yolanda Paredes Diaz",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 4673910,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4673910,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AQ001"
+  },
+  {
+   "codigo": "AH001",
+   "organismo": "Subsecretaría de Economía",
+   "region": "Coquimbo",
+   "nombre": "Martín Argaluza Olaeta",
+   "cargo": "Secretario regional ministerial",
+   "grado": "5",
+   "bruta": 4669261,
+   "periodo": [
+    2026,
+    10
+   ],
+   "viaticos": 375544,
+   "total_bruto": 4669261,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AH001"
+  },
+  {
+   "codigo": "AU002",
+   "organismo": "Subsecretaría de Energía",
+   "region": "Coquimbo",
+   "nombre": "Cristhian Mauricio Acori Acori",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 2025361,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 2025361,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AU002"
+  },
+  {
+   "codigo": "AS001",
+   "organismo": "Subsecretaría de Minería",
+   "region": "Coquimbo",
+   "nombre": "Juan Carlos Salinas Maraboli",
+   "cargo": "Secretario regional ministerial",
+   "grado": "5",
+   "bruta": 4784409,
+   "liquida": 3896233,
+   "periodo": [
+    2026,
+    10
+   ],
+   "viaticos": 143064,
+   "total_bruto": 4784409,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AS001"
+  },
+  {
+   "codigo": "BE001",
+   "organismo": "Subsecretaría de Seguridad Pública",
+   "region": "Coquimbo",
+   "nombre": "Maria Jose Duarte Flores",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 4672256,
+   "periodo": [
+    2026,
+    5
+   ],
+   "total_bruto": 4672256,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/BE001"
+  },
+  {
+   "codigo": "AI008",
+   "organismo": "Subsecretaría de Servicios Sociales",
+   "region": "Coquimbo",
+   "nombre": "Gonzalo Alberto Cortés Urra",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 4673910,
+   "liquida": 3790931,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4673910,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AI008"
+  },
+  {
+   "codigo": "AW002",
+   "organismo": "Subsecretaría del Medio Ambiente",
+   "region": "Coquimbo",
+   "nombre": "Jovanka Milena Rendic Veliz",
+   "cargo": "Secretario regional ministerial",
+   "grado": "5",
+   "bruta": 5124672,
+   "periodo": [
+    2026,
+    10
+   ],
+   "viaticos": 263200,
+   "total_bruto": 5124672,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AW002"
+  },
+  {
+   "codigo": "AL001",
+   "organismo": "Subsecretaría del Trabajo",
+   "region": "Coquimbo",
+   "nombre": "Andrea Illianeth Barrera Escobar",
+   "cargo": "Secretario regional ministerial",
+   "grado": "5",
+   "bruta": 4669261,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4669261,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AL001"
+  },
+  {
+   "codigo": "AO049",
+   "organismo": "SEREMI de Salud",
+   "region": "La Araucanía",
+   "nombre": "Jose Isafor Bravo Burgos",
+   "cargo": "Secretario regional ministerial",
+   "grado": "2",
+   "bruta": 2643235,
+   "liquida": 2020895,
+   "periodo": [
+    2026,
+    9
+   ],
+   "total_bruto": 2643235,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AO049"
+  },
+  {
+   "codigo": "AG001",
+   "organismo": "Subsecretaría General de Gobierno",
+   "region": "La Araucanía",
+   "nombre": "Felipe Arturo Montero Viveros",
+   "cargo": "Secretario regional ministerial",
+   "grado": "6",
+   "bruta": 4717046,
+   "liquida": 3825941,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4717046,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AG001"
+  },
+  {
+   "codigo": "AR001",
+   "organismo": "Subsecretaría de Agricultura",
+   "region": "La Araucanía",
+   "nombre": "María Teresa Fernández Cabrera",
+   "cargo": "Secretaria regional ministerial",
+   "grado": "4",
+   "bruta": 4733809,
+   "liquida": 3850830,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4733809,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AR001"
+  },
+  {
+   "codigo": "AQ001",
+   "organismo": "Subsecretaría de Bienes Nacionales",
+   "region": "La Araucanía",
+   "nombre": "Juan Guillermo Rojas Casascordero",
+   "cargo": "Secretario regional ministerial",
+   "grado": "5",
+   "bruta": 4733809,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4733809,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AQ001"
+  },
+  {
+   "codigo": "AH001",
+   "organismo": "Subsecretaría de Economía",
+   "region": "La Araucanía",
+   "nombre": "Carlos Andres Zirotti Rehren",
+   "cargo": "Secretario regional ministerial",
+   "grado": "5",
+   "bruta": 4726835,
+   "periodo": [
+    2026,
+    10
+   ],
+   "viaticos": 35766,
+   "total_bruto": 4726835,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AH001"
+  },
+  {
+   "codigo": "AU002",
+   "organismo": "Subsecretaría de Energía",
+   "region": "La Araucanía",
+   "nombre": "Jorge Evaldo Rathgeb Schifferli",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 4733809,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4733809,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AU002"
+  },
+  {
+   "codigo": "AE001",
+   "organismo": "Subsecretaría de Hacienda",
+   "region": "La Araucanía",
+   "nombre": "Francisco Andres Fuster Vásquez",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 4733809,
+   "liquida": 3850830,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4733809,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AE001"
+  },
+  {
+   "codigo": "BE001",
+   "organismo": "Subsecretaría de Seguridad Pública",
+   "region": "La Araucanía",
+   "nombre": "Luis Rodolfo Calderon Ramirez",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 6939281,
+   "periodo": [
+    2026,
+    5
+   ],
+   "total_bruto": 6939281,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/BE001"
+  },
+  {
+   "codigo": "AI008",
+   "organismo": "Subsecretaría de Servicios Sociales",
+   "region": "La Araucanía",
+   "nombre": "Paulina Elena Fernández Peña",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 4733809,
+   "liquida": 3785370,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4733809,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AI008"
+  },
+  {
+   "codigo": "AW002",
+   "organismo": "Subsecretaría del Medio Ambiente",
+   "region": "La Araucanía",
+   "nombre": "Paula Ivonne Castillo Castilla",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 5189220,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 5189220,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AW002"
+  },
+  {
+   "codigo": "AL001",
+   "organismo": "Subsecretaría del Trabajo",
+   "region": "La Araucanía",
+   "nombre": "Juan Pablo Carrasco Vergara",
+   "cargo": "Secretario regional ministerial",
+   "grado": "5",
+   "bruta": 4726835,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4726835,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AL001"
+  },
+  {
+   "codigo": "AO051",
+   "organismo": "SEREMI de Salud",
+   "region": "Los Lagos",
+   "nombre": "Ivette Fernanda Robles Inostroza",
+   "cargo": "Secretario regional ministerial",
+   "grado": "2",
+   "bruta": 4753254,
+   "liquida": 3834782,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4753254,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AO051"
+  },
+  {
+   "codigo": "AG001",
+   "organismo": "Subsecretaría General de Gobierno",
+   "region": "Los Lagos",
+   "nombre": "Rodrigo Andres Diaz Gonzalez",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 4733809,
+   "liquida": 3850830,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4733809,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AG001"
+  },
+  {
+   "codigo": "AR001",
+   "organismo": "Subsecretaría de Agricultura",
+   "region": "Los Lagos",
+   "nombre": "Francisco Javier Cárcamo Hernández",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 4733809,
+   "liquida": 3850509,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4733809,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AR001"
+  },
+  {
+   "codigo": "AQ001",
+   "organismo": "Subsecretaría de Bienes Nacionales",
+   "region": "Los Lagos",
+   "nombre": "Nicolás Cristóbal Yunge Jurgensen",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 4733809,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4733809,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AQ001"
+  },
+  {
+   "codigo": "AH001",
+   "organismo": "Subsecretaría de Economía",
+   "region": "Los Lagos",
+   "nombre": "Gisela Strauch Stange",
+   "cargo": "Secretario regional ministerial",
+   "grado": "5",
+   "bruta": 4726835,
+   "periodo": [
+    2026,
+    10
+   ],
+   "viaticos": 196714,
+   "total_bruto": 4726835,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AH001"
+  },
+  {
+   "codigo": "AU002",
+   "organismo": "Subsecretaría de Energía",
+   "region": "Los Lagos",
+   "nombre": "Andres Antonio Niklitschek Strauch",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 4733809,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4733809,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AU002"
+  },
+  {
+   "codigo": "BE001",
+   "organismo": "Subsecretaría de Seguridad Pública",
+   "region": "Los Lagos",
+   "nombre": "Francisco Alejandro Muñoz Lebreton",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 4731328,
+   "periodo": [
+    2026,
+    5
+   ],
+   "total_bruto": 4731328,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/BE001"
+  },
+  {
+   "codigo": "AI008",
+   "organismo": "Subsecretaría de Servicios Sociales",
+   "region": "Los Lagos",
+   "nombre": "Carlos Gustavo Seitz Aspee",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 4733809,
+   "liquida": 4218183,
+   "periodo": [
+    2026,
+    10
+   ],
+   "viaticos": 625908,
+   "total_bruto": 4733809,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AI008"
+  },
+  {
+   "codigo": "AW002",
+   "organismo": "Subsecretaría del Medio Ambiente",
+   "region": "Los Lagos",
+   "nombre": "Lorena Denisse Leichtle Bertin",
+   "cargo": "Secretario regional ministerial",
+   "grado": "5",
+   "bruta": 5182246,
+   "periodo": [
+    2026,
+    10
+   ],
+   "viaticos": 180949,
+   "total_bruto": 5182246,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AW002"
+  },
+  {
+   "codigo": "AL001",
+   "organismo": "Subsecretaría del Trabajo",
+   "region": "Los Lagos",
+   "nombre": "Jorge Marcelo Moreno Oyanadel",
+   "cargo": "Secretario regional ministerial",
+   "grado": "5",
+   "bruta": 4726835,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4726835,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AL001"
+  },
+  {
+   "codigo": "AO050",
+   "organismo": "SEREMI de Salud",
+   "region": "Los Ríos",
+   "nombre": "Felipe Antonio Bastidas Espinoza",
+   "cargo": "Secretario regional ministerial",
+   "grado": "2",
+   "bruta": 5664076,
+   "liquida": 4658136,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 5664076,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AO050"
+  },
+  {
+   "codigo": "AG001",
+   "organismo": "Subsecretaría General de Gobierno",
+   "region": "Los Ríos",
+   "nombre": "Ane Lobeth Contreras Alvarez",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 4733809,
+   "liquida": 3850830,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4733809,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AG001"
+  },
+  {
+   "codigo": "AR001",
+   "organismo": "Subsecretaría de Agricultura",
+   "region": "Los Ríos",
+   "nombre": "Rodrigo Emilet Bahamonde Flores",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 4733809,
+   "liquida": 3850830,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4733809,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AR001"
+  },
+  {
+   "codigo": "AQ001",
+   "organismo": "Subsecretaría de Bienes Nacionales",
+   "region": "Los Ríos",
+   "nombre": "Rodrigo Hernán Oñate Betanzo",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 4733809,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4733809,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AQ001"
+  },
+  {
+   "codigo": "AH001",
+   "organismo": "Subsecretaría de Economía",
+   "region": "Los Ríos",
+   "nombre": "Rafael Luis Foradori Peralta",
+   "cargo": "Secretario regional ministerial",
+   "grado": "5",
+   "bruta": 4726835,
+   "periodo": [
+    2026,
+    10
+   ],
+   "viaticos": 71532,
+   "total_bruto": 4726835,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AH001"
+  },
+  {
+   "codigo": "AU002",
+   "organismo": "Subsecretaría de Energía",
+   "region": "Los Ríos",
+   "nombre": "Juan Manuel Taladriz Eguiluz",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 4733809,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4733809,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AU002"
+  },
+  {
+   "codigo": "AS001",
+   "organismo": "Subsecretaría de Minería",
+   "region": "Los Ríos",
+   "nombre": "Karina Fabiola Silva Fernandez",
+   "cargo": "Secretario regional ministerial",
+   "grado": "5",
+   "bruta": 4853607,
+   "liquida": 3976087,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4853607,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AS001"
+  },
+  {
+   "codigo": "BE001",
+   "organismo": "Subsecretaría de Seguridad Pública",
+   "region": "Los Ríos",
+   "nombre": "Juan Agustun Melendez Duplaquet",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 4731328,
+   "periodo": [
+    2026,
+    5
+   ],
+   "total_bruto": 4731328,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/BE001"
+  },
+  {
+   "codigo": "AI008",
+   "organismo": "Subsecretaría de Servicios Sociales",
+   "region": "Los Ríos",
+   "nombre": "Daniela Paz Silva Vidal",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 4733809,
+   "liquida": 3850830,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4733809,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AI008"
+  },
+  {
+   "codigo": "AW002",
+   "organismo": "Subsecretaría del Medio Ambiente",
+   "region": "Los Ríos",
+   "nombre": "Enrique Javier Oscar Gillmore Carmona",
+   "cargo": "Secretario regional ministerial",
+   "grado": "5",
+   "bruta": 5182246,
+   "periodo": [
+    2026,
+    10
+   ],
+   "viaticos": 65800,
+   "total_bruto": 5182246,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AW002"
+  },
+  {
+   "codigo": "AL001",
+   "organismo": "Subsecretaría del Trabajo",
+   "region": "Los Ríos",
+   "nombre": "Denisse Yohana Merino Cardenas",
+   "cargo": "Secretario regional ministerial",
+   "grado": "5",
+   "bruta": 4726835,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4726835,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AL001"
+  },
+  {
+   "codigo": "AO053",
+   "organismo": "SEREMI de Salud",
+   "region": "Magallanes y la Antártica Chilena",
+   "nombre": "Fabian Gonzalo Barrientos Andrade",
+   "cargo": "Secretario regional ministerial",
+   "grado": "2",
+   "bruta": 5115413,
+   "liquida": 4048914,
+   "periodo": [
+    2026,
+    7
+   ],
+   "total_bruto": 5115413,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AO053"
+  },
+  {
+   "codigo": "AG001",
+   "organismo": "Subsecretaría General de Gobierno",
+   "region": "Magallanes y la Antártica Chilena",
+   "nombre": "Angel Arturo Roa Alegria",
+   "cargo": "Secretario regional ministerial",
+   "grado": "6",
+   "bruta": 5314469,
+   "liquida": 4431490,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 5314469,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AG001"
+  },
+  {
+   "codigo": "AR001",
+   "organismo": "Subsecretaría de Agricultura",
+   "region": "Magallanes y la Antártica Chilena",
+   "nombre": "Juan Ignacio Cavada Herrera",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 5392699,
+   "liquida": 4509720,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 5392699,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AR001"
+  },
+  {
+   "codigo": "AQ001",
+   "organismo": "Subsecretaría de Bienes Nacionales",
+   "region": "Magallanes y la Antártica Chilena",
+   "nombre": "Lorena Evelyn Diaz Loaiza",
+   "cargo": "Secretario regional ministerial",
+   "grado": "5",
+   "bruta": 5360153,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 5360153,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AQ001"
+  },
+  {
+   "codigo": "AH001",
+   "organismo": "Subsecretaría de Economía",
+   "region": "Magallanes y la Antártica Chilena",
+   "nombre": "Francisco Javier Birke Cortes",
+   "cargo": "Secretario regional ministerial",
+   "grado": "5",
+   "bruta": 5360153,
+   "periodo": [
+    2026,
+    10
+   ],
+   "viaticos": 715326,
+   "total_bruto": 5360153,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AH001"
+  },
+  {
+   "codigo": "AU002",
+   "organismo": "Subsecretaría de Energía",
+   "region": "Magallanes y la Antártica Chilena",
+   "nombre": "Marco Antonio Pinto Torres",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 5392699,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 5392699,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AU002"
+  },
+  {
+   "codigo": "AE001",
+   "organismo": "Subsecretaría de Hacienda",
+   "region": "Magallanes y la Antártica Chilena",
+   "nombre": "Manuel José Correa Silva",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 5392699,
+   "liquida": 4509399,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 5392699,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AE001"
+  },
+  {
+   "codigo": "AS001",
+   "organismo": "Subsecretaría de Minería",
+   "region": "Magallanes y la Antártica Chilena",
+   "nombre": "Oscar Lorenzo Basualdo Trujillo",
+   "cargo": "Secretario regional ministerial",
+   "grado": "5",
+   "bruta": 5517586,
+   "liquida": 4603010,
+   "periodo": [
+    2026,
+    10
+   ],
+   "viaticos": 71532,
+   "total_bruto": 5517586,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AS001"
+  },
+  {
+   "codigo": "BE001",
+   "organismo": "Subsecretaría de Seguridad Pública",
+   "region": "Magallanes y la Antártica Chilena",
+   "nombre": "Ronald Alexis Lopez Rivas",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 5381121,
+   "periodo": [
+    2026,
+    5
+   ],
+   "total_bruto": 5381121,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/BE001"
+  },
+  {
+   "codigo": "AI008",
+   "organismo": "Subsecretaría de Servicios Sociales",
+   "region": "Magallanes y la Antártica Chilena",
+   "nombre": "Jenniffer Carolina Rojas Garcia",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 5392699,
+   "liquida": 4509720,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 5392699,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AI008"
+  },
+  {
+   "codigo": "AW002",
+   "organismo": "Subsecretaría del Medio Ambiente",
+   "region": "Magallanes y la Antártica Chilena",
+   "nombre": "Gonzalo Andres Rosenfeld Sekulovic",
+   "cargo": "Secretario regional ministerial",
+   "grado": "5",
+   "bruta": 5972997,
+   "periodo": [
+    2026,
+    10
+   ],
+   "viaticos": 131600,
+   "total_bruto": 5972997,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AW002"
+  },
+  {
+   "codigo": "AL001",
+   "organismo": "Subsecretaría del Trabajo",
+   "region": "Magallanes y la Antártica Chilena",
+   "nombre": "Jose Miguel Salas Ponce",
+   "cargo": "Secretario regional ministerial",
+   "grado": "5",
+   "bruta": 5360153,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 5360153,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AL001"
+  },
+  {
+   "codigo": "AO047",
+   "organismo": "SEREMI de Salud",
+   "region": "Maule",
+   "nombre": "Iskra Escandara Cox Aguilar",
+   "cargo": "Secretario regional ministerial",
+   "grado": "2",
+   "bruta": 5464934,
+   "liquida": 4284879,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 5464934,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AO047"
+  },
+  {
+   "codigo": "AG001",
+   "organismo": "Subsecretaría General de Gobierno",
+   "region": "Maule",
+   "nombre": "Hans Alexander Heyer Molina",
+   "cargo": "Secretario regional ministerial",
+   "grado": "5",
+   "bruta": 4554112,
+   "liquida": 3523466,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4554112,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AG001"
+  },
+  {
+   "codigo": "AR001",
+   "organismo": "Subsecretaría de Agricultura",
+   "region": "Maule",
+   "nombre": "Alejandro Agustín Muñoz Ávalos",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 4554112,
+   "liquida": 3671133,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4554112,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AR001"
+  },
+  {
+   "codigo": "AQ001",
+   "organismo": "Subsecretaría de Bienes Nacionales",
+   "region": "Maule",
+   "nombre": "Flavio Esteban Bazzi Pezoa",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 4554112,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4554112,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AQ001"
+  },
+  {
+   "codigo": "AH001",
+   "organismo": "Subsecretaría de Economía",
+   "region": "Maule",
+   "nombre": "Katherine Elizabeth Ñúñez Reyes",
+   "cargo": "Secretario regional ministerial",
+   "grado": "5",
+   "bruta": 4554112,
+   "periodo": [
+    2026,
+    10
+   ],
+   "viaticos": 107298,
+   "total_bruto": 4554112,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AH001"
+  },
+  {
+   "codigo": "AJ001",
+   "organismo": "Subsecretaría de Educación",
+   "region": "Maule",
+   "nombre": "Maria Elena Cares Rubio",
+   "cargo": "Secretario regional ministerial",
+   "grado": "10",
+   "bruta": 4561847,
+   "periodo": [
+    2026,
+    9
+   ],
+   "bonos": 2138655,
+   "extras": 2138655,
+   "total_bruto": 6700502,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AJ001"
+  },
+  {
+   "codigo": "AU002",
+   "organismo": "Subsecretaría de Energía",
+   "region": "Maule",
+   "nombre": "Carlos Patricio Muena Navarrete",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 4554112,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4554112,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AU002"
+  },
+  {
+   "codigo": "BE001",
+   "organismo": "Subsecretaría de Seguridad Pública",
+   "region": "Maule",
+   "nombre": "German Andres Parra Murgas",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 9867243,
+   "periodo": [
+    2026,
+    5
+   ],
+   "total_bruto": 9867243,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/BE001"
+  },
+  {
+   "codigo": "AI008",
+   "organismo": "Subsecretaría de Servicios Sociales",
+   "region": "Maule",
+   "nombre": "Pablo José Manuel Olivares Orellana",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 4554112,
+   "liquida": 3698749,
+   "periodo": [
+    2026,
+    10
+   ],
+   "viaticos": 71534,
+   "total_bruto": 4554112,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AI008"
+  },
+  {
+   "codigo": "AW002",
+   "organismo": "Subsecretaría del Medio Ambiente",
+   "region": "Maule",
+   "nombre": "Felipe Sebastian Massardo Rojas",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 5009523,
+   "periodo": [
+    2026,
+    10
+   ],
+   "viaticos": 71532,
+   "total_bruto": 5009523,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AW002"
+  },
+  {
+   "codigo": "AL001",
+   "organismo": "Subsecretaría del Trabajo",
+   "region": "Maule",
+   "nombre": "Ervin Andrés Castillo Arancibia",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 4554112,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4554112,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AL001"
+  },
+  {
+   "codigo": "AO045",
+   "organismo": "SEREMI de Salud",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Pia Constanza Venegas Araneda",
+   "cargo": "Secretario regional ministerial",
+   "grado": "2",
+   "bruta": 5464934,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 5464934,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AO045"
+  },
+  {
+   "codigo": "AR001",
+   "organismo": "Subsecretaría de Agricultura",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Fernando Sebastián Rencoret Gómez",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 4554112,
+   "liquida": 3654056,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4554112,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AR001"
+  },
+  {
+   "codigo": "AQ001",
+   "organismo": "Subsecretaría de Bienes Nacionales",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Heinz Alejandro Almendares Muller",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 4554112,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4554112,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AQ001"
+  },
+  {
+   "codigo": "AH001",
+   "organismo": "Subsecretaría de Economía",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Juan Pablo Piera Morales",
+   "cargo": "Secretario regional ministerial",
+   "grado": "5",
+   "bruta": 4554112,
+   "periodo": [
+    2026,
+    10
+   ],
+   "viaticos": 35766,
+   "total_bruto": 4554112,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AH001"
+  },
+  {
+   "codigo": "AU002",
+   "organismo": "Subsecretaría de Energía",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Ignacio Gabriel Tapia Muñoz",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 4554112,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4554112,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AU002"
+  },
+  {
+   "codigo": "AS001",
+   "organismo": "Subsecretaría de Minería",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Paluska Josefa Solar Pleguezuelos",
+   "cargo": "Secretario regional ministerial",
+   "grado": "5",
+   "bruta": 7913526,
+   "liquida": 6380465,
+   "periodo": [
+    2026,
+    10
+   ],
+   "viaticos": 160948,
+   "total_bruto": 7913526,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AS001"
+  },
+  {
+   "codigo": "BE001",
+   "organismo": "Subsecretaría de Seguridad Pública",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Juan Andres Barrientos Soto",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 4554112,
+   "periodo": [
+    2026,
+    5
+   ],
+   "total_bruto": 4554112,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/BE001"
+  },
+  {
+   "codigo": "AI008",
+   "organismo": "Subsecretaría de Servicios Sociales",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Kattia Ivette Duran Alvarez",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 4554112,
+   "liquida": 3526196,
+   "periodo": [
+    2026,
+    9
+   ],
+   "total_bruto": 4554112,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AI008"
+  },
+  {
+   "codigo": "AW002",
+   "organismo": "Subsecretaría del Medio Ambiente",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Gonzalo Eduardo Cruces Rueda",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 5009523,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 5009523,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AW002"
+  },
+  {
+   "codigo": "AL001",
+   "organismo": "Subsecretaría del Trabajo",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Natalie Julietta Leyton Rodriguez",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 4554112,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4554112,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AL001"
+  },
+  {
+   "codigo": "AO046",
+   "organismo": "SEREMI de Salud",
+   "region": "O'Higgins",
+   "nombre": "Daniela Alejandra Zavando Matamala",
+   "cargo": "Secretario regional ministerial",
+   "grado": "2",
+   "bruta": 5464934,
+   "liquida": 4458994,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 5464934,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AO046"
+  },
+  {
+   "codigo": "AG001",
+   "organismo": "Subsecretaría General de Gobierno",
+   "region": "O'Higgins",
+   "nombre": "Matias Ignacio Riveros Jara",
+   "cargo": "Secretario regional ministerial",
+   "grado": "5",
+   "bruta": 4554112,
+   "liquida": 3702602,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4554112,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AG001"
+  },
+  {
+   "codigo": "AR001",
+   "organismo": "Subsecretaría de Agricultura",
+   "region": "O'Higgins",
+   "nombre": "Carlos José Valdés Errázuriz",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 4554112,
+   "liquida": 3651426,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4554112,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AR001"
+  },
+  {
+   "codigo": "AQ001",
+   "organismo": "Subsecretaría de Bienes Nacionales",
+   "region": "O'Higgins",
+   "nombre": "Julio Ignacio Moncada Gomez",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 4554112,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4554112,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AQ001"
+  },
+  {
+   "codigo": "AH001",
+   "organismo": "Subsecretaría de Economía",
+   "region": "O'Higgins",
+   "nombre": "Sebastián Arturo Vargas Ibaceta",
+   "cargo": "Secretario regional ministerial",
+   "grado": "5",
+   "bruta": 4554112,
+   "periodo": [
+    2026,
+    10
+   ],
+   "viaticos": 178830,
+   "total_bruto": 4554112,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AH001"
+  },
+  {
+   "codigo": "AU002",
+   "organismo": "Subsecretaría de Energía",
+   "region": "O'Higgins",
+   "nombre": "Alejandra Patricia Avendaño Gutierrez",
+   "cargo": "Secretaria regional ministerial",
+   "grado": "4",
+   "bruta": 4554112,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4554112,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AU002"
+  },
+  {
+   "codigo": "AS001",
+   "organismo": "Subsecretaría de Minería",
+   "region": "O'Higgins",
+   "nombre": "Carla Andrea Ortiz Castillo",
+   "cargo": "Secretario regional ministerial",
+   "grado": "5",
+   "bruta": 4554112,
+   "liquida": 3660821,
+   "periodo": [
+    2026,
+    10
+   ],
+   "viaticos": 107298,
+   "total_bruto": 4554112,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AS001"
+  },
+  {
+   "codigo": "BE001",
+   "organismo": "Subsecretaría de Seguridad Pública",
+   "region": "O'Higgins",
+   "nombre": "Nicolas Ignacio Muñoz Muñoz",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 4554112,
+   "periodo": [
+    2026,
+    5
+   ],
+   "total_bruto": 4554112,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/BE001"
+  },
+  {
+   "codigo": "AI008",
+   "organismo": "Subsecretaría de Servicios Sociales",
+   "region": "O'Higgins",
+   "nombre": "Cristian Andres Flores Valdivia",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 4554112,
+   "liquida": 3658759,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4554112,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AI008"
+  },
+  {
+   "codigo": "AW002",
+   "organismo": "Subsecretaría del Medio Ambiente",
+   "region": "O'Higgins",
+   "nombre": "Jose Pablo Lagos Larenas",
+   "cargo": "Secretario regional ministerial",
+   "grado": "5",
+   "bruta": 5009523,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 5009523,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AW002"
+  },
+  {
+   "codigo": "AL001",
+   "organismo": "Subsecretaría del Trabajo",
+   "region": "O'Higgins",
+   "nombre": "Carmen Gloria Manríquez Arancibia",
+   "cargo": "Secretario regional ministerial",
+   "grado": "5",
+   "bruta": 4554112,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4554112,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AL001"
+  },
+  {
+   "codigo": "AO040",
+   "organismo": "SEREMI de Salud",
+   "region": "Tarapacá",
+   "nombre": "Ximena del Pilar Muñoz Urbina",
+   "cargo": "Secretario regional ministerial",
+   "grado": "2",
+   "bruta": 5897566,
+   "liquida": 4826978,
+   "periodo": [
+    2026,
+    5
+   ],
+   "total_bruto": 5897566,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AO040"
+  },
+  {
+   "codigo": "AG001",
+   "organismo": "Subsecretaría General de Gobierno",
+   "region": "Tarapacá",
+   "nombre": "Yuseff Anuard Hilaja Rumié",
+   "cargo": "Secretario regional ministerial",
+   "grado": "6",
+   "bruta": 4988601,
+   "liquida": 4105622,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4988601,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AG001"
+  },
+  {
+   "codigo": "AR001",
+   "organismo": "Subsecretaría de Agricultura",
+   "region": "Tarapacá",
+   "nombre": "Fernando Osvaldo Chiffelle Ruff",
+   "cargo": "Secretario regional ministerial",
+   "grado": "5",
+   "bruta": 5014707,
+   "liquida": 4159344,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 5014707,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AR001"
+  },
+  {
+   "codigo": "AQ001",
+   "organismo": "Subsecretaría de Bienes Nacionales",
+   "region": "Tarapacá",
+   "nombre": "Noelia Monserrat Garrido Jorquera",
+   "cargo": "Secretario regional ministerial",
+   "grado": "5",
+   "bruta": 5014707,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 5014707,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AQ001"
+  },
+  {
+   "codigo": "AH001",
+   "organismo": "Subsecretaría de Economía",
+   "region": "Tarapacá",
+   "nombre": "Gladys del Carmen Femenías Gonzalez",
+   "cargo": "Secretario regional ministerial",
+   "grado": "5",
+   "bruta": 5014707,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 5014707,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AH001"
+  },
+  {
+   "codigo": "AU002",
+   "organismo": "Subsecretaría de Energía",
+   "region": "Tarapacá",
+   "nombre": "Juan Ignacio Boudon Huberman",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 5033305,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 5033305,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AU002"
+  },
+  {
+   "codigo": "AS001",
+   "organismo": "Subsecretaría de Minería",
+   "region": "Tarapacá",
+   "nombre": "Denisse Carolina Barahona Vargas",
+   "cargo": "Secretario regional ministerial",
+   "grado": "5",
+   "bruta": 5920607,
+   "liquida": 5002112,
+   "periodo": [
+    2026,
+    10
+   ],
+   "viaticos": 125182,
+   "total_bruto": 5920607,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AS001"
+  },
+  {
+   "codigo": "BE001",
+   "organismo": "Subsecretaría de Seguridad Pública",
+   "region": "Tarapacá",
+   "nombre": "Eduardo Salazar Mendez",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 5026689,
+   "periodo": [
+    2026,
+    5
+   ],
+   "total_bruto": 5026689,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/BE001"
+  },
+  {
+   "codigo": "AI008",
+   "organismo": "Subsecretaría de Servicios Sociales",
+   "region": "Tarapacá",
+   "nombre": "Katherine Vanessa Flores Alvarado",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 5033305,
+   "liquida": 4181795,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 5033305,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AI008"
+  },
+  {
+   "codigo": "AW002",
+   "organismo": "Subsecretaría del Medio Ambiente",
+   "region": "Tarapacá",
+   "nombre": "Miguel Luis Aguirre San Martin",
+   "cargo": "Secretario regional ministerial",
+   "grado": "5",
+   "bruta": 5577017,
+   "periodo": [
+    2026,
+    10
+   ],
+   "viaticos": 65800,
+   "total_bruto": 5577017,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AW002"
+  },
+  {
+   "codigo": "AL001",
+   "organismo": "Subsecretaría del Trabajo",
+   "region": "Tarapacá",
+   "nombre": "Carolina Andrea Urriola Ramos",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 5033305,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 5033305,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AL001"
+  },
+  {
+   "codigo": "AG001",
+   "organismo": "Subsecretaría General de Gobierno",
+   "region": "Valparaíso",
+   "nombre": "Rosario Perez Izquierdo",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 4554112,
+   "liquida": 3671133,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4554112,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AG001"
+  },
+  {
+   "codigo": "AR001",
+   "organismo": "Subsecretaría de Agricultura",
+   "region": "Valparaíso",
+   "nombre": "Nicolás Prado Garcíahuidobro",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 4554112,
+   "liquida": 3696274,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4554112,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AR001"
+  },
+  {
+   "codigo": "AQ001",
+   "organismo": "Subsecretaría de Bienes Nacionales",
+   "region": "Valparaíso",
+   "nombre": "Leslie Andrea Cornejo Medina",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 4554112,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4554112,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AQ001"
+  },
+  {
+   "codigo": "AH001",
+   "organismo": "Subsecretaría de Economía",
+   "region": "Valparaíso",
+   "nombre": "Cristian Agustin Mella Urra",
+   "cargo": "Secretario regional ministerial",
+   "grado": "5",
+   "bruta": 4554112,
+   "periodo": [
+    2026,
+    10
+   ],
+   "viaticos": 71532,
+   "total_bruto": 4554112,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AH001"
+  },
+  {
+   "codigo": "AU002",
+   "organismo": "Subsecretaría de Energía",
+   "region": "Valparaíso",
+   "nombre": "Celso Abdiel Quezada Rioseco",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 4554112,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4554112,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AU002"
+  },
+  {
+   "codigo": "AS001",
+   "organismo": "Subsecretaría de Minería",
+   "region": "Valparaíso",
+   "nombre": "Cristian Marcelo Vasseur Fuentes",
+   "cargo": "Secretario regional ministerial",
+   "grado": "5",
+   "bruta": 4669261,
+   "liquida": 3786282,
+   "periodo": [
+    2026,
+    10
+   ],
+   "viaticos": 107298,
+   "total_bruto": 4669261,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AS001"
+  },
+  {
+   "codigo": "BE001",
+   "organismo": "Subsecretaría de Seguridad Pública",
+   "region": "Valparaíso",
+   "nombre": "Hernán Eduardo Silva Llagostera",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 4554112,
+   "periodo": [
+    2026,
+    5
+   ],
+   "total_bruto": 4554112,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/BE001"
+  },
+  {
+   "codigo": "AI008",
+   "organismo": "Subsecretaría de Servicios Sociales",
+   "region": "Valparaíso",
+   "nombre": "Nicolás Jose Cerda Diez",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 4554112,
+   "liquida": 3676592,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4554112,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AI008"
+  },
+  {
+   "codigo": "AW002",
+   "organismo": "Subsecretaría del Medio Ambiente",
+   "region": "Valparaíso",
+   "nombre": "Francisca Marina Garay Retamal",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 5009523,
+   "periodo": [
+    2026,
+    10
+   ],
+   "viaticos": 393437,
+   "total_bruto": 5009523,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AW002"
+  },
+  {
+   "codigo": "AL001",
+   "organismo": "Subsecretaría del Trabajo",
+   "region": "Valparaíso",
+   "nombre": "Carolina Maria Sanguesa Blazquez",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 4554112,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4554112,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AL001"
+  },
+  {
+   "codigo": "AO117",
+   "organismo": "SEREMI de Salud",
+   "region": "Ñuble",
+   "nombre": "Paulina del Pilar Arriagada Sepulveda",
+   "cargo": "Secretario regional ministerial",
+   "grado": "2",
+   "bruta": 3961045,
+   "liquida": 3158476,
+   "periodo": [
+    2026,
+    7
+   ],
+   "total_bruto": 3961045,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AO117"
+  },
+  {
+   "codigo": "AG001",
+   "organismo": "Subsecretaría General de Gobierno",
+   "region": "Ñuble",
+   "nombre": "Marco Andres Muñoz Bustos",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 4733809,
+   "liquida": 3859821,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4733809,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AG001"
+  },
+  {
+   "codigo": "AR001",
+   "organismo": "Subsecretaría de Agricultura",
+   "region": "Ñuble",
+   "nombre": "Juan Luis Enríquez Fuentes",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 4733809,
+   "liquida": 3854804,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4733809,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AR001"
+  },
+  {
+   "codigo": "AQ001",
+   "organismo": "Subsecretaría de Bienes Nacionales",
+   "region": "Ñuble",
+   "nombre": "Rodrigo Eduardo Herrera Parra",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 4733809,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4733809,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AQ001"
+  },
+  {
+   "codigo": "AH001",
+   "organismo": "Subsecretaría de Economía",
+   "region": "Ñuble",
+   "nombre": "Manuel Enrique Cofré Suarez",
+   "cargo": "Secretario regional ministerial",
+   "grado": "5",
+   "bruta": 4726835,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4726835,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AH001"
+  },
+  {
+   "codigo": "AU002",
+   "organismo": "Subsecretaría de Energía",
+   "region": "Ñuble",
+   "nombre": "Cristian Leonardo Jaque Guzman",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 4733809,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4733809,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AU002"
+  },
+  {
+   "codigo": "BE001",
+   "organismo": "Subsecretaría de Seguridad Pública",
+   "region": "Ñuble",
+   "nombre": "Hector Ponce Ortega",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 4731328,
+   "periodo": [
+    2026,
+    5
+   ],
+   "total_bruto": 4731328,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/BE001"
+  },
+  {
+   "codigo": "AI008",
+   "organismo": "Subsecretaría de Servicios Sociales",
+   "region": "Ñuble",
+   "nombre": "Alan Fernando Ibáñez Garcia",
+   "cargo": "Secretario regional ministerial",
+   "grado": "4",
+   "bruta": 4733809,
+   "liquida": 3850830,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4733809,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AI008"
+  },
+  {
+   "codigo": "AW002",
+   "organismo": "Subsecretaría del Medio Ambiente",
+   "region": "Ñuble",
+   "nombre": "Angelica del Carmen Cuevas Palominos",
+   "cargo": "Secretario regional ministerial",
+   "grado": "5",
+   "bruta": 5182246,
+   "periodo": [
+    2026,
+    10
+   ],
+   "viaticos": 65800,
+   "total_bruto": 5182246,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AW002"
+  },
+  {
+   "codigo": "AL001",
+   "organismo": "Subsecretaría del Trabajo",
+   "region": "Ñuble",
+   "nombre": "Edmundo Arturo Novoa Puga",
+   "cargo": "Secretario regional ministerial",
+   "grado": "5",
+   "bruta": 4726835,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4726835,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AL001"
+  }
+ ]
+}

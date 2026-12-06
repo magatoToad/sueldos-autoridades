@@ -1,0 +1,876 @@
+{
+ "generado": "2026-12-06T13:19:26+00:00",
+ "fuente": "https://opendata.portaltransparencia.cl/dataset/transparencia-activa-publicada-en-el-portal",
+ "ministros": [
+  {
+   "codigo": "AG001",
+   "organismo": "Subsecretaría General de Gobierno",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Mara Sedini Viancos",
+   "cargo": "Ministra Secretaria General de Gobierno",
+   "grado": "B",
+   "bruta": 5097951,
+   "liquida": 4191726,
+   "periodo": [
+    2026,
+    5
+   ],
+   "total_bruto": 5097951,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AG001"
+  },
+  {
+   "codigo": "AF001",
+   "organismo": "Subsecretaría General de La Presidencia",
+   "region": "Metropolitana de Santiago",
+   "nombre": "José Gilberto García Ruminot",
+   "cargo": "Ministro Secretaria General de la Presidencia",
+   "grado": "B",
+   "bruta": 9371632,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 9371632,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AF001"
+  },
+  {
+   "codigo": "AR001",
+   "organismo": "Subsecretaría de Agricultura",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Jaime Alfonso Campos Quiroga",
+   "cargo": "Ministro de Agricultura",
+   "grado": "B",
+   "bruta": 8500189,
+   "liquida": 6646444,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 8500189,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AR001"
+  },
+  {
+   "codigo": "BD001",
+   "organismo": "Subsecretaría de Ciencia Tecnología Conocimiento e Innovación",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Ximena Fabiola Lincolao Pilquian",
+   "cargo": "Ministra",
+   "grado": "B",
+   "bruta": 8500189,
+   "liquida": 6803349,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 8500189,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/BD001"
+  },
+  {
+   "codigo": "AH001",
+   "organismo": "Subsecretaría de Economía",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Daniel Sebastián Mas Valdés",
+   "cargo": "Ministro de Economía Fomento y Turismo",
+   "grado": "B",
+   "bruta": 8500189,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 8500189,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AH001"
+  },
+  {
+   "codigo": "AJ001",
+   "organismo": "Subsecretaría de Educación",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Maria Paz Arzola Gonzalez",
+   "cargo": "Ministra de Educación",
+   "grado": "B",
+   "bruta": 8500189,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 8500189,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AJ001"
+  },
+  {
+   "codigo": "AU002",
+   "organismo": "Subsecretaría de Energía",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Ximena Cecilia Rincon Gonzalez",
+   "cargo": "Ministra de Energía",
+   "grado": "B",
+   "bruta": 8500189,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 8500189,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AU002"
+  },
+  {
+   "codigo": "AE001",
+   "organismo": "Subsecretaría de Hacienda",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Jorge Antonio Quiroz Castro",
+   "cargo": "Ministro de Hacienda",
+   "grado": "B",
+   "bruta": 9371632,
+   "liquida": 7409873,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 9371632,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AE001"
+  },
+  {
+   "codigo": "AK001",
+   "organismo": "Subsecretaría de Justicia",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Fernando José Rabat Celis",
+   "cargo": "Ministro de Justicia y Derechos Humanos",
+   "grado": "B",
+   "bruta": 8500189,
+   "liquida": 6810584,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 8500189,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AK001"
+  },
+  {
+   "codigo": "AM001",
+   "organismo": "Subsecretaría de Obras Públicas",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Carlos Martin Arrau Garciahuidobro",
+   "cargo": "Ministro",
+   "grado": "B",
+   "bruta": 5381170,
+   "liquida": 4348113,
+   "periodo": [
+    2026,
+    5
+   ],
+   "total_bruto": 5381170,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AM001"
+  },
+  {
+   "codigo": "AB091",
+   "organismo": "Subsecretaría de Prevención del Delito",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Carlos Martin Arrau Garciahuidobro",
+   "cargo": "Ministro de Seguridad Pública",
+   "grado": "B",
+   "bruta": 8500189,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 8500189,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB091"
+  },
+  {
+   "codigo": "AO001",
+   "organismo": "Subsecretaría de Salud Pública",
+   "region": "Metropolitana de Santiago",
+   "nombre": "May Paulina Chomali Garib",
+   "cargo": "Ministra de Salud",
+   "grado": "B",
+   "bruta": 8500189,
+   "liquida": 6756689,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 8500189,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AO001"
+  },
+  {
+   "codigo": "AN001",
+   "organismo": "Subsecretaría de Transportes",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Louis de Grange Concha",
+   "cargo": "Ministro de Transportes y Telecomunicaciones",
+   "grado": "B",
+   "bruta": 8500189,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 8500189,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AN001"
+  },
+  {
+   "codigo": "AP001",
+   "organismo": "Subsecretaría de Vivienda y Urbanismo",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Ivan Slavko Poduje Capdeville",
+   "cargo": "Ministro de Vivienda y Urbanismo",
+   "grado": "B",
+   "bruta": 8500189,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 8500189,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AP001"
+  },
+  {
+   "codigo": "BB001",
+   "organismo": "Subsecretaría de la Mujer y la Equidad de Género",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Judith Marin Morales",
+   "cargo": "Ministra",
+   "grado": "B",
+   "bruta": 8500189,
+   "liquida": 6820013,
+   "periodo": [
+    2026,
+    9
+   ],
+   "viaticos": 196714,
+   "total_bruto": 8500189,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/BB001"
+  },
+  {
+   "codigo": "BA001",
+   "organismo": "Subsecretaría del Deporte",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Natalia Duco Soler",
+   "cargo": "Ministra del Deporte",
+   "grado": "B",
+   "bruta": 8496584,
+   "liquida": 6619087,
+   "periodo": [
+    2026,
+    5
+   ],
+   "viaticos": 105819,
+   "total_bruto": 8496584,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/BA001"
+  },
+  {
+   "codigo": "AB001",
+   "organismo": "Subsecretaría del Interior",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Claudio Patricio Alvarado Andrade",
+   "cargo": "Ministro",
+   "grado": "B",
+   "bruta": 9371632,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 9371632,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB001"
+  },
+  {
+   "codigo": "AW002",
+   "organismo": "Subsecretaría del Medio Ambiente",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Francisca Ignacia Toledo Echegaray",
+   "cargo": "Ministra",
+   "grado": "B",
+   "bruta": 8500189,
+   "periodo": [
+    2026,
+    10
+   ],
+   "viaticos": 2722976,
+   "total_bruto": 8500189,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AW002"
+  },
+  {
+   "codigo": "AL001",
+   "organismo": "Subsecretaría del Trabajo",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Tomas Andres Rau Binder",
+   "cargo": "Ministro del Trabajo y Prevision Social",
+   "grado": "B",
+   "bruta": 8500189,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 8500189,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AL001"
+  },
+  {
+   "codigo": "AD022",
+   "organismo": "Subsecretaría para las Fuerzas Armadas",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Fernando Barros Tocornal",
+   "cargo": "Ministro de Defensa Nacional",
+   "grado": "B",
+   "bruta": 9371632,
+   "liquida": 7151354,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 9371632,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AD022"
+  },
+  {
+   "codigo": "BC001",
+   "organismo": "Subsecretaría de las Culturas y las Artes",
+   "region": "Valparaíso",
+   "nombre": "Juan Francisco Undurraga Gazitua",
+   "cargo": "Ministro",
+   "grado": "B",
+   "bruta": 8496584,
+   "periodo": [
+    2026,
+    4
+   ],
+   "total_bruto": 8496584,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/BC001"
+  }
+ ],
+ "subsecretarios": [
+  {
+   "codigo": "AG001",
+   "organismo": "Subsecretaría General de Gobierno",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Jose Francisco Lagos Garrido",
+   "cargo": "Subsecretario General de Gobierno",
+   "grado": "C",
+   "bruta": 5011897,
+   "liquida": 4116208,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 5011897,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AG001"
+  },
+  {
+   "codigo": "AF001",
+   "organismo": "Subsecretaría General de La Presidencia",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Constanza Paulina Castillo Gamboa",
+   "cargo": "Subsecretaria General de la Presidencia",
+   "grado": "C",
+   "bruta": 8325480,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 8325480,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AF001"
+  },
+  {
+   "codigo": "AR001",
+   "organismo": "Subsecretaría de Agricultura",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Francesco Romolo Venezian Urzúa",
+   "cargo": "Subsecretario de Agricultura",
+   "grado": "C",
+   "bruta": 7913526,
+   "liquida": 6076057,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 7913526,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AR001"
+  },
+  {
+   "codigo": "BD001",
+   "organismo": "Subsecretaría de Ciencia Tecnología Conocimiento e Innovación",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Carolina Pia Rossi Pantoja",
+   "cargo": "Subsecretaria",
+   "grado": "C",
+   "bruta": 7913526,
+   "liquida": 6414234,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 7913526,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/BD001"
+  },
+  {
+   "codigo": "AD021",
+   "organismo": "Subsecretaría de Defensa",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Rodrigo Javier Álvarez Aguirre",
+   "cargo": "Subsecretario de Defensa",
+   "grado": "C",
+   "bruta": 8325480,
+   "liquida": 7041675,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 8325480,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AD021"
+  },
+  {
+   "codigo": "AK012",
+   "organismo": "Subsecretaría de Derechos Humanos",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Pablo Mira Hurtado",
+   "cargo": "Subsecretario de Derechos Humanos",
+   "grado": "C",
+   "bruta": 7910058,
+   "liquida": 5912400,
+   "periodo": [
+    2026,
+    10
+   ],
+   "viaticos": 47594,
+   "total_bruto": 7910058,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AK012"
+  },
+  {
+   "codigo": "AB002",
+   "organismo": "Subsecretaría de Desarrollo Regional y Administrativo",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Sebastian Alberto Figueroa Melo",
+   "cargo": "Subsecretario",
+   "grado": "C",
+   "bruta": 8325480,
+   "periodo": [
+    2026,
+    10
+   ],
+   "viaticos": 393428,
+   "total_bruto": 8325480,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB002"
+  },
+  {
+   "codigo": "AH001",
+   "organismo": "Subsecretaría de Economía",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Karlfranz Koehler Duncker",
+   "cargo": "Subsecretario de Economia y Empresas de Menor Tamaño",
+   "grado": "C",
+   "bruta": 7913526,
+   "periodo": [
+    2026,
+    10
+   ],
+   "viaticos": 214598,
+   "total_bruto": 7913526,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AH001"
+  },
+  {
+   "codigo": "AJ001",
+   "organismo": "Subsecretaría de Educación",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Daniel Rodriguez Morales",
+   "cargo": "Subsecretario de Educación",
+   "grado": "C",
+   "bruta": 7913526,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 7913526,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AJ001"
+  },
+  {
+   "codigo": "AJ014",
+   "organismo": "Subsecretaría de Educación Parvularia",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Maria Cristina Tupper Castillo",
+   "cargo": "Subsecretaria de Educación Parvularia",
+   "grado": "C",
+   "bruta": 7913526,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 7913526,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AJ014"
+  },
+  {
+   "codigo": "AJ025",
+   "organismo": "Subsecretaría de Educación Superior",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Fernanda Valdés Raczynski",
+   "cargo": "Subsecretaria",
+   "grado": "C",
+   "bruta": 7913526,
+   "liquida": 6221928,
+   "periodo": [
+    2026,
+    10
+   ],
+   "viaticos": 214602,
+   "total_bruto": 7913526,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AJ025"
+  },
+  {
+   "codigo": "AU002",
+   "organismo": "Subsecretaría de Energía",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Hugo Antonio Briones Fernandez",
+   "cargo": "Subsecretario de Energía",
+   "grado": "C",
+   "bruta": 7913526,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 7913526,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AU002"
+  },
+  {
+   "codigo": "AE001",
+   "organismo": "Subsecretaría de Hacienda",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Sebastián Vallebona Espinosa",
+   "cargo": "Subsecretario de Hacienda",
+   "grado": "C",
+   "bruta": 8325480,
+   "liquida": 6700954,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 8325480,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AE001"
+  },
+  {
+   "codigo": "AK001",
+   "organismo": "Subsecretaría de Justicia",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Luis Alejandro Silva Irarrázaval",
+   "cargo": "Subsecretario de Justicia",
+   "grado": "C",
+   "bruta": 7913526,
+   "liquida": 6517407,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 7913526,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AK001"
+  },
+  {
+   "codigo": "AS001",
+   "organismo": "Subsecretaría de Minería",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Alvaro Vicente González Gorroño",
+   "cargo": "Subsecretario de Minería",
+   "grado": "C",
+   "bruta": 4554112,
+   "liquida": 3278784,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 4554112,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AS001"
+  },
+  {
+   "codigo": "AM001",
+   "organismo": "Subsecretaría de Obras Públicas",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Nicolas Ignacio Balmaceda Jimeno",
+   "cargo": "Subsecretario",
+   "grado": "C",
+   "bruta": 7913526,
+   "liquida": 4744478,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 7913526,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AM001"
+  },
+  {
+   "codigo": "AB091",
+   "organismo": "Subsecretaría de Prevención del Delito",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Gonzalo Andres Guerrero Valle",
+   "cargo": "Subsecretario de Prevención del Delito",
+   "grado": "C",
+   "bruta": 7913526,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 7913526,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB091"
+  },
+  {
+   "codigo": "AO002",
+   "organismo": "Subsecretaría de Redes Asistenciales",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Julio Felipe Montt Vidal",
+   "cargo": "Subsecretario de Redes Asistenciales",
+   "grado": "C",
+   "bruta": 7913526,
+   "liquida": 6379966,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 7913526,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AO002"
+  },
+  {
+   "codigo": "AO001",
+   "organismo": "Subsecretaría de Salud Pública",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Alejandra Valentina Pizarro Ibañez",
+   "cargo": "Subsecretaria de Salud Pública",
+   "grado": "C",
+   "bruta": 7913526,
+   "liquida": 6185521,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 7913526,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AO001"
+  },
+  {
+   "codigo": "BE001",
+   "organismo": "Subsecretaría de Seguridad Pública",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Maria del Pilar Giannini Bravo",
+   "cargo": "Subsecretario",
+   "grado": "C",
+   "bruta": 8325480,
+   "liquida": 6658935,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 8325480,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/BE001"
+  },
+  {
+   "codigo": "AI008",
+   "organismo": "Subsecretaría de Servicios Sociales",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Alejandro Andrés Fernández González",
+   "cargo": "Subsecretario de Servicios Sociales",
+   "grado": "C",
+   "bruta": 7913526,
+   "liquida": 6372916,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 7913526,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AI008"
+  },
+  {
+   "codigo": "AN002",
+   "organismo": "Subsecretaría de Telecomunicaciones",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Romina Victoria Garrido Iglesias",
+   "cargo": "Subsecretaria de Telecomunicaciones",
+   "grado": "C",
+   "bruta": 7913526,
+   "liquida": 6392972,
+   "periodo": [
+    2026,
+    10
+   ],
+   "viaticos": 143064,
+   "total_bruto": 7913526,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AN002"
+  },
+  {
+   "codigo": "AN001",
+   "organismo": "Subsecretaría de Transportes",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Martín Mackenna Rueda",
+   "cargo": "Subsecretario de Transportes",
+   "grado": "C",
+   "bruta": 7913526,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 7913526,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AN001"
+  },
+  {
+   "codigo": "AH011",
+   "organismo": "Subsecretaría de Turismo",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Maria Paz Lagos Valdivieso",
+   "cargo": "Subsecretaria de Turismo",
+   "grado": "C",
+   "bruta": 7913526,
+   "periodo": [
+    2026,
+    10
+   ],
+   "viaticos": 768976,
+   "total_bruto": 7913526,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AH011"
+  },
+  {
+   "codigo": "AP001",
+   "organismo": "Subsecretaría de Vivienda y Urbanismo",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Natalia Andrea Aguilar Bravo",
+   "cargo": "Subsecretaria",
+   "grado": "C",
+   "bruta": 7913525,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 7913525,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AP001"
+  },
+  {
+   "codigo": "BB001",
+   "organismo": "Subsecretaría de la Mujer y la Equidad de Género",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Marcia Cecilia Raphael Mora",
+   "cargo": "Subsecretaria",
+   "grado": "C",
+   "bruta": 7913526,
+   "liquida": 6670061,
+   "periodo": [
+    2026,
+    9
+   ],
+   "viaticos": 35766,
+   "total_bruto": 7913526,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/BB001"
+  },
+  {
+   "codigo": "AI009",
+   "organismo": "Subsecretaría de la Niñez",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Marcelo Sanchez Ahumada",
+   "cargo": "Subsecretario de la Niñez",
+   "grado": "C",
+   "bruta": 7848339,
+   "liquida": 6278671,
+   "periodo": [
+    2026,
+    10
+   ],
+   "viaticos": 464962,
+   "total_bruto": 7848339,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AI009"
+  },
+  {
+   "codigo": "AB001",
+   "organismo": "Subsecretaría del Interior",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Maximo Francisco Pavez Cantillano",
+   "cargo": "Subsecretario",
+   "grado": "C",
+   "bruta": 8325480,
+   "periodo": [
+    2026,
+    10
+   ],
+   "viaticos": 125182,
+   "total_bruto": 8325480,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AB001"
+  },
+  {
+   "codigo": "AW002",
+   "organismo": "Subsecretaría del Medio Ambiente",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Jose Ignacio Vial Barros",
+   "cargo": "Subsecretario",
+   "grado": "C",
+   "bruta": 7913526,
+   "periodo": [
+    2026,
+    10
+   ],
+   "viaticos": 160948,
+   "total_bruto": 7913526,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AW002"
+  },
+  {
+   "codigo": "BC002",
+   "organismo": "Subsecretaría del Patrimonio Cultural",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Emilio Pablo de la Cerda Errazuriz",
+   "cargo": "Subsecretario del Patrimonio",
+   "grado": "C",
+   "bruta": 7910058,
+   "liquida": 6114773,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 7910058,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/BC002"
+  },
+  {
+   "codigo": "AL001",
+   "organismo": "Subsecretaría del Trabajo",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Gustavo Andrés Rosende Salazar",
+   "cargo": "Subsecretario del Trabajo",
+   "grado": "C",
+   "bruta": 7913526,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 7913526,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AL001"
+  },
+  {
+   "codigo": "AD022",
+   "organismo": "Subsecretaría para las Fuerzas Armadas",
+   "region": "Metropolitana de Santiago",
+   "nombre": "Christian Bolívar Romero",
+   "cargo": "Subsecretario Para las Fuerzas Armadas",
+   "grado": "C",
+   "bruta": 8325480,
+   "liquida": 6685969,
+   "periodo": [
+    2026,
+    10
+   ],
+   "viaticos": 232485,
+   "total_bruto": 8325480,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AD022"
+  },
+  {
+   "codigo": "AH002",
+   "organismo": "Subsecretaría de Pesca y Acuicultura",
+   "region": "Valparaíso",
+   "nombre": "Osvaldo Andres Urrutia Silva",
+   "cargo": "Subsecretario de Pesca y Acuicultura",
+   "grado": "C",
+   "bruta": 7913526,
+   "periodo": [
+    2026,
+    10
+   ],
+   "total_bruto": 7913526,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AH002"
+  },
+  {
+   "codigo": "BC001",
+   "organismo": "Subsecretaría de las Culturas y las Artes",
+   "region": "Valparaíso",
+   "nombre": "Carlos Eduardo Lobos Mosqueira",
+   "cargo": "Subsecretario de las Culturas y las Artes",
+   "grado": "C",
+   "bruta": 7910058,
+   "periodo": [
+    2026,
+    4
+   ],
+   "total_bruto": 7910058,
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/BC001"
+  }
+ ]
+}
