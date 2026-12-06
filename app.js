@@ -5,6 +5,13 @@
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const plano = (s) => (s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
   const fecha = (s) => new Date(s.length === 10 ? s + "T12:00:00" : s).toLocaleDateString("es-CL", { day: "numeric", month: "long", year: "numeric" });
+  // fechas del Portal: «2026/03/11 00:00:00.000» en los datos abiertos o «11/03/2026» en la ficha
+  const diaMesAnio = (t) => {
+    const m = String(t || "").match(/(\d{4})[\/-](\d{1,2})[\/-](\d{1,2})/) || String(t || "").match(/(\d{1,2})[\/-](\d{1,2})[\/-](\d{4})/);
+    if (!m) return null;
+    const [a, me, d] = m[1].length === 4 ? [m[1], m[2], m[3]] : [m[3], m[2], m[1]];
+    return { anio: a, texto: `${d.padStart(2, "0")}/${me.padStart(2, "0")}/${a}` };
+  };
   const mes = (p) => (p ? `${MESES[p[1] - 1]} ${p[0]}` : "");
   const plata = (v) => (v == null ? `<span class="sin-dato">sin dato</span>` : CLP.format(v));
   const enlace = (u, t) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`;
@@ -102,13 +109,14 @@
           return [
             ["Remuneración bruta", CLP.format(p.bruta), mes(p.periodo)],
             ["Remuneración líquida", p.liquida == null ? falta("no informado por el organismo", FALTA_LIQUIDO) : CLP.format(p.liquida), "Lo que efectivamente recibe"],
-            ["Periodo", p.inicio && p.termino ? `${esc(p.inicio.slice(-4))}–${esc(p.termino.slice(-4))}` : "—", p.inicio ? `Desde el ${esc(p.inicio)}` : ""],
+            ["Periodo", diaMesAnio(p.inicio) && diaMesAnio(p.termino) ? `${diaMesAnio(p.inicio).anio}–${diaMesAnio(p.termino).anio}` : "—",
+              diaMesAnio(p.inicio) ? `Desde el ${diaMesAnio(p.inicio).texto}` : ""],
             ["Designación", esc(p.designacion || "—"), esc(p.nombre)],
           ];
         },
         columnas: [
           { t: "Nombre", campo: "nombre", izq: true, fija: true, html: (p) => `<strong>${esc(p.nombre)}</strong><span class="sub">${esc(p.cargo)}</span>` },
-          { t: "Periodo", izq: true, html: (p) => p.inicio ? `${esc(p.inicio)} al ${esc(p.termino || "—")}` : `<span class="sin-dato">—</span>` },
+          { t: "Periodo", izq: true, html: (p) => diaMesAnio(p.inicio) ? `${diaMesAnio(p.inicio).texto} al ${diaMesAnio(p.termino)?.texto || "—"}` : `<span class="sin-dato">—</span>` },
           { t: "Bruto mensual", campo: "bruta", html: (p) => `${plata(p.bruta)}<span class="sub">${mes(p.periodo)}</span>` },
           { t: "Líquido", campo: "liquida", html: liquidoHtml },
           { t: "Viáticos", html: (p) => (p.viaticos ? plata(p.viaticos) : `<span class="sin-dato">—</span>`) },
