@@ -119,11 +119,23 @@ def mejor(actual, nuevo):
 def procesar(elegidos: dict, limite: tuple[int, int]) -> dict[str, list[dict]]:
     from autoridades_locales import FICHA, completar
     salida = {c: [] for c in ETIQUETA}
+    # una persona aparece una sola vez: si cambió de cargo u organismo, vale su registro más reciente
+    por_persona: dict[tuple, dict] = {}
+    for r in elegidos.values():
+        k = (r["_cat"], plano(r["nombre"]), r["region"] if r["_cat"] == "seremis" else None)
+        por_persona[k] = mejor(por_persona.get(k), r)
+    elegidos = {i: r for i, r in enumerate(por_persona.values())}
+    # mediana de cada cargo, para marcar montos de meses parciales
+    medianas = {}
+    for c in ETIQUETA:
+        v = sorted(r["bruta"] for r in elegidos.values() if r["_cat"] == c and tuple(r["periodo"]) >= limite)
+        medianas[c] = v[len(v) // 2] if v else 0
     for r in elegidos.values():
         if tuple(r["periodo"]) < limite:
             continue  # quien no aparece en los últimos meses ya no ocupa el cargo
         r = completar(dict(r))
         cat = r.pop("_cat")
+        r["revisar"] = r["bruta"] < 0.7 * medianas[cat]  # muy bajo para el cargo: pago parcial o error
         r.pop("_prio", None)
         for k in [k for k, v in r.items() if v is None]:
             r.pop(k)

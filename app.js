@@ -35,7 +35,7 @@
 
   function vistasGobierno() {
     const resumenMontos = (lista, plural) => {
-      const ok = lista.filter((a) => a.bruta);
+      const ok = lista.filter((a) => a.bruta && !a.revisar);
       const max = ok.reduce((a, b) => (b.bruta > (a?.bruta || 0) ? b : a), null);
       const min = ok.reduce((a, b) => (b.bruta < (a?.bruta || Infinity) ? b : a), null);
       return [
@@ -53,7 +53,7 @@
     const columnas = (segunda) => [
       { t: "Nombre", campo: "nombre", izq: true, fija: true, html: (p) => `<strong>${esc(p.nombre)}</strong><span class="sub">${esc(p.cargo)}</span>` },
       segunda,
-      { t: "Bruto mensual", campo: "bruta", html: (p) => `${plata(p.bruta)}<span class="sub">${mes(p.periodo)}${p.grado ? ` · grado ${esc(p.grado)}` : ""}</span>` },
+      { t: "Bruto mensual", campo: "bruta", html: (p) => `${plata(p.bruta)}<span class="sub">${mes(p.periodo)}${p.grado ? ` · grado ${esc(p.grado)}` : ""}</span>${p.revisar ? `<span class="aviso" title="Monto muy por debajo del habitual para el cargo: probablemente un mes incompleto o un error en lo informado">posible pago parcial</span>` : ""}` },
       { t: "Líquido", campo: "liquida", html: (p) => `<strong>${plata(p.liquida)}</strong>` },
       { t: "Bonos y extras", campo: "extras", html: (p) => (p.extras ? plata(p.extras) : `<span class="sin-dato">—</span>`) },
       { t: "Total bruto del mes", campo: "total_bruto", html: (p) => `${plata(p.total_bruto ?? p.bruta)}${desgloseAlcalde(p)}` },
@@ -63,6 +63,7 @@
     const colRegion = (sub) => ({ t: "Región", campo: "region", izq: true, html: (p) => `${esc(p.region)}${sub && sub(p) ? `<span class="sub">${esc(sub(p))}</span>` : ""}` });
     const notasComunes = `
       <li><strong>Remuneración bruta:</strong> total antes de impuestos y cotizaciones, con las asignaciones del cargo incluidas. El <strong>líquido</strong> es lo que efectivamente se recibe, según lo informa el organismo. En «ver detalle» se ven los bonos, horas extra y viáticos informados aparte.</li>
+      <li>Los montos marcados como «posible pago parcial» están muy por debajo de lo habitual para el cargo. Suelen ser meses incompletos (por ejemplo, el mes en que la persona asumió) o errores en lo informado, y no se consideran en el promedio, el máximo ni el mínimo.</li>
       <li>Se muestra a quien ocupa el cargo como titular. Las subrogancias (cargos marcados «(S)» o «subrogante») no se incluyen.</li>
       <li>Cada fila muestra el mes más reciente que publicó el organismo, por eso los meses pueden diferir.</li>
       <li>Si una autoridad no aparece, es porque su organismo no la informó como personal de planta en los datos abiertos del Portal de Transparencia, o la informó con un nombre de cargo distinto. La fuente enlazada es la referencia oficial.</li>`;
@@ -98,7 +99,7 @@
         orden: { campo: "region", asc: true },
         buscarEn: (p) => `${p.nombre} ${p.region}`,
         filtros: () => [{ id: "region", etiqueta: "Región", valor: (p) => p.region }],
-        encabezado: encabezado("Gobernadores regionales", "Remuneración mensual de los gobernadores regionales, electos por votación popular, según lo informa cada gobierno regional."),
+        encabezado: encabezado("Gobernadores regionales", "Remuneración mensual de los gobernadores regionales, electos por votación popular, según lo informa cada gobierno regional. Si falta una región, es porque su gobierno regional no la informó."),
         columnas: columnas(colRegion()),
         notas: notasComunes,
       },
@@ -110,7 +111,7 @@
           { id: "region", etiqueta: "Región", valor: (p) => p.region },
           { id: "tipo", etiqueta: "Tipo", valor: (p) => p.tipo, opciones: ["Regional", "Provincial"] },
         ],
-        encabezado: encabezado("Delegados presidenciales", "Los delegados presidenciales representan al Presidente de la República en cada región y provincia. Son designados, no electos."),
+        encabezado: encabezado("Delegados presidenciales", "Los delegados presidenciales representan al Presidente de la República en cada región y provincia. Son designados, no electos. Por ahora solo unas pocas delegaciones publican su remuneración en los datos abiertos del Portal de Transparencia."),
         columnas: columnas(colRegion((p) => p.tipo && `Delegación ${p.tipo.toLowerCase()}`)),
         notas: notasComunes,
       },
@@ -122,7 +123,7 @@
           { id: "region", etiqueta: "Región", valor: (p) => p.region },
           { id: "organismo", etiqueta: "Organismo", valor: (p) => p.organismo },
         ],
-        encabezado: encabezado("Secretarios regionales ministeriales (SEREMIs)", "Cada ministerio tiene un secretario regional ministerial en cada región. Los informa la subsecretaría o el ministerio del que dependen."),
+        encabezado: encabezado("Secretarios regionales ministeriales (SEREMIs)", "Cada ministerio tiene un secretario regional ministerial en cada región. Los informa la subsecretaría de la que dependen; por ahora solo algunas publican a sus SEREMIs en los datos abiertos, así que faltan los de varios ministerios."),
         columnas: columnas(colRegion((p) => p.organismo)),
         notas: notasComunes,
       },
