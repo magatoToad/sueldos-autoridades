@@ -10,9 +10,19 @@
   const enlace = (u, t) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`;
   const promedio = (a) => (a.length ? a.reduce((x, y) => x + y, 0) / a.length : null);
   const millones = (v) => `$${(v / 1e6).toLocaleString("es-CL", { maximumFractionDigits: 1 })} M`;
+  // Datos faltantes: siempre se dice por qué falta, con la misma regla para todas las personas
+  const FALTA_LIQUIDO = "El organismo dejó este campo vacío o en $0 en su planilla de Transparencia Activa. El enlace «Fuente» lleva a la publicación oficial.";
+  const FALTA_PARTIDO = "No se encontró a esta persona entre los electos de 2024 según el Servel. Suele tratarse de reemplazos o subrogancias, o de un nombre escrito distinto en ambas fuentes.";
+  const falta = (texto, motivo) => `<span class="falta" title="${esc(motivo)}">${texto}</span>`;
+  const liquidoHtml = (p) => (p.liquida == null ? falta("no informado por el organismo", FALTA_LIQUIDO) : `<strong>${CLP.format(p.liquida)}</strong>`);
   const partidoHtml = (p) => p.partido
     ? `${esc(p.partido)}${p.pacto && p.pacto !== p.partido ? `<span class="sub">${esc(p.pacto)}</span>` : ""}`
-    : `<span class="sin-dato">sin dato</span>`;
+    : falta("no identificado en el Servel", FALTA_PARTIDO);
+  const NOTA_FALTANTES = `
+    <li><strong>Datos faltantes:</strong> la plataforma no completa ni estima los montos que un organismo no publicó. Si un organismo no publica un dato, se indica en la misma celda:
+      «<em>no informado por el organismo</em>» significa que el organismo dejó el campo vacío o en $0 en su planilla oficial (puedes comprobarlo en el enlace «Fuente»);
+      «<em>no identificado en el Servel</em>» significa que esa persona no se encontró entre los electos de 2024, por ejemplo porque es reemplazante o subrogante.
+      Los datos faltantes se concentran por organismo, no por persona ni por partido: cuando un organismo no informa un campo, falta para todo su personal.</li>`;
   const filaDesglose = ([t, v]) => (v ? `<li><span>${t}</span><strong>${CLP.format(v)}</strong></li>` : "");
   const tarjeta = ([e, v, n]) => `<div class="tarjeta"><div class="etiqueta">${e}</div><div class="valor">${v}</div><div class="nota">${n || ""}</div></div>`;
 
@@ -54,7 +64,7 @@
       { t: "Nombre", campo: "nombre", izq: true, fija: true, html: (p) => `<strong>${esc(p.nombre)}</strong><span class="sub">${esc(p.cargo)}</span>` },
       segunda,
       { t: "Bruto mensual", campo: "bruta", html: (p) => `${plata(p.bruta)}<span class="sub">${mes(p.periodo)}${p.grado ? ` · grado ${esc(p.grado)}` : ""}</span>${p.revisar ? `<span class="aviso" title="Monto muy por debajo del habitual para el cargo: probablemente un mes incompleto o un error en lo informado">posible pago parcial</span>` : ""}` },
-      { t: "Líquido", campo: "liquida", html: (p) => `<strong>${plata(p.liquida)}</strong>` },
+      { t: "Líquido", campo: "liquida", html: liquidoHtml },
       { t: "Bonos y extras", campo: "extras", html: (p) => (p.extras ? plata(p.extras) : `<span class="sin-dato">—</span>`) },
       { t: "Total bruto del mes", campo: "total_bruto", html: (p) => `${plata(p.total_bruto ?? p.bruta)}${desgloseAlcalde(p)}` },
       { t: "Fuente", izq: true, clase: "enlaces", html: (p) => enlace(p.fuente, "Transparencia del organismo") },
@@ -237,7 +247,7 @@
         { t: "Alcalde o alcaldesa", campo: "nombre", izq: true, html: (p) => `${esc(p.nombre)}<span class="sub">${esc(p.cargo)}${p.grado ? ` · grado ${esc(p.grado)}` : ""}</span>` },
         { t: "Partido", campo: "partido", izq: true, html: partidoHtml },
         { t: "Bruto mensual", campo: "bruta", html: (p) => `${plata(p.bruta)}<span class="sub">${mes(p.periodo)} · incluye asignaciones</span>${p.revisar ? `<span class="aviso" title="Monto bajo el mínimo legal de un alcalde: probablemente un pago parcial o un error en lo informado por el municipio">posible pago parcial</span>` : ""}` },
-        { t: "Líquido", campo: "liquida", html: (p) => `<strong>${plata(p.liquida)}</strong>` },
+        { t: "Líquido", campo: "liquida", html: liquidoHtml },
         { t: "Bonos y extras", campo: "extras", html: (p) => (p.extras ? plata(p.extras) : `<span class="sin-dato">—</span>`) },
         { t: "Total bruto del mes", campo: "total_bruto", html: (p) => `${plata(p.total_bruto ?? p.bruta)}${desgloseAlcalde(p)}` },
         { t: "Fuente", izq: true, clase: "enlaces", html: (p) => enlace(p.fuente, "Transparencia del municipio") },
@@ -245,7 +255,7 @@
       notas: `
         <li><strong>Remuneración bruta:</strong> es el total antes de impuestos y cotizaciones, e incluye las asignaciones del cargo (municipal, de alcalde, profesional, etc.). El <strong>líquido</strong> es lo que efectivamente se recibe, según lo informa el municipio.</li>
         <li><strong>Bonos y extras:</strong> suma lo que el municipio informa aparte del bruto: remuneración adicional, bonos e incentivos y horas extra. El <strong>total bruto del mes</strong> es el bruto más esos montos; en «ver detalle» se ve cada parte y las asignaciones incluidas. Los bonos de desempeño suelen pagarse cada tres meses o una vez al año, por eso aparecen solo en el mes en que se pagan. Los viáticos se muestran aparte porque son reembolsos de gastos de viaje. Un «—» significa que el municipio no informó montos aparte ese mes.</li>
-        <li><strong>Partido:</strong> es el partido con que fue electo en las elecciones municipales de 2024, según los resultados del Servel, con el pacto debajo. «Independiente» indica que no milita en un partido, aunque haya ido en un pacto. Si dice «sin dato», quien ocupa el cargo no coincide con la persona electa (por ejemplo, una alcaldía subrogante).</li>
+        <li><strong>Partido:</strong> es el partido con que fue electo en las elecciones municipales de 2024, según los resultados del Servel, con el pacto debajo. «Independiente» indica que no milita en un partido, aunque haya ido en un pacto. Si dice «no identificado en el Servel», quien ocupa el cargo no coincide con la persona electa (por ejemplo, una alcaldía subrogante).</li>
         <li>Cada fila muestra el mes más reciente que publicó esa municipalidad. Algunas publican con atraso, por eso los meses pueden diferir.</li>
         <li>Los montos marcados como «posible pago parcial» están bajo el mínimo legal de un alcalde. Suelen ser pagos de una parte del mes o errores en lo que informó el municipio, y no se consideran en el promedio, el máximo ni el mínimo.</li>
         <li>Si una comuna no aparece, es porque su municipalidad no informó la remuneración del alcalde en los datos abiertos del Portal de Transparencia.</li>
@@ -287,12 +297,12 @@
         { t: "Dieta bruta", campo: "bruta", html: (p) => p.revisar
           ? `<span class="sin-dato">${plata(p.bruta)}</span><span class="aviso" title="El municipio informó un monto que no corresponde a una dieta real">monto mal informado</span>`
           : `${plata(p.bruta)}<span class="sub">${mes(p.periodo)}</span>` },
-        { t: "Líquido", campo: "liquida", html: (p) => p.revisar ? `<span class="sin-dato">—</span>` : `<strong>${plata(p.liquida)}</strong>` },
+        { t: "Líquido", campo: "liquida", html: (p) => p.revisar ? `<span class="sin-dato">—</span>` : liquidoHtml(p) },
         { t: "Viáticos", campo: "viaticos", html: (p) => (p.viaticos ? plata(p.viaticos) : `<span class="sin-dato">—</span>`) },
         { t: "Fuente", izq: true, clase: "enlaces", html: (p) => enlace(p.fuente, "Transparencia del municipio") },
       ],
       notas: `
-        <li><strong>Partido:</strong> partido con que fue electo en 2024 según los resultados del Servel, con el pacto debajo. «Independiente» indica que no milita en un partido. Si dice «sin dato», suele tratarse de un concejal que reemplazó a otro durante el periodo.</li>
+        <li><strong>Partido:</strong> partido con que fue electo en 2024 según los resultados del Servel, con el pacto debajo. «Independiente» indica que no milita en un partido. Si dice «no identificado en el Servel», suele tratarse de un concejal que reemplazó a otro durante el periodo.</li>
         <li><strong>Líquido:</strong> lo que efectivamente recibe, según lo informa el municipio. Los <strong>viáticos</strong> son reembolsos por viajes en comisión de servicio y se informan aparte de la dieta.</li>
         <li>Algunos municipios informaron montos imposibles (por ejemplo, $16). Se muestran como «monto mal informado» y no se consideran en el promedio, el máximo ni el mínimo; la fuente enlazada es la referencia oficial.</li>
         <li><strong>Dieta:</strong> según el artículo 88 de la Ley 18.695, los concejales reciben una dieta mensual de entre 7,8 y 15,6 UTM, que fija cada concejo. Además, en enero reciben 7,8 UTM adicionales si asistieron al menos al 75% de las sesiones del año anterior.</li>
@@ -330,7 +340,7 @@
         { t: "Nombre", campo: "nombre", izq: true, fija: true, html: (p) => `<strong>${esc(p.nombre)}</strong><span class="sub">${esc(p.cargo)}</span>` },
         { t: "Región", campo: "region", izq: true, html: (p) => esc(p.region) },
         { t: "Dieta bruta", campo: "bruta", html: (p) => `${plata(p.bruta)}<span class="sub">${mes(p.periodo)}</span>` },
-        { t: "Líquido", campo: "liquida", html: (p) => plata(p.liquida) },
+        { t: "Líquido", campo: "liquida", html: liquidoHtml },
         { t: "Fuente", izq: true, clase: "enlaces", html: (p) => enlace(p.fuente, "Transparencia del gobierno regional") },
       ],
       notas: `
@@ -420,7 +430,7 @@
         <thead><tr>${v.columnas.map((c, i) => `<th data-i="${i}" class="${c.izq ? "izq" : ""} ${c.fija ? "fija" : ""} ${c.movil === false ? "ocultar-movil" : ""} ${c.campo ? "ordenable" : ""}">${c.t}</th>`).join("")}</tr></thead>
         <tbody id="cuerpo"></tbody>
       </table></div>
-      <section class="notas"><h3>Cómo leer estos datos</h3><ul>${v.notas}</ul></section>`;
+      <section class="notas"><h3>Cómo leer estos datos</h3><ul>${v.notas}${NOTA_FALTANTES}</ul></section>`;
 
     const pintarFilas = () => {
       const q = plano($("f-buscar").value.trim());
@@ -433,7 +443,9 @@
         const r = typeof x === "number" ? x - y : String(x).localeCompare(String(y), "es");
         return orden.asc ? r : -r;
       });
-      $("conteo").textContent = `${lista.length} de ${filas.length} resultados`;
+      const sinLiquido = v.columnas.some((c) => c.campo === "liquida") ? lista.filter((p) => p.liquida == null && !(p.revisar && v === VISTAS.concejales)).length : 0;
+      $("conteo").textContent = `${lista.length} de ${filas.length} resultados`
+        + (sinLiquido ? ` · ${sinLiquido} sin monto líquido informado por su organismo` : "");
       document.querySelectorAll("#vista th").forEach((th) => {
         const c = v.columnas[th.dataset.i];
         th.classList.toggle("activo", c.campo === orden.campo);

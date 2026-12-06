@@ -172,3 +172,10 @@ tbody tr:hover td.fija { background: #fafbfd; }
   .subopciones { display: flex; border-radius: 16px; }
   .subopcion { flex: 1 1 40%; text-align: center; padding: 10px 12px; border-radius: 12px; }
 }
+
+/* dato faltante: el motivo va escrito en la celda */
+.falta { color: #7a6a52; font-size: .8rem; font-style: italic; font-weight: 400; cursor: help; border-bottom: 1px dotted #b9a98f; }
+.criterios { background: var(--papel); border: 1px solid var(--linea); border-radius: var(--radio); padding: 16px 20px; margin: 0 0 32px; font-size: .9rem; }
+.criterios h2 { font-size: 1.05rem; margin: 0 0 8px; }
+.criterios ul { margin: 0; padding-left: 18px; }
+.criterios li { margin: 4px 0; }
