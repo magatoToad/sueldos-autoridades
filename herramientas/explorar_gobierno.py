@@ -1,80 +1,69 @@
-"""Diagnóstico: cómo informan los organismos del gobierno central y regional los
-cargos de ministros, subsecretarios, SEREMIs, delegados presidenciales y
-gobernadores regionales en los datos abiertos del Portal de Transparencia.
+"""Diagnóstico de la clasificación de autoridades de gobierno (scripts/gobierno.py).
 
-No escribe datos de la página: deja un informe en explorar/ para revisar a mano.
+Recorre el personal de planta y de contrata y deja en explorar/informe.json:
+  - los textos de cargo que sugieren una autoridad, aceptados o descartados;
+  - los registros aceptados de cada categoría.
+No modifica los datos publicados.
 """
 from __future__ import annotations
 
 import json
-import re
 import sys
 import time
-from collections import Counter, defaultdict
+from collections import Counter
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
-from autoridades_locales import filas_csv, log, numero, periodo, plano, titulo  # noqa: E402
+from autoridades_locales import filas_csv, log, plano  # noqa: E402
+import gobierno  # noqa: E402
 
 SALIDA = Path(__file__).resolve().parent.parent / "explorar"
-CLAVES = ("ministr", "subsecretari", "secretario regional", "secretaria regional", "seremi",
-          "delegad", "gobernador", "gobernadora")
-ARCHIVOS = ("TA_PersonalPlanta.csv", "TA_PersonalContrata.csv", "TA_Otras_autoridades.csv")
+RAPIDO = ("minist", "subsecret", "seremi", "secretari", "delegad", "gobernad")
+
+
+def tipo_org(org: str) -> str:
+    o = plano(org)
+    for p in ("ministerio", "subsecretaria", "gobierno regional", "delegacion", "servicio de gobierno interior",
+              "servicio", "secretaria"):
+        if o.startswith(p):
+            return p
+    return o[:40]
 
 
 def main():
     SALIDA.mkdir(exist_ok=True)
     informe = {}
-    for archivo in ARCHIVOS:
+    for archivo in ("TA_PersonalPlanta.csv", "TA_PersonalContrata.csv"):
         log(f"Leyendo {archivo}")
-        cuenta = Counter()
-        muestras = defaultdict(list)
-        cabecera = None
+        textos = Counter()
+        aceptados = []
         n, t0 = 0, time.time()
-        try:
-            for f in filas_csv(archivo):
-                n += 1
-                if cabecera is None:
-                    cabecera = list(f.keys())
-                    cols = [k for k in cabecera if k and re.search(r"cargo|estamento|funci|calificaci", k, re.I)]
-                    log(f"  columnas: {cabecera}")
-                    log(f"  columnas de cargo: {cols}")
-                if n % 2_000_000 == 0:
-                    log(f"  {n:,} filas, {time.time() - t0:.0f} s")
-                todo = " | ".join(f.get(k) or "" for k in cols).lower()
-                # filtro rápido sin normalizar; luego se confirma con el texto normalizado
-                if not ("minist" in todo or "subsecret" in todo or "seremi" in todo or "regional" in todo
-                        or "delegad" in todo or "gobernad" in todo):
-                    continue
-                todo = plano(todo)
-                if not any(c in todo for c in CLAVES) or "ministro de fe" in todo:
-                    continue
-                org = f.get("organismo_nombre") or ""
-                if plano(org).startswith(("municipalidad", "ilustre municipalidad", "corporacion", "servicio de salud")):
-                    continue
-                per = periodo(f)
-                if not per:
-                    continue
-                clave = " || ".join([org] + [f"{k}={f.get(k)}" for k in cols])
-                cuenta[clave] += 1
-                if len(muestras[clave]) < 3:
-                    muestras[clave].append({
-                        "nombre": titulo(" ".join(x for x in (f.get("Nombres") or f.get("nombre_per"),
-                                                             f.get("Paterno") or f.get("apellido_paterno"),
-                                                             f.get("Materno") or f.get("apellido_materno")) if x)),
-                        "region": f.get("region"), "periodo": per, "grado": f.get("grado_eus"),
-                        "bruta": numero(f.get("remuneracionbruta_mensual") or f.get("renta_bruta_mensual")),
-                        "liquida": numero(f.get("remuliquida_mensual") or f.get("renta_liquida")),
-                        "codigo": f.get("organismo_codigo"),
-                    })
-        except Exception as e:  # noqa: BLE001
-            log(f"  error en {archivo}: {e}")
-        log(f"  {n:,} filas, {len(cuenta)} combinaciones, {time.time() - t0:.0f} s")
+        for f in filas_csv(archivo):
+            n += 1
+            if n % 5_000_000 == 0:
+                log(f"  {n:,} filas, {time.time() - t0:.0f} s")
+            bruto = ((f.get("Tipo cargo") or "") + " " + (f.get("Tipo Estamento") or "")).lower()
+            if not any(r in bruto for r in RAPIDO):
+                continue
+            cands = gobierno.candidatos(f.get("Tipo cargo"), f.get("Tipo Estamento"))
+            if not cands:
+                continue
+            cat = gobierno.clasificar(f)
+            textos[(",".join(cands), cat or "-", tipo_org(f.get("organismo_nombre")),
+                    (f.get("Tipo Estamento") or "").strip(), (f.get("Tipo cargo") or "").strip())] += 1
+            if cat:
+                r = gobierno.registro(f, cat)
+                if r:
+                    aceptados.append(r)
+        log(f"  {n:,} filas, {len(textos)} textos, {len(aceptados)} aceptados, {time.time() - t0:.0f} s")
+        por_cat = Counter(r["_cat"] for r in aceptados)
+        log(f"  aceptados por categoría: {dict(por_cat)}")
         informe[archivo] = {
-            "columnas": cabecera,
-            "combinaciones": [{"clave": k, "filas": v, "muestras": muestras[k]} for k, v in cuenta.most_common(3000)],
+            "textos": [{"cand": k[0], "cat": k[1], "org": k[2], "estamento": k[3], "cargo": k[4], "filas": v}
+                       for k, v in textos.most_common(1500)],
+            "aceptados": aceptados,
         }
-    (SALIDA / "gobierno.json").write_text(json.dumps(informe, ensure_ascii=False, indent=1), encoding="utf-8")
+    (SALIDA / "informe.json").write_text(json.dumps(informe, ensure_ascii=False, indent=0), encoding="utf-8")
     log("OK")
 
 

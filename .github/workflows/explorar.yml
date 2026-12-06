@@ -1,11 +1,11 @@
 name: Explorar cargos de gobierno
 
-# Diagnóstico manual: no modifica los datos publicados, deja un informe descargable.
+# Diagnóstico manual: no modifica los datos publicados. Deja el informe en la rama «diagnostico».
 on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   explorar:
@@ -18,7 +18,12 @@ jobs:
           python-version: '3.12'
       - run: pip install -r scripts/requirements.txt
       - run: python herramientas/explorar_gobierno.py
-      - uses: actions/upload-artifact@v4
-        with:
-          name: informe-gobierno
-          path: explorar/
+      - name: Publicar informe en la rama diagnostico
+        run: |
+          mkdir -p /tmp/informe && cp explorar/informe.json /tmp/informe/
+          cd /tmp/informe
+          git init -q -b diagnostico
+          git config user.name "github-actions[bot]"
+          git config user.email "41898183+github-actions[bot]@users.noreply.github.com"
+          git add informe.json && git commit -q -m "Informe de diagnóstico $(date -u +%Y-%m-%dT%H:%M)"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" diagnostico
