@@ -1,0 +1,24 @@
+name: Explorar cargos de gobierno
+
+# Diagnóstico manual: no modifica los datos publicados, deja un informe descargable.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  explorar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r scripts/requirements.txt
+      - run: python herramientas/explorar_gobierno.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: informe-gobierno
+          path: explorar/
