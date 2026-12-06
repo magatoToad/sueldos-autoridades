@@ -1,6 +1,26 @@
 {
- "generado": "2026-12-06T13:25:36+00:00",
+ "generado": "2026-12-06T14:21:14+00:00",
  "fuente": "https://opendata.portaltransparencia.cl/dataset/transparencia-activa-publicada-en-el-portal",
+ "presidente": [
+  {
+   "codigo": "AA001",
+   "organismo": "Presidencia de la República",
+   "region": "Metropolitana de Santiago",
+   "nombre": "José Antonio Kast Rist",
+   "cargo": "Presidente de la República",
+   "bruta": 11308034,
+   "liquida": 8538555,
+   "periodo": [
+    2026,
+    10
+   ],
+   "inicio": "2026/03/11 00:00:00.000",
+   "termino": "2030/03/11 00:00:00.000",
+   "designacion": "Elección popular",
+   "observaciones": "Artículo 38 Bis Constitución Política de la República de Chile",
+   "fuente": "https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/AA001"
+  }
+ ],
  "ministros": [
   {
    "codigo": "AG001",
