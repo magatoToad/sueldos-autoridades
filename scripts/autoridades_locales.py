@@ -177,6 +177,7 @@ def main():
     autoridades: dict[tuple, dict] = {}
     rapido = ("minist", "subsecret", "seremi", "secretari", "delegad", "gobernad")
     alcaldes: dict[str, dict] = {}
+    presidente = None
     consejeros: dict[tuple, dict] = {}
     concejales: dict[tuple, dict] = {}
     cargos_alcalde = Counter()
@@ -194,7 +195,26 @@ def main():
         bruta = numero(f.get("renta_bruta_mensual"))
         nombre = titulo(" ".join(x for x in (f.get("nombre_per"), f.get("apellido_paterno"),
                                              f.get("apellido_materno")) if x))
-        if plano(org).startswith("gobierno regional") and ("consej" in plano(est) or "presiden" in plano(est)):
+        if plano(org).startswith("presidencia de la republica") and plano(est).startswith(("presidente", "presidenta")):
+            if bruta:
+                r = {
+                    "codigo": f.get("organismo_codigo"),
+                    "organismo": "Presidencia de la República",
+                    "region": region(f.get("region")),
+                    "nombre": nombre,
+                    "cargo": "Presidenta de la República" if "presidenta" in plano(est) and "(a)" not in plano(est) else "Presidente de la República",
+                    "bruta": bruta,
+                    "liquida": numero(f.get("renta_liquida")),
+                    "viaticos": numero(f.get("viaticos")),
+                    "periodo": list(per),
+                    "inicio": (f.get("fecha_inicargo") or "").strip() or None,
+                    "termino": (f.get("fecha_fincargo") or "").strip() or None,
+                    "designacion": (f.get("Tipo designación") or "").strip() or None,
+                    "observaciones": re.sub(r"\s+", " ", f.get("observaciones") or "").strip()[:200] or None,
+                }
+                if presidente is None or tuple(r["periodo"]) >= tuple(presidente["periodo"]):
+                    presidente = r
+        elif plano(org).startswith("gobierno regional") and ("consej" in plano(est) or "presiden" in plano(est)):
             if not bruta:
                 continue
             k = (f.get("organismo_codigo"), plano(nombre))
@@ -230,7 +250,8 @@ def main():
                 r = registro_alcalde(f, est, nombre, bruta, numero(f.get("renta_liquida")), per, 2)
                 r["viaticos"] = numero(f.get("viaticos"))
                 alcaldes[r["codigo"]] = mejor(alcaldes.get(r["codigo"]), r)
-    log(f"  {n} filas; {len(consejeros)} consejeros, {len(concejales)} concejales, {len(alcaldes)} alcaldes")
+    log(f"  {n} filas; {len(consejeros)} consejeros, {len(concejales)} concejales, {len(alcaldes)} alcaldes; "
+        f"presidente: {presidente['nombre'] + ' ' + str(presidente['periodo']) if presidente else 'no encontrado'}")
 
     # 2) Personal de planta: la mayoría de los alcaldes (archivo de ~9 GB)
     log("Leyendo TA_PersonalPlanta.csv en streaming (puede tardar)")
@@ -273,10 +294,15 @@ def main():
     m = hoy.year * 12 + hoy.month - 1 - 8
     gob = gobierno.procesar(autoridades, (m // 12, m % 12 + 1))
     log("Gobierno: " + ", ".join(f"{len(v)} {k}" for k, v in gob.items()))
+    if presidente:
+        presidente["fuente"] = FICHA.format(codigo=presidente["codigo"])
+        presidente = {k: v for k, v in presidente.items() if v is not None}
     # se publican por separado: si un grupo viene incompleto se conservan los datos del mes anterior
     if len(gob["ministros"]) >= 10 and len(gob["subsecretarios"]) >= 15:
         (DATA / "gobierno.json").write_text(json.dumps(
-            {"generado": ahora, "fuente": fuente, "ministros": gob["ministros"], "subsecretarios": gob["subsecretarios"]},
+            {"generado": ahora, "fuente": fuente,
+             "presidente": [x for x in [presidente] if x and tuple(x["periodo"]) >= (m // 12, m % 12 + 1)],
+             "ministros": gob["ministros"], "subsecretarios": gob["subsecretarios"]},
             ensure_ascii=False, indent=1), encoding="utf-8")
     else:
         log("AVISO: pocos ministros o subsecretarios; no se actualiza gobierno.json")

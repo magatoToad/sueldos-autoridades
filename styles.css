@@ -179,3 +179,5 @@ tbody tr:hover td.fija { background: #fafbfd; }
 .criterios h2 { font-size: 1.05rem; margin: 0 0 8px; }
 .criterios ul { margin: 0; padding-left: 18px; }
 .criterios li { margin: 4px 0; }
+
+[hidden] { display: none !important; }

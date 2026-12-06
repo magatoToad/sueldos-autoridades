@@ -88,6 +88,38 @@
     });
 
     return {
+      presidente: {
+        ...base("gobierno", "Presidente", "presidente", "Presidente", "Presidente"),
+        posicion: -1,
+        simple: true,  // una sola persona: sin filtros ni conteo
+        corto: (j) => ((j.presidente || []).length ? "Presidente" : ""),
+        buscarEn: (p) => p.nombre,
+        filtros: () => [],
+        encabezado: encabezado("Presidente de la República", "Remuneración mensual del Presidente de la República, según lo que publica la Presidencia en la sección «Autoridades de elección popular» de su Transparencia Activa."),
+        resumen: (j) => {
+          const p = (j.presidente || [])[0];
+          if (!p) return [["Sin datos", "—", "La Presidencia no publicó este dato en los últimos meses"]];
+          return [
+            ["Remuneración bruta", CLP.format(p.bruta), mes(p.periodo)],
+            ["Remuneración líquida", p.liquida == null ? falta("no informado por el organismo", FALTA_LIQUIDO) : CLP.format(p.liquida), "Lo que efectivamente recibe"],
+            ["Periodo", p.inicio && p.termino ? `${esc(p.inicio.slice(-4))}–${esc(p.termino.slice(-4))}` : "—", p.inicio ? `Desde el ${esc(p.inicio)}` : ""],
+            ["Designación", esc(p.designacion || "—"), esc(p.nombre)],
+          ];
+        },
+        columnas: [
+          { t: "Nombre", campo: "nombre", izq: true, fija: true, html: (p) => `<strong>${esc(p.nombre)}</strong><span class="sub">${esc(p.cargo)}</span>` },
+          { t: "Periodo", izq: true, html: (p) => p.inicio ? `${esc(p.inicio)} al ${esc(p.termino || "—")}` : `<span class="sin-dato">—</span>` },
+          { t: "Bruto mensual", campo: "bruta", html: (p) => `${plata(p.bruta)}<span class="sub">${mes(p.periodo)}</span>` },
+          { t: "Líquido", campo: "liquida", html: liquidoHtml },
+          { t: "Viáticos", html: (p) => (p.viaticos ? plata(p.viaticos) : `<span class="sin-dato">—</span>`) },
+          { t: "Fuente", izq: true, clase: "enlaces", html: (p) => enlace(p.fuente, "Transparencia de la Presidencia") },
+        ],
+        notas: `
+          <li><strong>Remuneración bruta:</strong> total antes de impuestos y cotizaciones. El <strong>líquido</strong> es lo que efectivamente se recibe. Ambos montos son los que informa la Presidencia de la República.</li>
+          <li><strong>Cómo se fija:</strong> la Presidencia indica que esta remuneración se rige por el artículo 38 bis de la Constitución, que encarga a una comisión independiente fijar las remuneraciones de las principales autoridades del Estado (entre ellas ministros, subsecretarios y parlamentarios).</li>
+          <li><strong>Viáticos:</strong> si la Presidencia no informa viáticos del mes, se muestra «—».</li>
+          <li>Se muestra el mes más reciente que publicó la Presidencia.</li>`,
+      },
       ministros: {
         ...base("gobierno", "Ministros", "ministros", "ministro", "Ministros"),
         buscarEn: (p) => `${p.nombre} ${p.organismo}`,
@@ -419,13 +451,13 @@
       <div class="vista-encabezado">${v.encabezado(j)}</div>
       <div class="resumen">${v.resumen(j).map(tarjeta).join("")}</div>
       ${v.extra ? v.extra(j) : ""}
-      <div class="filtros">
+      <div class="filtros" ${v.simple ? "hidden" : ""}>
         <label class="buscar"><span>Buscar</span><input id="f-buscar" type="search" placeholder="Escribe un nombre${v.grupo === "municipales" ? ", comuna o partido" : v.grupo ? ", región u organismo" : " o partido"}" autocomplete="off"></label>
         ${filtros.map((f) => `<label><span>${f.etiqueta}</span><select id="f-${f.id}"><option value="">Todas</option>${f.opciones.map((o) => `<option>${esc(o)}</option>`).join("")}</select></label>`).join("")}
         <label><span>Ordenar por</span><select id="f-orden">${v.columnas.map((c, i) => c.campo
           ? `<option value="${i}" ${c.campo === orden.campo ? "selected" : ""}>${esc(c.t)}</option>` : "").join("")}</select></label>
       </div>
-      <p class="conteo" id="conteo"></p>
+      <p class="conteo" id="conteo" ${v.simple ? "hidden" : ""}></p>
       <div class="tabla-contenedor"><table>
         <thead><tr>${v.columnas.map((c, i) => `<th data-i="${i}" class="${c.izq ? "izq" : ""} ${c.fija ? "fija" : ""} ${c.movil === false ? "ocultar-movil" : ""} ${c.campo ? "ordenable" : ""}">${c.t}</th>`).join("")}</tr></thead>
         <tbody id="cuerpo"></tbody>
